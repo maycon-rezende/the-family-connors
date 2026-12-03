@@ -8,6 +8,7 @@
     <link rel="stylesheet" href="era-extincao-presente/jack-responsive.css?v=2" />
     <link rel="stylesheet" href="era-extincao-presente/jack-presence.css?v=6" />
     <link rel="stylesheet" href="era-extincao-presente/jack-dossier.css?v=2" />
+    <link rel="stylesheet" href="era-extincao-presente/jack-evacuation.css?v=1" />
     <link rel="stylesheet" href="era-extincao-presente/dispositivo-recuperado.css" />
     <link rel="stylesheet" href="css/character-distortion.css?v=1" />
     <title>Jack Connor | Era da Extinção</title>
@@ -104,6 +105,47 @@
         <p class="jack-operations__note">As oito operações redirecionadas priorizaram retirada ou proteção e não foram classificadas como fracassos no registro Hellsing. As evacuações podem incluir pessoas transportadas mais de uma vez; os abates e o total de vidas são estimativas revisáveis.</p>
       </section>
 
+      <section class="jack-evacuation profile-reveal" data-jack-evacuation aria-labelledby="jack-evacuation-title">
+        <header class="jack-evacuation__heading">
+          <span class="eyebrow">JC-01 // EXERCÍCIO DE ROTA</span>
+          <h2 id="jack-evacuation-title">A saída<br /><em>começa no rádio.</em></h2>
+          <p>Leia três briefings e escolha como manter o grupo a caminho de um abrigo confirmado. Cada decisão vale apenas dentro desta simulação.</p>
+        </header>
+        <div class="jack-evacuation__console">
+          <div class="jack-evacuation__rail" aria-hidden="true"></div>
+          <div class="jack-evacuation__briefing" data-jack-briefing>
+            <span>SIMULAÇÃO OPCIONAL // NÃO CANÔNICA</span>
+            <h3>O mapa muda. O grupo continua junto.</h3>
+            <p>Os grupos, as rotas e os números deste exercício são fictícios. O resultado não altera a história, os registros oficiais nem as estatísticas de Jack.</p>
+            <button class="jack-evacuation__start" type="button" data-jack-start>INICIAR EXERCÍCIO <span aria-hidden="true">→</span></button>
+          </div>
+          <div class="jack-evacuation__run" data-jack-run hidden>
+            <div class="jack-evacuation__runbar">
+              <span data-jack-stage>ETAPA 01 // 03</span>
+              <span data-jack-score>0 / 28 NO ABRIGO</span>
+            </div>
+            <article class="jack-evacuation__case" aria-labelledby="jack-evacuation-case-title">
+              <span>BRIEFING DE CAMPO</span>
+              <h3 id="jack-evacuation-case-title" data-jack-case-title></h3>
+              <p data-jack-case-copy></p>
+            </article>
+            <p class="jack-evacuation__prompt">Escolha uma decisão para o comboio:</p>
+            <div class="jack-evacuation__choices" role="group" aria-label="Decisões para a rota de evacuação">
+              <button class="jack-evacuation__choice" type="button" data-jack-choice></button>
+              <button class="jack-evacuation__choice" type="button" data-jack-choice></button>
+              <button class="jack-evacuation__choice" type="button" data-jack-choice></button>
+            </div>
+            <p class="jack-evacuation__feedback" data-jack-feedback role="status" aria-live="polite"></p>
+            <button class="jack-evacuation__next" type="button" data-jack-next hidden>PRÓXIMA ETAPA <span aria-hidden="true">→</span></button>
+          </div>
+          <div class="jack-evacuation__result" data-jack-result hidden>
+            <span>EXERCÍCIO CONCLUÍDO // JC-01</span>
+            <h3 data-jack-result-title>Rota encerrada.</h3>
+            <p data-jack-result-copy></p>
+            <button class="jack-evacuation__replay" type="button" data-jack-replay>REFAZER EXERCÍCIO <span aria-hidden="true">↻</span></button>
+          </div>
+        </div>
+      </section>
       <section class="jack-chronicle profile-reveal" aria-labelledby="jack-chronicle-title">
         <header class="jack-chronicle__heading">
           <span class="eyebrow">CRONOLOGIA DE CAMPO // JC-01</span>
@@ -185,6 +227,7 @@
     </dialog>
     <script src="era-extincao-presente/personagem-presente.js?v=2"></script>
     <script src="js/dispositivo-recuperado.js" defer></script>
+    <script src="era-extincao-presente/jack-evacuation.js?v=1" defer></script>
     <script src="era-extincao-presente/jack-theme.js?v=2" defer></script>
     <script src="era-extincao-presente/jack-presence.js?v=6" defer></script>
     <script src="js/character-distortion.js?v=1" defer></script>

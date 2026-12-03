@@ -1,0 +1,116 @@
+body.sally-page.member-photo-page {
+  --photo-accent: #58a9d6;
+  --photo-bg: #05080b;
+  --photo-ink: #e8decf;
+  --photo-muted: #aab9c1;
+  background: radial-gradient(ellipse at 55% 0, rgba(41, 116, 158, .16), transparent 44rem), #05080b;
+}
+
+body.sally-page.member-photo-page .member-photo-card {
+  border-color: rgba(88, 169, 214, .34);
+  box-shadow: 0 16px 48px rgba(0, 0, 0, .27);
+}
+body.sally-page.member-photo-page .member-photo-card:hover,
+body.sally-page.member-photo-page .member-photo-card:focus-visible {
+  border-color: #e19a52;
+}
+body.sally-page.member-photo-page :where(a, button):focus-visible {
+  outline: 2px solid #58a9d6;
+  outline-offset: 4px;
+}
+
+.sally-memory-archive {
+  padding: clamp(4rem, 8vw, 7rem) max(1rem, 5vw);
+  border-block: 1px solid rgba(88, 169, 214, .3);
+  background: radial-gradient(circle at 78% 28%, rgba(18, 87, 125, .18), transparent 34%), #05090c;
+}
+.sally-memory-archive__header {
+  width: min(1150px, 100%);
+  margin: 0 auto 2.5rem;
+}
+.sally-memory-archive__header > span {
+  color: #58a9d6;
+  font: 700 .55rem/1.5 Cinzel, Georgia, serif;
+  letter-spacing: .17em;
+}
+.sally-memory-archive__header h2 {
+  max-width: 900px;
+  margin: 1rem 0;
+  color: #e8decf;
+  font: 900 clamp(3.2rem, 8vw, 7.5rem)/.82 'Barlow Condensed', Impact, sans-serif;
+  text-transform: uppercase;
+}
+.sally-memory-archive__header h2 em {
+  color: transparent;
+  font-style: normal;
+  -webkit-text-stroke: 1px #58a9d6;
+}
+.sally-memory-archive__header p {
+  max-width: 48rem;
+  color: #aab3b4;
+  font: 400 clamp(1rem, 1.4vw, 1.2rem)/1.7 'Barlow Condensed', Arial, sans-serif;
+  letter-spacing: .03em;
+}
+.sally-memory-archive .sally-carousel {
+  width: min(1150px, 100%);
+  margin: 0 auto;
+}
+.sally-memory-archive .sally-viewport {
+  aspect-ratio: 16 / 10;
+  max-height: 78svh;
+}
+.sally-memory-archive .sally-slide img {
+  object-fit: contain;
+  object-position: center;
+  background: #020405;
+  filter: saturate(.76) contrast(1.07);
+}
+.sally-memory-archive .sally-slide figcaption {
+  left: clamp(1rem, 3vw, 2rem);
+  bottom: clamp(1rem, 3vw, 2rem);
+}
+.sally-memory-archive .sally-slide figcaption button {
+  justify-self: start;
+  margin-top: .45rem;
+  padding: .65rem .8rem;
+  border: 1px solid rgba(88, 169, 214, .75);
+  background: rgba(4, 10, 14, .84);
+  color: #e8decf;
+  font: 700 .48rem/1.4 Cinzel, Georgia, serif;
+  letter-spacing: .13em;
+  cursor: inherit;
+}
+.sally-memory-archive .sally-slide figcaption button:hover,
+.sally-memory-archive .sally-slide figcaption button:focus-visible {
+  border-color: #e19a52;
+  color: #f0bc83;
+}
+.sally-memory-archive .sally-controls {
+  grid-template-columns: auto auto minmax(0, 1fr) auto;
+}
+.sally-memory-archive .sally-controls [data-sally-toggle] {
+  width: auto;
+  min-width: 132px;
+  padding: .6rem .8rem;
+  font: 700 .46rem/1.4 Cinzel, Georgia, serif;
+  letter-spacing: .09em;
+}
+.sally-memory-archive .sally-controls [data-sally-toggle]:disabled {
+  color: #8d9b9f;
+  opacity: .75;
+  cursor: not-allowed;
+}
+
+@media (max-width: 700px) {
+  .sally-memory-archive { padding: 4.5rem 1rem; }
+  .sally-memory-archive .sally-viewport { aspect-ratio: 4 / 5; max-height: none; }
+  .sally-memory-archive .sally-controls { grid-template-columns: auto auto 1fr auto; gap: .5rem; }
+  .sally-memory-archive .sally-controls button { width: 42px; height: 42px; }
+  .sally-memory-archive .sally-controls [data-sally-toggle] { width: auto; min-width: 0; padding: .5rem; font-size: .38rem; }
+  .sally-memory-archive .sally-controls > div { gap: .45rem; font-size: .42rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sally-memory-archive .sally-slide,
+  .sally-memory-archive .sally-memory-open { transition: none !important; }
+}

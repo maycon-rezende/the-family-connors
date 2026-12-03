@@ -1,0 +1,223 @@
+body[data-character='mark'] .mark-rollcall {
+  --rollcall-line: rgba(239, 163, 79, .24);
+  position: relative;
+  overflow: hidden;
+  padding: clamp(5rem, 9vw, 8rem) 7vw;
+  border-block: 1px solid var(--rollcall-line);
+  background: radial-gradient(circle at 82% 24%, rgba(155, 191, 186, .1), transparent 29%), linear-gradient(135deg, #0b0b08, #17130c 54%, #090806);
+}
+body[data-character='mark'] .mark-rollcall::before {
+  position: absolute;
+  inset: 0;
+  content: '';
+  pointer-events: none;
+  opacity: .17;
+  background: linear-gradient(rgba(155, 191, 186, .07) 1px, transparent 1px), linear-gradient(90deg, rgba(239, 163, 79, .05) 1px, transparent 1px);
+  background-size: 46px 46px;
+  mask-image: linear-gradient(90deg, #000, transparent 92%);
+}
+body[data-character='mark'] .mark-rollcall__heading,
+body[data-character='mark'] .mark-rollcall__console {
+  position: relative;
+  z-index: 1;
+  max-width: 1240px;
+  margin-inline: auto;
+}
+body[data-character='mark'] .mark-rollcall__heading {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(250px, .62fr);
+  align-items: end;
+  gap: 0 3rem;
+  margin-bottom: 2.8rem;
+}
+body[data-character='mark'] .mark-rollcall__heading > .eyebrow { grid-column: 1 / -1; }
+body[data-character='mark'] .mark-rollcall__heading h2 {
+  margin: .75rem 0 0;
+  color: #f0e5d1;
+  font: 700 clamp(3.2rem, 6.8vw, 6.7rem) / .88 'Space Grotesk', system-ui, sans-serif;
+  letter-spacing: -.055em;
+  text-transform: uppercase;
+}
+body[data-character='mark'] .mark-rollcall__heading h2 em { color: var(--sand, #d7a35f); font-style: normal; }
+body[data-character='mark'] .mark-rollcall__heading > p {
+  max-width: 480px;
+  margin: 0 0 .25rem;
+  color: #c9c6b8;
+  font: 500 1rem/1.7 'Space Grotesk', system-ui, sans-serif;
+}
+body[data-character='mark'] .mark-rollcall__console {
+  display: grid;
+  grid-template-columns: 9px minmax(0, 1fr);
+  min-height: 420px;
+  border: 1px solid var(--rollcall-line);
+  background: rgba(8, 9, 7, .92);
+  box-shadow: 0 28px 80px rgba(0, 0, 0, .38);
+}
+body[data-character='mark'] .mark-rollcall__rail {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(#efa34f 0 18%, #9bbfba 18% 83%, #d7a35f 83%);
+  opacity: .84;
+}
+body[data-character='mark'] .mark-rollcall__rail::after {
+  position: absolute;
+  inset: 0;
+  content: '';
+  background: repeating-linear-gradient(0deg, transparent 0 9px, rgba(4, 8, 7, .45) 10px 12px);
+}
+body[data-character='mark'] .mark-rollcall__briefing,
+body[data-character='mark'] .mark-rollcall__run,
+body[data-character='mark'] .mark-rollcall__result {
+  align-self: center;
+  width: min(100%, 940px);
+  margin-inline: auto;
+  padding: clamp(1.3rem, 5vw, 4rem);
+}
+body[data-character='mark'] .mark-rollcall__briefing > span,
+body[data-character='mark'] .mark-rollcall__runbar,
+body[data-character='mark'] .mark-rollcall__case > span,
+body[data-character='mark'] .mark-rollcall__result > span {
+  color: #efa34f;
+  font: 500 .58rem/1.5 'DM Mono', monospace;
+  letter-spacing: .15em;
+  text-transform: uppercase;
+}
+body[data-character='mark'] .mark-rollcall__briefing h3,
+body[data-character='mark'] .mark-rollcall__result h3 {
+  margin: 1.2rem 0 .8rem;
+  color: #f0e5d1;
+  font: 700 clamp(2.3rem, 4.8vw, 4.5rem) / .94 'Space Grotesk', system-ui, sans-serif;
+  letter-spacing: -.045em;
+  text-transform: uppercase;
+}
+body[data-character='mark'] .mark-rollcall__briefing p,
+body[data-character='mark'] .mark-rollcall__case p,
+body[data-character='mark'] .mark-rollcall__result p {
+  max-width: 720px;
+  color: #c9c6b8;
+  font: 500 clamp(1rem, 1.55vw, 1.2rem) / 1.7 'Space Grotesk', system-ui, sans-serif;
+}
+body[data-character='mark'] .mark-rollcall__start,
+body[data-character='mark'] .mark-rollcall__next,
+body[data-character='mark'] .mark-rollcall__replay {
+  min-height: 48px;
+  margin-top: 1rem;
+  padding: .8rem 1.1rem;
+  border: 1px solid rgba(239, 163, 79, .5);
+  color: #f1e6d3;
+  background: #19140d;
+  font: 500 .58rem/1.35 'DM Mono', monospace;
+  letter-spacing: .13em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: border-color .2s ease, background .2s ease, transform .2s ease;
+}
+body[data-character='mark'] .mark-rollcall__start:hover,
+body[data-character='mark'] .mark-rollcall__next:hover,
+body[data-character='mark'] .mark-rollcall__replay:hover {
+  border-color: #f5c77b;
+  background: #282012;
+  transform: translateY(-2px);
+}
+body[data-character='mark'] .mark-rollcall__start:focus-visible,
+body[data-character='mark'] .mark-rollcall__next:focus-visible,
+body[data-character='mark'] .mark-rollcall__replay:focus-visible,
+body[data-character='mark'] .mark-rollcall__choice:focus-visible {
+  outline: 2px solid #b9d7ca;
+  outline-offset: 3px;
+}
+body[data-character='mark'] .mark-rollcall__runbar {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-bottom: .8rem;
+  border-bottom: 1px solid var(--rollcall-line);
+}
+body[data-character='mark'] .mark-rollcall__runbar [data-mark-score] { color: #b9d7ca; text-align: right; }
+body[data-character='mark'] .mark-rollcall__case {
+  margin: 1.5rem 0;
+  padding: clamp(1.2rem, 3vw, 2rem);
+  border: 1px solid rgba(239, 163, 79, .21);
+  background: linear-gradient(130deg, rgba(25, 33, 29, .84), rgba(8, 10, 8, .96));
+  box-shadow: inset 3px 0 #9bbfba;
+}
+body[data-character='mark'] .mark-rollcall__case h3 {
+  margin: .75rem 0 .5rem;
+  color: #f0e5d1;
+  font: 700 clamp(1.9rem, 3.8vw, 3.2rem) / .96 'Space Grotesk', system-ui, sans-serif;
+  letter-spacing: -.035em;
+  text-transform: uppercase;
+}
+body[data-character='mark'] .mark-rollcall__case p { margin: 0; }
+body[data-character='mark'] .mark-rollcall__prompt {
+  margin: 0 0 .8rem;
+  color: #d7a35f;
+  font: 500 .58rem/1.5 'DM Mono', monospace;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+body[data-character='mark'] .mark-rollcall__choices {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: .65rem;
+}
+body[data-character='mark'] .mark-rollcall__choice {
+  min-height: 68px;
+  padding: .85rem;
+  border: 1px solid rgba(239, 163, 79, .24);
+  color: #e8e2d6;
+  background: rgba(18, 19, 14, .9);
+  font: 500 .57rem/1.45 'DM Mono', monospace;
+  letter-spacing: .055em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: border-color .2s ease, background .2s ease, transform .2s ease;
+}
+body[data-character='mark'] .mark-rollcall__choice:hover:not(:disabled) {
+  border-color: #efa34f;
+  background: #252014;
+  transform: translateY(-2px);
+}
+body[data-character='mark'] .mark-rollcall__choice:disabled { cursor: default; opacity: .58; }
+body[data-character='mark'] .mark-rollcall__choice.is-correct {
+  border-color: #9bbfba;
+  color: #d7e9df;
+  background: rgba(30, 62, 54, .42);
+  opacity: 1;
+}
+body[data-character='mark'] .mark-rollcall__choice.is-incorrect {
+  border-color: #d98035;
+  color: #f0c69d;
+  background: rgba(82, 48, 23, .4);
+  opacity: 1;
+}
+body[data-character='mark'] .mark-rollcall__feedback {
+  min-height: 1.8rem;
+  margin: 1rem 0 0;
+  color: #dfdfd5;
+  font: 500 .98rem/1.65 'Space Grotesk', system-ui, sans-serif;
+}
+body[data-character='mark'] .mark-rollcall__result { text-align: center; }
+body[data-character='mark'] .mark-rollcall__result h3 { color: #b9d7ca; }
+body[data-character='mark'] .mark-rollcall__result p { margin-inline: auto; }
+body[data-character='mark'] .mark-rollcall [hidden] { display: none !important; }
+
+@media (max-width: 760px) {
+  body[data-character='mark'] .mark-rollcall { padding: 4.5rem 1rem; }
+  body[data-character='mark'] .mark-rollcall__heading { display: block; }
+  body[data-character='mark'] .mark-rollcall__heading > p { margin-top: 1.2rem; }
+  body[data-character='mark'] .mark-rollcall__console { min-height: 0; grid-template-columns: 5px minmax(0, 1fr); }
+  body[data-character='mark'] .mark-rollcall__briefing,
+  body[data-character='mark'] .mark-rollcall__run,
+  body[data-character='mark'] .mark-rollcall__result { padding: 1.15rem; }
+  body[data-character='mark'] .mark-rollcall__choices { grid-template-columns: 1fr; }
+  body[data-character='mark'] .mark-rollcall__choice { min-height: 54px; text-align: left; }
+  body[data-character='mark'] .mark-rollcall__runbar { flex-direction: column; gap: .4rem; }
+  body[data-character='mark'] .mark-rollcall__runbar [data-mark-score] { text-align: left; }
+}
+@media (prefers-reduced-motion: reduce) {
+  body[data-character='mark'] .mark-rollcall__start,
+  body[data-character='mark'] .mark-rollcall__next,
+  body[data-character='mark'] .mark-rollcall__replay,
+  body[data-character='mark'] .mark-rollcall__choice { transition: none; }
+}

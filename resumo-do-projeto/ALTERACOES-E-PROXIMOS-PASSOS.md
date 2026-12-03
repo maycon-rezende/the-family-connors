@@ -783,3 +783,14 @@
 - `dimitri-arquivo.html` recebeu a abertura com `video/abertura-dimitri-presente.mp4`. O vídeo é mudo e inteiro; a frase, o nome e a função aparecem depois da cena.
 - Poeira fria em movimento, varredura e falhas breves de sinal foram adicionadas à página. Os efeitos não bloqueiam interação e atendem `prefers-reduced-motion`.
 - A atualização foi publicada em `main` no commit `1e4956f`.
+
+## Atualização de 3 de dezembro de 2026 — interatividade narrativa
+
+- Lana ganhou o painel **Frequências recuperadas** com quatro canais — Bristol, Rede morta, Repetidor e Comboio — que revelam trechos da história já estabelecida. O painel aceita clique e teclado, adapta-se ao celular e respeita `prefers-reduced-motion`.
+- `sally-fotos.html` agora apresenta uma sequência automática das sete fotos de Sally, com pausa, avanço, retorno e ampliação; ao fechar a foto, a sequência retoma.
+- Alice ganhou **Um plantão de cada vez**, uma simulação opcional com três fichas fictícias, encaminhamentos, retorno e pontuação apenas do exercício. O conteúdo não oferece diagnósticos nem procedimentos médicos e não altera o cânone ou as estatísticas oficiais.
+- Jack recebeu um minijogo opcional de evacuação com três briefings, escolhas de rota, feedback e pontuação de até 28 pessoas fictícias encaminhadas ao abrigo. A simulação não altera o cânone nem as estatísticas oficiais.
+- Mark ganhou uma simulação opcional de busca e escolta em três etapas, com até 24 pessoas fictícias encaminhadas ao abrigo. O exercício não altera o cânone nem as estatísticas oficiais.
+- Ainda estão em aberto: uma atividade de sintonia para Lana, distinta do painel atual, e a reconstrução de uma ocorrência para Sally.
+- A conversa anterior informou revisão de sintaxe e diff para o JavaScript da Alice; a conferência visual no navegador ficou pendente. As atualizações recentes permanecem locais e não foram publicadas no GitHub.
+- Próximo passo: revisar visualmente os minijogos de Alice, Jack e Mark numa prévia local. As mudanças permanecem locais e não foram publicadas; nenhuma lore nova foi estabelecida.

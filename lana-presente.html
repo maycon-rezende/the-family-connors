@@ -6,10 +6,11 @@
     <meta name="theme-color" content="#071311" />
     <meta name="description" content="Conheça Lana Whitmore: britânica de Bristol, responsável pelas comunicações de emergência dos Hellsings e esposa de Nathan Salvatore Connor." />
     <title>Lana Whitmore | Arquivo da Última Frequência</title>
-    <link rel="stylesheet" href="era-extincao-presente/lana-presente.css?v=2" />
+    <link rel="stylesheet" href="era-extincao-presente/lana-presente.css?v=4" />
     <link rel='stylesheet' href='css/member-photo-archive.css?v=1' />
+    <link rel="stylesheet" href="era-extincao-presente/lana-effects.css?v=2" />
 </head>
-  <body class="lana-page">
+  <body class="lana-page" data-lana-signal>
     <nav class="lana-nav" aria-label="Navegação do arquivo de Lana">
       <a href="nathan-presente.html">← Nathan</a>
       <span>ARQUIVO LW-01 // ÚLTIMA FREQUÊNCIA</span>
@@ -23,6 +24,7 @@
         <p class="lana-hero__lead">Quando o mundo ficou mudo, ela aprendeu a distinguir um pedido de socorro do ruído.</p>
         <p>Britânica, sobrevivente e especialista em comunicações de emergência. Lana encontrou seu lugar entre os Hellsings depois do Dia D — e, mais tarde, construiu uma vida com Nathan Salvatore Connor.</p>
         <a class="lana-link" href="#historia">Ler a história <span aria-hidden="true">↓</span></a>
+        <a class="lana-link" href="#lana-radio">Sintonizar o arquivo <span aria-hidden="true">↓</span></a>
         <a class="lana-link lana-link--quiet" href="lana-fotos.html">Ver registros fotográficos <span aria-hidden="true">↗</span></a>
       </div>
       <figure class="lana-hero__portrait">
@@ -69,6 +71,56 @@
             <h3>O sinal no repetidor</h3>
             <p>Em um repetidor abandonado, Lana manteve uma chamada de socorro no ar para guiar sobreviventes até uma passagem segura. Nathan chegou com um grupo dos Hellsings seguindo o sinal. Primeiro trocaram coordenadas, não confidências. A confiança veio quando ambos cumpriram o que prometeram.</p>
           </article>
+        </div>
+      </section>
+
+      <section class="lana-radio" id="lana-radio" data-lana-radio aria-labelledby="lana-radio-title">
+        <header class="lana-radio__intro">
+          <span class="lana-label">LW-01 // ARQUIVO DE TRANSMISSÕES</span>
+          <h2 id="lana-radio-title">Frequências<br /><em>recuperadas.</em></h2>
+          <p>Escolha um canal para acompanhar os registros que marcaram o caminho de Lana. Cada sinal abre uma parte confirmada da história.</p>
+        </header>
+        <div class="lana-radio__console">
+          <div class="lana-radio__channels" role="tablist" aria-label="Frequências registradas por Lana">
+            <button id="lana-channel-01" type="button" role="tab" aria-selected="true" aria-controls="lana-transmission-01" tabindex="0" data-lana-channel>
+              <span>CANAL 01</span><strong>BRISTOL</strong><small>ANTES DA QUEDA</small>
+            </button>
+            <button id="lana-channel-02" type="button" role="tab" aria-selected="false" aria-controls="lana-transmission-02" tabindex="-1" data-lana-channel>
+              <span>CANAL 02</span><strong>REDE MORTA</strong><small>DEPOIS DO DIA D</small>
+            </button>
+            <button id="lana-channel-03" type="button" role="tab" aria-selected="false" aria-controls="lana-transmission-03" tabindex="-1" data-lana-channel>
+              <span>CANAL 03</span><strong>REPETIDOR</strong><small>O SINAL DE SOCORRO</small>
+            </button>
+            <button id="lana-channel-04" type="button" role="tab" aria-selected="false" aria-controls="lana-transmission-04" tabindex="-1" data-lana-channel>
+              <span>CANAL 04</span><strong>COMBOIO</strong><small>FREQUÊNCIA ATUAL</small>
+            </button>
+          </div>
+          <div class="lana-radio__readout">
+            <div class="lana-radio__signal" aria-hidden="true">
+              <span></span><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+            </div>
+            <span class="lana-radio__status" data-lana-radio-status role="status" aria-live="polite">SINAL SINTONIZADO // CANAL 01</span>
+            <article id="lana-transmission-01" class="lana-radio__transmission is-tuning" role="tabpanel" aria-labelledby="lana-channel-01" tabindex="0" data-lana-transmission>
+              <span>ANTES DA QUEDA // BRISTOL</span>
+              <h3>A mesa da cozinha</h3>
+              <p>Antes do Dia D, o pai de Lana consertava rádios na mesa da cozinha. Ela cresceu ouvindo aquelas frequências; mais tarde, levou consigo um caderno onde anotava os sinais que não queria esquecer.</p>
+            </article>
+            <article id="lana-transmission-02" class="lana-radio__transmission" role="tabpanel" aria-labelledby="lana-channel-02" tabindex="0" data-lana-transmission hidden>
+              <span>DEPOIS DO DIA D // REDES CAÍDAS</span>
+              <h3>Manter alguém conectado</h3>
+              <p>Quando as redes deixaram de funcionar, Lana recuperou rádios, registrou horários de transmissão e ajudou a conectar abrigos que já não conseguiam se encontrar. Uma resposta no rádio podia indicar uma rota e uma chance de sobrevivência.</p>
+            </article>
+            <article id="lana-transmission-03" class="lana-radio__transmission" role="tabpanel" aria-labelledby="lana-channel-03" tabindex="0" data-lana-transmission hidden>
+              <span>REPETIDOR ABANDONADO // CHAMADA DE SOCORRO</span>
+              <h3>Uma voz no repetidor</h3>
+              <p>Lana manteve uma chamada de socorro no ar para orientar sobreviventes até uma passagem segura. Nathan e um grupo dos Hellsings encontraram o repetidor seguindo aquele sinal. A confiança entre os dois começou quando ambos cumpriram o que haviam prometido.</p>
+            </article>
+            <article id="lana-transmission-04" class="lana-radio__transmission" role="tabpanel" aria-labelledby="lana-channel-04" tabindex="0" data-lana-transmission hidden>
+              <span>HELLSINGS // PRESENTE</span>
+              <h3>O sinal continua</h3>
+              <p>No comboio, Lana organiza frequências, verifica a origem das mensagens e mantém contato entre grupos separados pelas ruínas. Ela escuta, interpreta e transmite — para que ninguém avance confiando em um aviso que não foi confirmado.</p>
+            </article>
+          </div>
         </div>
       </section>
 
@@ -134,6 +186,8 @@
       <span>LW-01 // O SINAL CONTINUA</span>
       <a href="membros-hellsings.html">Membros dos Hellsings →</a>
     </footer>
+    <script src="era-extincao-presente/lana-effects.js?v=2" defer></script>
+    <script src="era-extincao-presente/lana-frequency-panel.js?v=1" defer></script>
     <script src="era-extincao-presente/lana-presente.js" defer></script>
     <script src="js/page-navigation.js?v=1" defer></script>
 </body>

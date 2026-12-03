@@ -1,6 +1,6 @@
 # Registro técnico atual — A Era da Extinção
 
-Atualizado em **15 de novembro de 2026**.
+Atualizado em **3 de dezembro de 2026**.
 
 Este documento é o mapa operacional do projeto no estado atual. Ele registra o que já foi implementado, onde cada parte do código vive, como as páginas conversam entre si, quais comandos foram usados para validar o site e como continuar o trabalho sem apagar a identidade visual já construída.
 
@@ -736,3 +736,34 @@ Antes de `git add -A`, conferir arquivos novos e garantir que nenhum vídeo/arqu
 - Os perfis de Luke e Hellen receberam as aberturas e efeitos registrados nesta atualização do projeto; Luke usa `video/abertura2-luke-presente.mp4` e `audio/theme2-luke-presente.mp3`, enquanto Hellen usa seu vídeo, tema musical e efeitos de poeira/interferência.
 - As galerias de Jully e os efeitos de distorção das páginas individuais usam seus novos arquivos e referências de mídia. O áudio atualizado de Jully permanece em loop, sem controle visual.
 - As imagens de Darius estão sob `img-faccoes/img-darius/`; o perfil visual usa essa nova localização.
+
+## Interatividade narrativa — 3 de dezembro de 2026
+
+| Página | Arquivos | Implementação |
+| --- | --- | --- |
+| `lana-presente.html` | `era-extincao-presente/lana-frequency-panel.js`, `era-extincao-presente/lana-presente.css` | Quatro canais interativos com trechos da história existente; clique, teclado, layout responsivo e movimento reduzido. |
+| `sally-fotos.html` | `era-extincao-presente/sally-photo-archive.css`, `era-extincao-presente/sally-memory-loop.js` | Sequência automática das sete fotos já cadastradas; controles de pausa, anterior e próximo; pausa durante a ampliação e retomada ao fechar. |
+| `jack-presente.html` | `era-extincao-presente/jack-evacuation.css`, `era-extincao-presente/jack-evacuation.js` | Minijogo opcional de evacuação em três etapas; contagem fictícia não altera os registros oficiais. |
+| `mark-presente.html` | `era-extincao-presente/mark-rollcall.css`, `era-extincao-presente/mark-rollcall.js` | Minijogo opcional de busca e escolta em três etapas; contagem fictícia separada dos registros oficiais. |
+| `alice-presente.html` | `era-extincao-presente/alice-triage.css`, `era-extincao-presente/alice-triage.js` | Simulação de três fichas fictícias, escolhas de encaminhamento, retorno, pontuação transitória e repetição. |
+
+- A simulação de Alice é marcada no HTML como **não canônica**; não fornece diagnóstico nem procedimento médico e não altera os dados oficiais da personagem.
+- Os controles usam botões nativos, foco visível e navegação por teclado; o CSS adapta o jogo ao celular e respeita `prefers-reduced-motion`.
+- Registro de verificação da conversa: sintaxe do JavaScript e diff conferidos; revisão visual da Alice pendente. As mudanças recentes estão locais, sem publicação no GitHub.
+- As propostas de minijogos para outros personagens permanecem ideias até uma implementação e revisão próprias.
+
+
+## Minijogo de evacuação de Jack — 3 de dezembro de 2026
+
+- jack-presente.html carrega jack-evacuation.css e jack-evacuation.js entre o balanço de operações e a cronologia.
+- O exercício apresenta três briefings com escolhas de rota, feedback, contagem local de pessoas fictícias encaminhadas ao abrigo e opção para recomeçar.
+- As situações e a pontuação são explicitamente não canônicas. Os números não entram no balanço de 121 operações nem alteram qualquer dado do perfil.
+- A interface usa botões nativos, foco visível, navegação por teclado, grade responsiva e transições desativadas com prefers-reduced-motion.
+- Revisão visual no navegador ainda pendente; mudança local, sem publicação.
+## Minijogo de busca e escolta de Mark — 3 de dezembro de 2026
+
+- mark-presente.html carrega mark-rollcall.css e mark-rollcall.js depois do relato da Travessia sem Faróis e antes do arquivo fotográfico.
+- Três equipes fictícias passam por localização do chamado, escolha de rota confirmada e conferência dos nomes; o placar soma no máximo 24 pessoas fictícias no abrigo.
+- O exercício é opcional, não canônico e independente do balanço de 132 operações e da estimativa de ~1.950 pessoas retiradas do risco.
+- Os controles usam botões nativos, foco visível, navegação por teclado, grade responsiva e movimento reduzido.
+- Revisão visual ainda pendente; mudança local, sem publicação.

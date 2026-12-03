@@ -6,6 +6,7 @@
     <meta name="theme-color" content="#090806" />
     <link rel="stylesheet" href="era-extincao-presente/personagem-presente.css" />
     <link rel="stylesheet" href="era-extincao-presente/alice-presente.css?v=6" />
+    <link rel="stylesheet" href="era-extincao-presente/alice-triage.css?v=1" />
     <link rel="stylesheet" href="css/present-responsive.css" />
     <link rel="stylesheet" href="css/site-cursor.css" />
     <link rel="stylesheet" href="css/character-distortion.css?v=1" />
@@ -103,6 +104,46 @@
           </article>
         </div>
       </section>
+
+      <section class="alice-triage" data-alice-triage aria-labelledby="alice-triage-title">
+        <header class="alice-triage__heading">
+          <span class="eyebrow">AMC // SIMULAÇÃO DE TRIAGEM</span>
+          <h2 id="alice-triage-title">Um plantão<br /><em>de cada vez.</em></h2>
+          <p>Organize três solicitações da enfermaria. Leia a indicação de cada ficha e encaminhe-a ao setor correspondente.</p>
+        </header>
+        <div class="alice-triage__desk">
+          <div class="alice-triage__rail" aria-hidden="true"></div>
+          <div class="alice-triage__briefing" data-alice-briefing>
+            <span>EXERCÍCIO DE ARQUIVO // NÃO CANÔNICO</span>
+            <h3>O próximo cuidado começa pela escuta.</h3>
+            <p>Esta simulação usa situações fictícias e escolhas de encaminhamento já indicadas nas fichas. Não apresenta diagnóstico nem procedimento médico real e não altera os dados oficiais da Alice.</p>
+            <button class="alice-triage__start" type="button" data-alice-start>ABRIR PLANTÃO <span aria-hidden="true">→</span></button>
+          </div>
+          <div class="alice-triage__run" data-alice-run hidden>
+            <div class="alice-triage__runbar"><span data-alice-round-count>FICHA 01 // 03</span><span data-alice-run-status>SIMULAÇÃO ATIVA</span></div>
+            <article class="alice-triage__case" aria-labelledby="alice-triage-case-title">
+              <span>REGISTRO DE CAMPO</span>
+              <h3 id="alice-triage-case-title" data-alice-case-title></h3>
+              <p data-alice-case-copy></p>
+            </article>
+            <p class="alice-triage__prompt">Selecione o encaminhamento indicado:</p>
+            <div class="alice-triage__choices" role="group" aria-label="Opções de encaminhamento">
+              <button class="alice-triage__choice" type="button" data-alice-choice></button>
+              <button class="alice-triage__choice" type="button" data-alice-choice></button>
+              <button class="alice-triage__choice" type="button" data-alice-choice></button>
+            </div>
+            <p class="alice-triage__feedback" data-alice-feedback role="status" aria-live="polite"></p>
+            <button class="alice-triage__next" type="button" data-alice-next hidden>PRÓXIMA FICHA <span aria-hidden="true">→</span></button>
+          </div>
+          <div class="alice-triage__result" data-alice-result hidden>
+            <span>SIMULAÇÃO CONCLUÍDA // AC-02</span>
+            <h3 data-alice-result-title>Plantão encerrado.</h3>
+            <p data-alice-result-copy></p>
+            <button class="alice-triage__replay" type="button" data-alice-replay>REFAZER SIMULAÇÃO <span aria-hidden="true">↻</span></button>
+          </div>
+        </div>
+      </section>
+
       <section class="alice-service-record" aria-labelledby="alice-service-title">
         <header class="alice-service-record__heading">
           <span class="eyebrow">AC-02 // REGISTRO MÉDICO // DIA D — PRESENTE</span>
@@ -170,6 +211,7 @@
     <script src="js/personagem-theme.js" defer></script>
     <script src="era-extincao-presente/personagem-presente.js"></script>
     <script src="era-extincao-presente/alice-opening.js?v=3" defer></script>
+    <script src="era-extincao-presente/alice-triage.js?v=1" defer></script>
     <script src="js/site-cursor.js" defer></script>
     <script src="js/character-distortion.js?v=1" defer></script>
   <script src="js/page-navigation.js?v=1" defer></script>

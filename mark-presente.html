@@ -8,6 +8,7 @@
     <link rel="stylesheet" href="era-extincao-presente/personagem-presente.css" />
     <link rel="stylesheet" href="era-extincao-presente/mark-presente.css?v=4" />
     <link rel="stylesheet" href="era-extincao-presente/mark-opening.css?v=1" />
+    <link rel="stylesheet" href="era-extincao-presente/mark-rollcall.css?v=1" />
     <link rel="stylesheet" href="era-extincao-presente/dispositivo-recuperado.css" />
     <link rel="stylesheet" href="css/present-responsive.css" />
     <link rel="stylesheet" href="css/site-cursor.css" />
@@ -182,6 +183,47 @@
         </article>
         <blockquote class="mark-operation-story__quote">“A missão só termina quando todos respondem à chamada.”</blockquote>
       </section>
+      <section class="mark-rollcall" data-mark-rollcall aria-labelledby="mark-rollcall-title">
+        <header class="mark-rollcall__heading">
+          <span class="eyebrow">MC-03 // EXERCÍCIO DE BUSCA E ESCOLTA</span>
+          <h2 id="mark-rollcall-title">A chamada<br /><em>segue aberta.</em></h2>
+          <p>Oriente três equipes fictícias: localize os sinais, escolha uma rota confirmada e confira os nomes antes da saída.</p>
+        </header>
+        <div class="mark-rollcall__console">
+          <div class="mark-rollcall__rail" aria-hidden="true"></div>
+          <div class="mark-rollcall__briefing" data-mark-briefing>
+            <span>SIMULAÇÃO OPCIONAL // NÃO CANÔNICA</span>
+            <h3>Todo nome precisa de uma resposta.</h3>
+            <p>Grupos, locais, rotas e números são fictícios. A pontuação fica dentro deste exercício e não altera a história nem as estatísticas oficiais de Mark.</p>
+            <button class="mark-rollcall__start" type="button" data-mark-start>INICIAR EXERCÍCIO <span aria-hidden="true">→</span></button>
+          </div>
+          <div class="mark-rollcall__run" data-mark-run hidden>
+            <div class="mark-rollcall__runbar">
+              <span data-mark-stage>ETAPA 01 // 03</span>
+              <span data-mark-score>0 / 24 NO ABRIGO</span>
+            </div>
+            <article class="mark-rollcall__case" aria-labelledby="mark-rollcall-case-title">
+              <span>CHAMADA DE CAMPO</span>
+              <h3 id="mark-rollcall-case-title" data-mark-case-title></h3>
+              <p data-mark-case-copy></p>
+            </article>
+            <p class="mark-rollcall__prompt">Escolha a próxima ação da equipe:</p>
+            <div class="mark-rollcall__choices" role="group" aria-label="Opções de busca e escolta">
+              <button class="mark-rollcall__choice" type="button" data-mark-choice></button>
+              <button class="mark-rollcall__choice" type="button" data-mark-choice></button>
+              <button class="mark-rollcall__choice" type="button" data-mark-choice></button>
+            </div>
+            <p class="mark-rollcall__feedback" data-mark-feedback role="status" aria-live="polite"></p>
+            <button class="mark-rollcall__next" type="button" data-mark-next hidden>PRÓXIMA ETAPA <span aria-hidden="true">→</span></button>
+          </div>
+          <div class="mark-rollcall__result" data-mark-result hidden>
+            <span>EXERCÍCIO CONCLUÍDO // MC-03</span>
+            <h3 data-mark-result-title>Chamada encerrada.</h3>
+            <p data-mark-result-copy></p>
+            <button class="mark-rollcall__replay" type="button" data-mark-replay>REFAZER EXERCÍCIO <span aria-hidden="true">↻</span></button>
+          </div>
+        </div>
+      </section>
       <section class="mark-memories-entry" aria-labelledby="mark-memories-entry-title">
         <div>
           <span class="eyebrow">MC-03 // ARQUIVO FOTOGRÁFICO</span>
@@ -240,6 +282,7 @@
     <script src="js/personagem-theme.js" defer></script>
     <script src="era-extincao-presente/personagem-presente.js"></script>
     <script src="era-extincao-presente/mark-opening.js?v=2" defer></script>
+    <script src="era-extincao-presente/mark-rollcall.js?v=1" defer></script>
     <script src="js/site-cursor.js" defer></script>
     <script src="js/dispositivo-recuperado.js" defer></script>
     <script src="js/character-distortion.js?v=1" defer></script>

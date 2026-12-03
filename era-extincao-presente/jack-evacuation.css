@@ -1,0 +1,220 @@
+body[data-character='jack'] .jack-evacuation {
+  --evac-line: rgba(210, 123, 67, .25);
+  position: relative;
+  overflow: hidden;
+  padding: clamp(5rem, 9vw, 8rem) 7vw;
+  border-block: 1px solid var(--evac-line);
+  background: radial-gradient(circle at 82% 28%, rgba(184, 95, 40, .13), transparent 30%), linear-gradient(135deg, #100905, #170d08 54%, #080604);
+}
+body[data-character='jack'] .jack-evacuation::before {
+  position: absolute;
+  inset: 0;
+  content: '';
+  pointer-events: none;
+  opacity: .16;
+  background: linear-gradient(rgba(210, 123, 67, .08) 1px, transparent 1px), linear-gradient(90deg, rgba(210, 123, 67, .06) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: linear-gradient(90deg, #000, transparent 92%);
+}
+body[data-character='jack'] .jack-evacuation__heading,
+body[data-character='jack'] .jack-evacuation__console {
+  position: relative;
+  z-index: 1;
+  max-width: 1240px;
+  margin-inline: auto;
+}
+body[data-character='jack'] .jack-evacuation__heading {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(250px, .62fr);
+  align-items: end;
+  gap: 0 3rem;
+  margin-bottom: 2.8rem;
+}
+body[data-character='jack'] .jack-evacuation__heading > .eyebrow { grid-column: 1 / -1; }
+body[data-character='jack'] .jack-evacuation__heading h2 {
+  margin: .75rem 0 0;
+  color: var(--jack-paper, #efe3d1);
+  font: 800 clamp(3.3rem, 7vw, 7rem) / .82 'Barlow Condensed', Impact, sans-serif;
+  text-transform: uppercase;
+}
+body[data-character='jack'] .jack-evacuation__heading h2 em { color: var(--jack-copper, #d27b43); font-style: normal; }
+body[data-character='jack'] .jack-evacuation__heading > p {
+  max-width: 480px;
+  margin: 0 0 .25rem;
+  color: #c7b3a0;
+  font: 600 1.12rem/1.6 'Cormorant Garamond', Georgia, serif;
+}
+body[data-character='jack'] .jack-evacuation__console {
+  display: grid;
+  grid-template-columns: 9px minmax(0, 1fr);
+  min-height: 420px;
+  border: 1px solid var(--evac-line);
+  background: rgba(7, 7, 6, .9);
+  box-shadow: 0 28px 80px rgba(0, 0, 0, .38);
+}
+body[data-character='jack'] .jack-evacuation__rail {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(#d27b43 0 18%, #a4b56a 18% 83%, #c7aa72 83%);
+  opacity: .82;
+}
+body[data-character='jack'] .jack-evacuation__rail::after {
+  position: absolute;
+  inset: 0;
+  content: '';
+  background: repeating-linear-gradient(0deg, transparent 0 9px, rgba(4, 8, 7, .45) 10px 12px);
+}
+body[data-character='jack'] .jack-evacuation__briefing,
+body[data-character='jack'] .jack-evacuation__run,
+body[data-character='jack'] .jack-evacuation__result {
+  align-self: center;
+  width: min(100%, 940px);
+  margin-inline: auto;
+  padding: clamp(1.3rem, 5vw, 4rem);
+}
+body[data-character='jack'] .jack-evacuation__briefing > span,
+body[data-character='jack'] .jack-evacuation__runbar,
+body[data-character='jack'] .jack-evacuation__case > span,
+body[data-character='jack'] .jack-evacuation__result > span {
+  color: #d99a65;
+  font: 600 .52rem/1.5 'Cinzel', Georgia, serif;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+}
+body[data-character='jack'] .jack-evacuation__briefing h3,
+body[data-character='jack'] .jack-evacuation__result h3 {
+  margin: 1.2rem 0 .8rem;
+  color: var(--jack-paper, #efe3d1);
+  font: 800 clamp(2.5rem, 5vw, 4.7rem) / .9 'Barlow Condensed', Impact, sans-serif;
+  text-transform: uppercase;
+}
+body[data-character='jack'] .jack-evacuation__briefing p,
+body[data-character='jack'] .jack-evacuation__case p,
+body[data-character='jack'] .jack-evacuation__result p {
+  max-width: 720px;
+  color: #cbb9a8;
+  font: 600 clamp(1.05rem, 1.65vw, 1.35rem) / 1.6 'Cormorant Garamond', Georgia, serif;
+}
+body[data-character='jack'] .jack-evacuation__start,
+body[data-character='jack'] .jack-evacuation__next,
+body[data-character='jack'] .jack-evacuation__replay {
+  min-height: 48px;
+  margin-top: 1rem;
+  padding: .8rem 1.1rem;
+  border: 1px solid rgba(210, 123, 67, .5);
+  color: #f0dfcd;
+  background: #211109;
+  font: 600 .55rem/1.3 'Cinzel', Georgia, serif;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: border-color .2s ease, background .2s ease, transform .2s ease;
+}
+body[data-character='jack'] .jack-evacuation__start:hover,
+body[data-character='jack'] .jack-evacuation__next:hover,
+body[data-character='jack'] .jack-evacuation__replay:hover {
+  border-color: #dda274;
+  background: #32190d;
+  transform: translateY(-2px);
+}
+body[data-character='jack'] .jack-evacuation__start:focus-visible,
+body[data-character='jack'] .jack-evacuation__next:focus-visible,
+body[data-character='jack'] .jack-evacuation__replay:focus-visible,
+body[data-character='jack'] .jack-evacuation__choice:focus-visible {
+  outline: 2px solid #c7d99b;
+  outline-offset: 3px;
+}
+body[data-character='jack'] .jack-evacuation__runbar {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-bottom: .8rem;
+  border-bottom: 1px solid var(--evac-line);
+}
+body[data-character='jack'] .jack-evacuation__runbar [data-jack-score] { color: #c7d99b; text-align: right; }
+body[data-character='jack'] .jack-evacuation__case {
+  margin: 1.5rem 0;
+  padding: clamp(1.2rem, 3vw, 2rem);
+  border: 1px solid rgba(210, 123, 67, .22);
+  background: linear-gradient(130deg, rgba(34, 22, 14, .86), rgba(9, 8, 7, .96));
+  box-shadow: inset 3px 0 #c7a077;
+}
+body[data-character='jack'] .jack-evacuation__case h3 {
+  margin: .75rem 0 .5rem;
+  color: #f0e6d9;
+  font: 800 clamp(2rem, 4vw, 3.5rem) / .92 'Barlow Condensed', Impact, sans-serif;
+  text-transform: uppercase;
+}
+body[data-character='jack'] .jack-evacuation__case p { margin: 0; }
+body[data-character='jack'] .jack-evacuation__prompt {
+  margin: 0 0 .8rem;
+  color: #d7b98e;
+  font: 600 .52rem/1.5 'Cinzel', Georgia, serif;
+  letter-spacing: .13em;
+  text-transform: uppercase;
+}
+body[data-character='jack'] .jack-evacuation__choices {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: .65rem;
+}
+body[data-character='jack'] .jack-evacuation__choice {
+  min-height: 68px;
+  padding: .85rem;
+  border: 1px solid rgba(210, 123, 67, .28);
+  color: #e8dfd5;
+  background: rgba(22, 14, 9, .9);
+  font: 600 .56rem/1.45 'Cinzel', Georgia, serif;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: border-color .2s ease, background .2s ease, transform .2s ease;
+}
+body[data-character='jack'] .jack-evacuation__choice:hover:not(:disabled) {
+  border-color: #d99a65;
+  background: #2a190f;
+  transform: translateY(-2px);
+}
+body[data-character='jack'] .jack-evacuation__choice:disabled { cursor: default; opacity: .58; }
+body[data-character='jack'] .jack-evacuation__choice.is-correct {
+  border-color: #b7cf83;
+  color: #ddecbd;
+  background: rgba(47, 69, 32, .48);
+  opacity: 1;
+}
+body[data-character='jack'] .jack-evacuation__choice.is-incorrect {
+  border-color: #d27b43;
+  color: #f0b79c;
+  background: rgba(82, 36, 24, .42);
+  opacity: 1;
+}
+body[data-character='jack'] .jack-evacuation__feedback {
+  min-height: 1.8rem;
+  margin: 1rem 0 0;
+  color: #e1d5c8;
+  font: 600 1rem/1.5 'Cormorant Garamond', Georgia, serif;
+}
+body[data-character='jack'] .jack-evacuation__result { text-align: center; }
+body[data-character='jack'] .jack-evacuation__result h3 { color: #c7d99b; }
+body[data-character='jack'] .jack-evacuation__result p { margin-inline: auto; }
+body[data-character='jack'] .jack-evacuation [hidden] { display: none !important; }
+
+@media (max-width: 760px) {
+  body[data-character='jack'] .jack-evacuation { padding: 5rem 1rem; }
+  body[data-character='jack'] .jack-evacuation__heading { display: block; }
+  body[data-character='jack'] .jack-evacuation__heading > p { margin-top: 1.3rem; }
+  body[data-character='jack'] .jack-evacuation__console { min-height: 0; grid-template-columns: 5px minmax(0, 1fr); }
+  body[data-character='jack'] .jack-evacuation__briefing,
+  body[data-character='jack'] .jack-evacuation__run,
+  body[data-character='jack'] .jack-evacuation__result { padding: 1.2rem; }
+  body[data-character='jack'] .jack-evacuation__choices { grid-template-columns: 1fr; }
+  body[data-character='jack'] .jack-evacuation__choice { min-height: 52px; text-align: left; }
+  body[data-character='jack'] .jack-evacuation__runbar { flex-direction: column; gap: .4rem; }
+  body[data-character='jack'] .jack-evacuation__runbar [data-jack-score] { text-align: left; }
+}
+@media (prefers-reduced-motion: reduce) {
+  body[data-character='jack'] .jack-evacuation__start,
+  body[data-character='jack'] .jack-evacuation__next,
+  body[data-character='jack'] .jack-evacuation__replay,
+  body[data-character='jack'] .jack-evacuation__choice { transition: none; }
+}
