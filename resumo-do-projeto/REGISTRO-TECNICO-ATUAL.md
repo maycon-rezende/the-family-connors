@@ -1,6 +1,6 @@
 # Registro técnico atual — A Era da Extinção
 
-Atualizado em **3 de dezembro de 2026**.
+Atualizado em **4 de dezembro de 2026**.
 
 Este documento é o mapa operacional do projeto no estado atual. Ele registra o que já foi implementado, onde cada parte do código vive, como as páginas conversam entre si, quais comandos foram usados para validar o site e como continuar o trabalho sem apagar a identidade visual já construída.
 
@@ -741,8 +741,9 @@ Antes de `git add -A`, conferir arquivos novos e garantir que nenhum vídeo/arqu
 
 | Página | Arquivos | Implementação |
 | --- | --- | --- |
-| `lana-presente.html` | `era-extincao-presente/lana-frequency-panel.js`, `era-extincao-presente/lana-presente.css` | Quatro canais interativos com trechos da história existente; clique, teclado, layout responsivo e movimento reduzido. |
+| `lana-presente.html` | `era-extincao-presente/lana-frequency-panel.js`, `era-extincao-presente/lana-presente.css` | Quatro canais interativos com trechos da história existente; clique, teclado, layout responsivo e movimento reduzido., `era-extincao-presente/lana-tuning-game.css`, `era-extincao-presente/lana-tuning-game.js` |
 | `sally-fotos.html` | `era-extincao-presente/sally-photo-archive.css`, `era-extincao-presente/sally-memory-loop.js` | Sequência automática das sete fotos já cadastradas; controles de pausa, anterior e próximo; pausa durante a ampliação e retomada ao fechar. |
+| `sally-presente.html` | `era-extincao-presente/sally-reconstruction-game.css`, `era-extincao-presente/sally-reconstruction-game.js` | Puzzle de ordem da Ocorrência Zero com três fatos já registrados; sem novos acontecimentos. |
 | `jack-presente.html` | `era-extincao-presente/jack-evacuation.css`, `era-extincao-presente/jack-evacuation.js` | Minijogo opcional de evacuação em três etapas; contagem fictícia não altera os registros oficiais. |
 | `mark-presente.html` | `era-extincao-presente/mark-rollcall.css`, `era-extincao-presente/mark-rollcall.js` | Minijogo opcional de busca e escolta em três etapas; contagem fictícia separada dos registros oficiais. |
 | `alice-presente.html` | `era-extincao-presente/alice-triage.css`, `era-extincao-presente/alice-triage.js` | Simulação de três fichas fictícias, escolhas de encaminhamento, retorno, pontuação transitória e repetição. |
@@ -767,3 +768,14 @@ Antes de `git add -A`, conferir arquivos novos e garantir que nenhum vídeo/arqu
 - O exercício é opcional, não canônico e independente do balanço de 132 operações e da estimativa de ~1.950 pessoas retiradas do risco.
 - Os controles usam botões nativos, foco visível, navegação por teclado, grade responsiva e movimento reduzido.
 - Revisão visual ainda pendente; mudança local, sem publicação.
+## Minijogos de Lana e Sally — 4 de dezembro de 2026
+
+| Página | Arquivos | Implementação |
+| --- | --- | --- |
+| lana-presente.html | era-extincao-presente/lana-tuning-game.css, lana-tuning-game.js | Sintonia de três sinais com escala fictícia, controle deslizante, medidor de pulso, feedback e repetição. |
+| sally-presente.html | era-extincao-presente/sally-reconstruction-game.css, sally-reconstruction-game.js | Reordenação dos três fatos confirmados da Ocorrência Zero com controles de teclado e comparação ao final. |
+
+- A escala da Lana é inventada para o exercício e não apresenta frequências reais; o minijogo não altera o painel narrativo.
+- A sequência da Sally deriva do relato já existente no dossiê e não acrescenta acontecimentos.
+- Os dois jogos são opcionais, têm foco visível, controles nativos e layouts responsivos; movimento reduzido desativa as transições.
+- Revisão visual no navegador ainda pendente; minijogos sem alteração de lore ou estatísticas oficiais.

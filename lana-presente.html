@@ -9,6 +9,7 @@
     <link rel="stylesheet" href="era-extincao-presente/lana-presente.css?v=4" />
     <link rel='stylesheet' href='css/member-photo-archive.css?v=1' />
     <link rel="stylesheet" href="era-extincao-presente/lana-effects.css?v=2" />
+    <link rel="stylesheet" href="era-extincao-presente/lana-tuning-game.css?v=1" />
 </head>
   <body class="lana-page" data-lana-signal>
     <nav class="lana-nav" aria-label="Navegação do arquivo de Lana">
@@ -124,6 +125,50 @@
         </div>
       </section>
 
+      <section class="lana-tuning-game" data-lana-tuning-game aria-labelledby="lana-tuning-game-title">
+        <header class="lana-tuning-game__heading">
+          <span class="lana-label">LW-01 // EXERCÍCIO DE SINTONIA</span>
+          <h2 id="lana-tuning-game-title">Encontre o<br /><em>pico do sinal.</em></h2>
+          <p>Ajuste três sinais de arquivo até a interferência baixar. A escala é fictícia e existe apenas dentro deste exercício.</p>
+        </header>
+        <div class="lana-tuning-game__console">
+          <div class="lana-tuning-game__rail" aria-hidden="true"></div>
+          <div class="lana-tuning-game__briefing" data-lana-tuning-briefing>
+            <span>SIMULAÇÃO OPCIONAL // SEM FREQUÊNCIAS REAIS</span>
+            <h3>Ouça além da estática.</h3>
+            <p>Encontre o ponto de sintonia de Bristol, do repetidor e do comboio. Este jogo não altera os registros, os canais narrativos nem a história de Lana.</p>
+            <button class="lana-tuning-game__start" type="button" data-lana-tuning-start>INICIAR VARREDURA <span aria-hidden="true">→</span></button>
+          </div>
+          <div class="lana-tuning-game__run" data-lana-tuning-run hidden>
+            <div class="lana-tuning-game__runbar"><span data-lana-tuning-stage>SINAL 01 // 03</span><span data-lana-tuning-score>CAPTURADOS 0 / 3</span></div>
+            <article class="lana-tuning-game__brief" aria-labelledby="lana-tuning-target-title">
+              <span>ARQUIVO DE SINAL</span>
+              <h3 id="lana-tuning-target-title" data-lana-tuning-target></h3>
+              <p data-lana-tuning-note></p>
+            </article>
+            <div class="lana-tuning-game__dial">
+              <label for="lana-tuning-dial">PASSO DE SINTONIA <output data-lana-tuning-value for="lana-tuning-dial">06</output></label>
+              <input id="lana-tuning-dial" type="range" min="1" max="9" step="1" value="6" aria-describedby="lana-tuning-range-help" data-lana-tuning-dial />
+              <div class="lana-tuning-game__scale" aria-hidden="true"><span>01</span><span>05</span><span>09</span></div>
+              <p id="lana-tuning-range-help">Use as setas do teclado ou arraste o controle. A sintonia não representa uma frequência de rádio real.</p>
+              <div class="lana-tuning-game__meter">
+                <label for="lana-tuning-strength">FORÇA DO PULSO</label>
+                <progress id="lana-tuning-strength" max="100" value="0" data-lana-tuning-strength></progress>
+                <span data-lana-tuning-strength-label>ESTÁTICA ALTA</span>
+              </div>
+            </div>
+            <p class="lana-tuning-game__feedback" data-lana-tuning-feedback role="status" aria-live="polite"></p>
+            <button class="lana-tuning-game__capture" type="button" data-lana-tuning-capture>CAPTURAR SINAL <span aria-hidden="true">→</span></button>
+            <button class="lana-tuning-game__next" type="button" data-lana-tuning-next hidden>PRÓXIMO SINAL <span aria-hidden="true">→</span></button>
+          </div>
+          <div class="lana-tuning-game__result" data-lana-tuning-result hidden>
+            <span>VARREDURA CONCLUÍDA // LW-01</span>
+            <h3 data-lana-tuning-result-title>Sinal encerrado.</h3>
+            <p data-lana-tuning-result-copy></p>
+            <button class="lana-tuning-game__replay" type="button" data-lana-tuning-replay>REFAZER VARREDURA <span aria-hidden="true">↻</span></button>
+          </div>
+        </div>
+      </section>
       <section class="lana-work" aria-labelledby="lana-work-title">
         <span class="lana-label">FUNÇÃO // COMBOIO HELLSING</span>
         <div>
@@ -188,6 +233,7 @@
     </footer>
     <script src="era-extincao-presente/lana-effects.js?v=2" defer></script>
     <script src="era-extincao-presente/lana-frequency-panel.js?v=1" defer></script>
+    <script src="era-extincao-presente/lana-tuning-game.js?v=1" defer></script>
     <script src="era-extincao-presente/lana-presente.js" defer></script>
     <script src="js/page-navigation.js?v=1" defer></script>
 </body>

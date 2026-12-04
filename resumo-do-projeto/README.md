@@ -2,7 +2,7 @@
 
 Site narrativo dedicado à Família Connor e ao universo de **A Era da Extinção**.
 
-> Se um chat travar, retome pelo [checkpoint de continuidade](RETOMADA-2026-12-03.md).
+> Se um chat travar, retome pelo [checkpoint de continuidade](RETOMADA-2026-12-04.md).
 
 ## Conceito
 
@@ -15,7 +15,7 @@ A experiência combina drama familiar, espionagem, operações clandestinas e um
 - O dossiê presente de Jack começa no Dia D e acompanha a retirada antes dos bombardeios, o resgate de Naomi, Luke e sua família, Joey e outros sobreviventes, a entrada pelo túnel até o bunker, o longo confinamento e a luta na Era da Extinção. Inclui um balanço de 121 operações e uma cronologia até o confronto com a Dominus; as contagens de campo são estimativas revisáveis, e a biografia anterior ao Dia D permanece na página do passado.
 - `mark-presente.html` agora traz o balanço tático de Mark e o relato completo da Travessia sem Faróis, incluindo a perda de veículo e suprimentos durante o resgate do motorista. A Marinha fica como experiência anterior ao Dia D; os contatos com Hanson e Salazar não estabelecem uma cadeia de comando.
 - `alice-presente.html` acompanha Alice do Dia D ao presente: neurocirurgia, a ala hospitalar avançada do bunker, formação médica das filhas, corredor da Bacia Branca e cerca de 3.100 vidas preservadas em estimativa narrativa.
-- `lana-presente.html` tem o painel narrativo Frequências recuperadas, com quatro canais; `sally-fotos.html` organiza sete registros em sequência; Alice possui a simulação opcional de triagem, e Jack tem um exercício fictício de evacuação com três etapas; Mark ganhou uma simulação de busca e escolta. Detalhes e pendências em [ATUALIZACAO-2026-12-03-INTERATIVIDADE.md](ATUALIZACAO-2026-12-03-INTERATIVIDADE.md); o checkpoint de retomada está em [RETOMADA-2026-12-03.md](RETOMADA-2026-12-03.md).
+- `lana-presente.html` tem o painel narrativo Frequências recuperadas, com quatro canais; `sally-fotos.html` organiza sete registros em sequência; Alice possui a simulação opcional de triagem, e Jack tem um exercício fictício de evacuação com três etapas; Mark ganhou uma simulação de busca e escolta; Lana tem também um jogo de sintonia separado do painel narrativo, e Sally reconstrói a Ocorrência Zero. Detalhes anteriores em [ATUALIZACAO-2026-12-03-INTERATIVIDADE.md](ATUALIZACAO-2026-12-03-INTERATIVIDADE.md), jogos de Lana e Sally em [ATUALIZACAO-2026-12-04-INTERATIVIDADE.md](ATUALIZACAO-2026-12-04-INTERATIVIDADE.md), e retomada em [RETOMADA-2026-12-04.md](RETOMADA-2026-12-04.md).
 - `arquivo-passado.html`: portal cinematográfico para a vida dos Connor antes do Dia D.
 - `telainicial.html`: narrativa do passado e apresentação da família jovem.
 - Páginas individuais de Jack, Alice, Mark, Ariani, Britney e Jully.
@@ -90,7 +90,8 @@ A organização possui retratos oficiais para toda a formação e uma base subte
 - [JULLY-NOIVO-LORE-PROPOSTA.md](JULLY-NOIVO-LORE-PROPOSTA.md): proposta revisável para Gabriel Mercer, noivo de Jully, e seu memorial.
 - [BOBBY-LEE-LORE.md](BOBBY-LEE-LORE.md): trajetória de Lee, agência, missões e sequência familiar, com origem de cada decisão registrada.
 - [ALTERACOES-E-PROXIMOS-PASSOS.md](ALTERACOES-E-PROXIMOS-PASSOS.md): entregas recentes e roteiro futuro.
-- [ATUALIZACAO-2026-12-03-INTERATIVIDADE.md](ATUALIZACAO-2026-12-03-INTERATIVIDADE.md): painel de Lana, sequência de Sally, simulação de Alice e estado dos próximos minijogos.
+- [ATUALIZACAO-2026-12-03-INTERATIVIDADE.md](ATUALIZACAO-2026-12-03-INTERATIVIDADE.md): painel de Lana, sequência de Sally, simulação de Alice e estado dos minijogos de Jack/Mark.
+- [ATUALIZACAO-2026-12-04-INTERATIVIDADE.md](ATUALIZACAO-2026-12-04-INTERATIVIDADE.md): minijogos de sintonia da Lana e reconstrução da Ocorrência Zero de Sally.
 - [DIREITOS-AUTORais.md](DIREITOS-AUTORais.md): inventário de mídias temporárias e checklist para publicação/AdSense.
 - [GUIA-PUBLICACAO-ADSENSE.md](GUIA-PUBLICACAO-ADSENSE.md): sequência técnica para domínio, indexação, consentimento e AdSense.
 - [MIDIAS-PENDENTES.md](MIDIAS-PENDENTES.md): inventário dos arquivos recebidos que aguardam autorização e associação às páginas.
@@ -106,7 +107,7 @@ Com Node.js instalado, execute `node scripts/auditar-site.js` na raiz do projeto
 - Acessibilidade compartilhada inclui foco visível, navegação de teclado, semântica do menu móvel e suporte a `prefers-reduced-motion`.
 - Antes do domínio público, substituir as mídias temporárias e concluir o checklist de direitos em `DIREITOS-AUTORais.md`; só depois solicitar o AdSense.
 
-Última atualização: 3 de dezembro de 2026.
+Última atualização: 4 de dezembro de 2026.
 
 ## Abertura do Jack — 9 de novembro de 2026
 

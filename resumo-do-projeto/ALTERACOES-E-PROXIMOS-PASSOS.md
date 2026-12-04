@@ -794,3 +794,9 @@
 - Ainda estão em aberto: uma atividade de sintonia para Lana, distinta do painel atual, e a reconstrução de uma ocorrência para Sally.
 - A conversa anterior informou revisão de sintaxe e diff para o JavaScript da Alice; a conferência visual no navegador ficou pendente. As atualizações recentes permanecem locais e não foram publicadas no GitHub.
 - Próximo passo: revisar visualmente os minijogos de Alice, Jack e Mark numa prévia local. As mudanças permanecem locais e não foram publicadas; nenhuma lore nova foi estabelecida.
+## Atualização de 4 de dezembro de 2026 — minijogos de Lana e Sally
+
+- Lana recebeu um jogo de sintonia com três sinais, escala fictícia e medidor de pulso, separado do painel narrativo já existente.
+- Sally recebeu um puzzle acessível para reordenar os três fatos confirmados da Ocorrência Zero.
+- As duas interações ficam nas páginas presentes e não acrescentam fatos ao cânone.
+- Próximo passo: revisão visual das cinco páginas interativas em desktop e celular.

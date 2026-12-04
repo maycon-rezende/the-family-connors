@@ -71,6 +71,7 @@
 
 | Dossiê do presente | Arquivo de registros | Estilos e comportamento |
 | --- | --- | --- |
+| `sally-presente.html` | `sally-fotos.html` | `era-extincao-presente/sally-presente.css`, `era-extincao-presente/sally-reconstruction-game.css/js` |
 | `jack-presente.html` | `registros-jack.html` | `era-extincao-presente/jack-presence.css/js`, `era-extincao-presente/jack-evacuation.css/js` |
 | `alice-presente.html` | `alice-fotos.html` | `era-extincao-presente/alice-presente.css`, `css/alice-fotos-polish.css`, `era-extincao-presente/alice-presente-gallery.js`, `js/alice-fotos.js`, `era-extincao-presente/alice-triage.css`, `era-extincao-presente/alice-triage.js` |
 | `mark-presente.html` | `mark-fotos.html` | `era-extincao-presente/mark-presente.css`, `css/mark-fotos-polish.css`, `js/mark-fotos.js`, `era-extincao-presente/mark-rollcall.css`, `era-extincao-presente/mark-rollcall.js` |
@@ -79,7 +80,7 @@
 | `bobby-presente.html` | `bobby-registros.html` | `era-extincao-presente/bobby-presente.css`, `css/bobby-registros.css`, `js/bobby-registros.js` |
 | `brian-presente.html` | Arquivo visual de quinze registros, trajetória FBI/Hellsings, ficha operacional coletiva e especialidades de Brian | `era-extincao-presente/brian-presente.css` |
 | `john-presente.html` | Dossiê de John Bertolai Winchester, trajetória FBI/Hellsings, ficha operacional coletiva, funções e frase final | `era-extincao-presente/john-presente.css` |
-| `lana-presente.html` | Galeria de 21 registros e arquivo de dezesseis imagens com Pollyana | `era-extincao-presente/lana-presente.css`, `era-extincao-presente/lana-presente.js`, `era-extincao-presente/lana-frequency-panel.js` |
+| `lana-presente.html` | Galeria de 21 registros e arquivo de dezesseis imagens com Pollyana | `era-extincao-presente/lana-presente.css`, `era-extincao-presente/lana-presente.js`, `era-extincao-presente/lana-frequency-panel.js`, `era-extincao-presente/lana-tuning-game.css`, `era-extincao-presente/lana-tuning-game.js` |
 | `brian-presente.html`, `john-presente.html` | `memorial.html` | `era-extincao-presente/brian-presente.css`, `era-extincao-presente/john-presente.css`, `era-extincao-presente/memorial-hellsings.css` |
 
 Os arquivos fotográficos listados usam carrosséis independentes, controles de teclado/mouse, pausa por foco, diálogo de ampliação e `object-fit: contain` nos registros em que o enquadramento completo é obrigatório. A estrutura detalhada está em `REGISTRO-TECNICO-ATUAL.md`.

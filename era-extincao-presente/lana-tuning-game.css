@@ -1,0 +1,96 @@
+.lana-page .lana-tuning-game {
+  --tuning-line: rgba(164, 201, 173, .25);
+  position: relative;
+  overflow: hidden;
+  padding: clamp(5rem, 8vw, 8rem) max(1.2rem, 6vw);
+  border-block: 1px solid var(--tuning-line);
+  background: radial-gradient(circle at 84% 24%, #678a6a2c, transparent 30%), linear-gradient(135deg, #071311, #0d1d17 56%, #050b0a);
+}
+.lana-page .lana-tuning-game::before {
+  position: absolute;
+  inset: 0;
+  content: '';
+  pointer-events: none;
+  opacity: .18;
+  background: linear-gradient(#bdd8bd0d 1px, transparent 1px), linear-gradient(90deg, #bdd8bd0a 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: linear-gradient(90deg, #000, transparent 92%);
+}
+.lana-page .lana-tuning-game__heading,
+.lana-page .lana-tuning-game__console { position: relative; z-index: 1; max-width: 1240px; margin-inline: auto; }
+.lana-page .lana-tuning-game__heading { display: grid; grid-template-columns: minmax(0, 1fr) minmax(250px, .62fr); align-items: end; gap: 0 3rem; margin-bottom: 2.8rem; }
+.lana-page .lana-tuning-game__heading > .lana-label { grid-column: 1 / -1; }
+.lana-page .lana-tuning-game__heading h2 { margin: .75rem 0 0; color: #eee9dc; font: 900 clamp(3.3rem, 7vw, 7rem) / .84 'Barlow Condensed', Impact, sans-serif; text-transform: uppercase; }
+.lana-page .lana-tuning-game__heading h2 em { color: #c7ab83; font-style: normal; }
+.lana-page .lana-tuning-game__heading > p { max-width: 480px; margin: 0 0 .25rem; color: #c3cec6; font: 500 1rem/1.7 Manrope, Arial, sans-serif; }
+.lana-page .lana-tuning-game__console { display: grid; grid-template-columns: 9px minmax(0, 1fr); min-height: 430px; border: 1px solid var(--tuning-line); background: rgba(4, 12, 10, .94); box-shadow: 0 28px 80px #0008; }
+.lana-page .lana-tuning-game__rail { background: linear-gradient(#c7ab83 0 18%, #a4c9ad 18% 83%, #718f7d 83%); opacity: .84; }
+.lana-page .lana-tuning-game__briefing,
+.lana-page .lana-tuning-game__run,
+.lana-page .lana-tuning-game__result { align-self: center; width: min(100%, 900px); margin-inline: auto; padding: clamp(1.3rem, 5vw, 4rem); }
+.lana-page .lana-tuning-game__briefing > span,
+.lana-page .lana-tuning-game__runbar,
+.lana-page .lana-tuning-game__brief > span,
+.lana-page .lana-tuning-game__result > span { color: #b6d6c2; font: 500 .58rem/1.5 'DM Mono', Consolas, monospace; letter-spacing: .16em; text-transform: uppercase; }
+.lana-page .lana-tuning-game__briefing h3,
+.lana-page .lana-tuning-game__result h3 { margin: 1.2rem 0 .8rem; color: #eee9dc; font: 900 clamp(2.5rem, 5vw, 4.7rem) / .9 'Barlow Condensed', Impact, sans-serif; text-transform: uppercase; }
+.lana-page .lana-tuning-game__briefing p,
+.lana-page .lana-tuning-game__brief p,
+.lana-page .lana-tuning-game__result p { max-width: 720px; color: #c3cec6; font: 500 clamp(1rem, 1.55vw, 1.2rem)/1.7 Manrope, Arial, sans-serif; }
+.lana-page .lana-tuning-game__start,
+.lana-page .lana-tuning-game__capture,
+.lana-page .lana-tuning-game__next,
+.lana-page .lana-tuning-game__replay { min-height: 48px; margin-top: 1rem; padding: .8rem 1.1rem; border: 1px solid #a4c9ad80; color: #edf3e9; background: #10241b; font: 500 .61rem/1.4 'DM Mono', Consolas, monospace; letter-spacing: .12em; text-transform: uppercase; cursor: pointer; transition: border-color .2s ease, background .2s ease, transform .2s ease; }
+.lana-page .lana-tuning-game__start:hover,
+.lana-page .lana-tuning-game__capture:hover:not(:disabled),
+.lana-page .lana-tuning-game__next:hover,
+.lana-page .lana-tuning-game__replay:hover { border-color: #e3bc87; background: #1a3225; transform: translateY(-2px); }
+.lana-page .lana-tuning-game__start:focus-visible,
+.lana-page .lana-tuning-game__capture:focus-visible,
+.lana-page .lana-tuning-game__next:focus-visible,
+.lana-page .lana-tuning-game__replay:focus-visible,
+.lana-page .lana-tuning-game__dial input:focus-visible { outline: 2px solid #d4e7d3; outline-offset: 3px; }
+.lana-page .lana-tuning-game__runbar { display: flex; justify-content: space-between; gap: 1rem; padding-bottom: .8rem; border-bottom: 1px solid var(--tuning-line); }
+.lana-page .lana-tuning-game__runbar [data-lana-tuning-score] { color: #c7ab83; text-align: right; }
+.lana-page .lana-tuning-game__brief { margin: 1.5rem 0; padding: clamp(1.2rem, 3vw, 2rem); border: 1px solid #a4c9ad3d; background: linear-gradient(130deg, #15231bdb, #07100bf2); box-shadow: inset 3px 0 #c7ab83; }
+.lana-page .lana-tuning-game__brief h3 { margin: .7rem 0 .4rem; color: #f0e7d7; font: 700 clamp(2rem, 4vw, 3.4rem)/.95 'Barlow Condensed', Impact, sans-serif; text-transform: uppercase; }
+.lana-page .lana-tuning-game__brief p { margin: 0; }
+.lana-page .lana-tuning-game__dial { max-width: 720px; padding: clamp(1rem, 3vw, 1.8rem); border: 1px solid #a4c9ad38; background: #09140f; }
+.lana-page .lana-tuning-game__dial > label { display: flex; justify-content: space-between; gap: 1rem; color: #c7ab83; font: 500 .58rem/1.5 'DM Mono', Consolas, monospace; letter-spacing: .13em; }
+.lana-page .lana-tuning-game__dial output { color: #d9eedb; font-size: 1rem; }
+.lana-page .lana-tuning-game__dial input[type='range'] { display: block; width: 100%; height: 34px; margin: 1rem 0 .2rem; accent-color: #b6d6c2; cursor: ew-resize; }
+.lana-page .lana-tuning-game__scale { display: flex; justify-content: space-between; color: #769184; font: 500 .52rem/1.4 'DM Mono', Consolas, monospace; }
+.lana-page .lana-tuning-game__dial > p { margin: .7rem 0 1.4rem; color: #91a89b; font-size: .84rem; }
+.lana-page .lana-tuning-game__meter { display: grid; grid-template-columns: 1fr auto; gap: .55rem 1rem; align-items: center; }
+.lana-page .lana-tuning-game__meter label { color: #b6d6c2; font: 500 .52rem/1.4 'DM Mono', Consolas, monospace; letter-spacing: .13em; }
+.lana-page .lana-tuning-game__meter progress { grid-column: 1 / -1; width: 100%; height: 9px; border: 1px solid #a4c9ad4a; background: #07100c; accent-color: #b6d6c2; }
+.lana-page .lana-tuning-game__meter progress::-webkit-progress-bar { background: #07100c; }
+.lana-page .lana-tuning-game__meter progress::-webkit-progress-value { background: linear-gradient(90deg, #64836e, #b6d6c2); transition: width .2s ease; }
+.lana-page .lana-tuning-game__meter progress::-moz-progress-bar { background: linear-gradient(90deg, #64836e, #b6d6c2); }
+.lana-page .lana-tuning-game__meter > span { grid-column: 1 / -1; color: #c7ab83; font: 500 .52rem/1.4 'DM Mono', Consolas, monospace; letter-spacing: .1em; }
+.lana-page .lana-tuning-game__feedback { min-height: 1.8rem; max-width: 720px; margin: 1rem 0 0; color: #e1e9df; font: 500 .95rem/1.65 Manrope, Arial, sans-serif; }
+.lana-page .lana-tuning-game__capture:disabled { opacity: .5; cursor: default; }
+.lana-page .lana-tuning-game__result { text-align: center; }
+.lana-page .lana-tuning-game__result h3 { color: #b6d6c2; }
+.lana-page .lana-tuning-game__result p { margin-inline: auto; }
+.lana-page .lana-tuning-game [hidden] { display: none !important; }
+
+@media (max-width: 760px) {
+  .lana-page .lana-tuning-game { padding-block: 4.5rem; }
+  .lana-page .lana-tuning-game__heading { display: block; }
+  .lana-page .lana-tuning-game__heading > p { margin-top: 1.2rem; }
+  .lana-page .lana-tuning-game__console { min-height: 0; grid-template-columns: 5px minmax(0, 1fr); }
+  .lana-page .lana-tuning-game__briefing,
+  .lana-page .lana-tuning-game__run,
+  .lana-page .lana-tuning-game__result { padding: 1.1rem; }
+  .lana-page .lana-tuning-game__runbar { flex-direction: column; gap: .35rem; }
+  .lana-page .lana-tuning-game__runbar [data-lana-tuning-score] { text-align: left; }
+  .lana-page .lana-tuning-game__meter { grid-template-columns: 1fr; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .lana-page .lana-tuning-game__start,
+  .lana-page .lana-tuning-game__capture,
+  .lana-page .lana-tuning-game__next,
+  .lana-page .lana-tuning-game__replay,
+  .lana-page .lana-tuning-game__meter progress::-webkit-progress-value { transition: none; }
+}
