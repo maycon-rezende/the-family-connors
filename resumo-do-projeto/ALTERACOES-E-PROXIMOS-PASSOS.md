@@ -800,3 +800,9 @@
 - Sally recebeu um puzzle acessível para reordenar os três fatos confirmados da Ocorrência Zero.
 - As duas interações ficam nas páginas presentes e não acrescentam fatos ao cânone.
 - Próximo passo: revisão visual das cinco páginas interativas em desktop e celular.
+
+## Atualização de 4 de dezembro de 2026 — Ariani
+
+- Ariani recebeu Acordo sob pressão, um exercício opcional de mediação com três cenários hipotéticos e pontuação restrita à simulação.
+- As escolhas se apoiam nas capacidades de leitura de conflitos, negociação, análise de evidências e proteção civil já registradas no perfil.
+- Próximo passo: revisão visual das seis páginas interativas em desktop e celular; nenhuma missão ou lore nova foi estabelecida.

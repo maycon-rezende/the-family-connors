@@ -10,6 +10,7 @@
     />
     <link rel="stylesheet" href="era-extincao-presente/personagem-presente.css" />
     <link rel="stylesheet" href="era-extincao-presente/ariani-presente.css?v=7" />
+    <link rel="stylesheet" href="era-extincao-presente/ariani-mediation-game.css?v=1" />
     <link rel="stylesheet" href="css/present-responsive.css" />
     <link rel="stylesheet" href="css/site-cursor.css" />
     <link rel="stylesheet" href="css/character-distortion.css?v=1" />
@@ -133,6 +134,46 @@
           </article>
         </div>
       </section>
+      <section class="ariani-mediation-game" data-ariani-mediation-game aria-labelledby="ariani-mediation-title">
+        <header class="ariani-mediation-game__heading">
+          <span>AS-04 // EXERCÍCIO DE MEDIAÇÃO</span>
+          <h2 id="ariani-mediation-title">Acordo sob <em>pressão</em></h2>
+          <p>Três decisões sobre informação, segurança e negociação. Esta simulação é hipotética e não representa uma missão da história.</p>
+        </header>
+        <div class="ariani-mediation-game__console">
+          <div class="ariani-mediation-game__briefing" data-ariani-mediation-briefing>
+            <span>MESA DE MEDIAÇÃO // CENÁRIOS FICTÍCIOS</span>
+            <h3>Antes de aceitar uma proposta, leia o que ficou de fora.</h3>
+            <p>Em cada etapa, escolha como avançar. O exercício considera os princípios do dossiê: verificar informações, proteger o grupo e manter uma saída possível.</p>
+            <button class="ariani-mediation-game__start" type="button" data-ariani-mediation-start>ABRIR A MESA <span aria-hidden="true">→</span></button>
+          </div>
+          <div class="ariani-mediation-game__run" data-ariani-mediation-run hidden>
+            <div class="ariani-mediation-game__runbar">
+              <span data-ariani-mediation-stage>ETAPA 01 // 03</span>
+              <span data-ariani-mediation-score>ESCOLHAS ALINHADAS 0 / 3</span>
+            </div>
+            <article class="ariani-mediation-game__case" aria-labelledby="ariani-mediation-case-title">
+              <span>BRIEFING HIPOTÉTICO</span>
+              <h3 id="ariani-mediation-case-title" data-ariani-mediation-title></h3>
+              <p data-ariani-mediation-copy></p>
+            </article>
+            <p class="ariani-mediation-game__instructions">Escolha uma resposta. A consequência vale somente dentro deste exercício.</p>
+            <div class="ariani-mediation-game__choices" role="group" aria-label="Respostas possíveis">
+              <button class="ariani-mediation-game__choice" type="button" data-ariani-mediation-choice>Comparar o que foi dito.</button>
+              <button class="ariani-mediation-game__choice" type="button" data-ariani-mediation-choice>Revisar os termos.</button>
+              <button class="ariani-mediation-game__choice" type="button" data-ariani-mediation-choice>Manter uma saída.</button>
+            </div>
+            <p class="ariani-mediation-game__feedback" data-ariani-mediation-feedback role="status" aria-live="polite"></p>
+            <button class="ariani-mediation-game__next" type="button" data-ariani-mediation-next hidden>PRÓXIMO CENÁRIO <span aria-hidden="true">→</span></button>
+          </div>
+          <div class="ariani-mediation-game__result" data-ariani-mediation-result hidden>
+            <span>REGISTRO ENCERRADO // SIMULAÇÃO</span>
+            <h3 data-ariani-mediation-result-title>O acordo preservou suas bases.</h3>
+            <p data-ariani-mediation-result-copy></p>
+            <button class="ariani-mediation-game__replay" type="button" data-ariani-mediation-replay>REABRIR A MESA <span aria-hidden="true">↻</span></button>
+          </div>
+        </div>
+      </section>
       <section class="ariani-scenes" aria-labelledby="ariani-scenes-title">
         <header class="ariani-scenes__head">
           <div>
@@ -199,6 +240,7 @@
     </audio>
     <script src="js/personagem-theme.js?v=2" defer></script>
     <script src="era-extincao-presente/ariani-opening.js?v=3" defer></script>
+    <script src="era-extincao-presente/ariani-mediation-game.js?v=1" defer></script>
     <script src="era-extincao-presente/personagem-presente.js?v=2"></script>
     <script src="js/site-cursor.js" defer></script>
     <script src="js/character-distortion.js?v=1" defer></script>

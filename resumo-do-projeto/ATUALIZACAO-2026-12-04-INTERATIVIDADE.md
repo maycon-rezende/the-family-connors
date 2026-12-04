@@ -1,6 +1,6 @@
-# Atualização de 4 de dezembro de 2026 — minijogos de Lana e Sally
+# Atualização de 4 de dezembro de 2026 — minijogos e mediação
 
-Esta etapa acrescenta duas interações às páginas presentes, preservando as experiências anteriores de Lana e Sally. A nota de 3 de dezembro registra os jogos de Alice, Jack e Mark.
+Esta atualização registra as interações de Lana e Sally e o exercício hipotético de Ariani. A nota de 3 de dezembro registra os jogos de Alice, Jack e Mark.
 
 ## Lana — sintonia do sinal
 
@@ -17,8 +17,15 @@ Esta etapa acrescenta duas interações às páginas presentes, preservando as e
 - O jogador reordena três fatos já descritos no dossiê: Sally fica cercada pela horda e encontra Nicolai, que a salva; o resgate marca o começo de uma identidade nova para os dois.
 - Os controles de mover para cima/baixo funcionam por teclado. A resposta usa os mesmos fatos do perfil e não cria eventos nem muda a cronologia.
 
+## Ariani — exercício de mediação
+
+- Página: ariani-presente.html
+- Arquivos: era-extincao-presente/ariani-mediation-game.css e ariani-mediation-game.js.
+- Três cenários fictícios exploram verificação de relatos, negociação sem dividir o grupo e pausa para esclarecer termos e preservar uma saída.
+- As escolhas usam capacidades e princípios já descritos no perfil. Não reutilizam a proposta revisável da missão Frequência Morta nem criam acontecimentos canônicos.
+- Controles nativos, navegação por teclado, foco visível, feedback e layout responsivo; pontuação limitada ao exercício.
 ## Estado e continuidade
 
 - O checkpoint atualizado está em RETOMADA-2026-12-04.md.
-- A revisão visual das páginas de Lana, Sally, Alice, Jack e Mark ainda está pendente.
+- A revisão visual das páginas de Lana, Sally, Alice, Jack, Mark e Ariani ainda está pendente.
 - Nenhuma lore nova foi estabelecida. Esta atualização permanece independente de estatísticas oficiais.

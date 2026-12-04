@@ -779,3 +779,11 @@ Antes de `git add -A`, conferir arquivos novos e garantir que nenhum vídeo/arqu
 - A sequência da Sally deriva do relato já existente no dossiê e não acrescenta acontecimentos.
 - Os dois jogos são opcionais, têm foco visível, controles nativos e layouts responsivos; movimento reduzido desativa as transições.
 - Revisão visual no navegador ainda pendente; minijogos sem alteração de lore ou estatísticas oficiais.
+
+## Minijogo de mediação de Ariani — 4 de dezembro de 2026
+
+- ariani-presente.html carrega ariani-mediation-game.css e ariani-mediation-game.js depois da mesa de mediação do perfil.
+- Três etapas hipotéticas: comparar relatos antes de aceitar uma versão, negociar condições sem dividir o grupo e pausar para esclarecer pontos pendentes e preservar uma saída.
+- O conteúdo deriva das capacidades confirmadas de Ariani. A proposta narrativa Frequência Morta não é usada; a simulação não estabelece missão, cronologia nem resultado canônico.
+- Três decisões geram pontuação exclusiva do jogo. Os controles têm foco visível, navegação por teclado, feedback acessível e layout responsivo.
+- Revisão visual ainda pendente; não altera estatísticas oficiais.
