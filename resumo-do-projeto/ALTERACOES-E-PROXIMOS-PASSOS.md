@@ -824,3 +824,9 @@
 - Hellen recebeu um exercício opcional de revisão de três fichas fictícias, para identificar vínculos de identidade, detalhes de deslocamento e associação a espaço privado que devem ser ocultados.
 - O jogo é separado do painel de identidades e não usa a proposta revisável da Operação Espelho nem altera a lore ou estatísticas oficiais.
 - Próximo passo: revisão visual das nove páginas interativas em desktop e celular.
+
+## Atualização de 4 de dezembro de 2026 — Naomi
+
+- Naomi recebeu um exercício opcional para reconectar três redes abstratas, escolhendo enlaces entre nós fictícios até cada destino.
+- A topologia, os nomes e a pontuação são inventados. O jogo não representa coordenadas ou frequências reais, não altera o terminal existente e não acrescenta fatos às missões de Naomi.
+- Próximo passo: revisão visual das dez páginas interativas em desktop e celular.

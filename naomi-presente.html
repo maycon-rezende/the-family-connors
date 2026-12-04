@@ -10,6 +10,7 @@
     />
     <link rel="stylesheet" href="css/site-cursor.css" />
     <link rel="stylesheet" href="era-extincao-presente/naomi-presente.css?v=8" />
+    <link rel="stylesheet" href="era-extincao-presente/naomi-network-game.css" />
     <title>Naomi Yagami | Sinais Perdidos</title>
   </head>
   <body class="naomi-intel">
@@ -200,6 +201,81 @@
         </div>
       </section>
 
+      <section
+        class="naomi-network-game"
+        aria-labelledby="naomi-network-game-title"
+        data-naomi-network-game
+      >
+        <header class="naomi-network-game__heading">
+          <span class="naomi-kicker">SIMULAÇÃO DE REDE // FICÇÃO</span>
+          <h2 id="naomi-network-game-title">RECOMPONHA<br /><em>A CONEXÃO.</em></h2>
+          <p>
+            Siga os enlaces disponíveis e leve o sinal da origem ao abrigo em três redes
+            esquemáticas.
+          </p>
+        </header>
+
+        <div class="naomi-network-game__console">
+          <div class="naomi-network-game__intro" data-network-intro>
+            <span>EXERCÍCIO // 3 REDES ABSTRATAS</span>
+            <p>
+              Nós e conexões são inventados para o jogo. Não representam frequências, coordenadas,
+              locais ou transmissões reais; o resultado não altera os registros de Naomi.
+            </p>
+            <button type="button" data-network-start>ABRIR PAINEL</button>
+          </div>
+
+          <div class="naomi-network-game__round" data-network-round hidden>
+            <div class="naomi-network-game__meta">
+              <span data-network-progress>REDE 1 / 3</span>
+              <span>REDES RESTAURADAS <b data-network-score>0</b></span>
+            </div>
+            <p
+              class="naomi-network-game__path"
+              data-network-path
+              role="status"
+              aria-live="polite"
+            ></p>
+            <div class="naomi-network-game__current">
+              <span>NÓ ATUAL</span>
+              <strong data-network-current></strong>
+            </div>
+            <p class="naomi-network-game__instruction">ESCOLHA UM ENLACE DISPONÍVEL</p>
+            <div
+              class="naomi-network-game__options"
+              data-network-options
+              role="group"
+              aria-label="Nós conectados ao ponto atual"
+            ></div>
+            <p
+              class="naomi-network-game__feedback"
+              data-network-feedback
+              role="status"
+              aria-live="polite"
+              hidden
+            ></p>
+            <button
+              class="naomi-network-game__next"
+              type="button"
+              data-network-next
+              hidden
+            >PRÓXIMA REDE</button>
+          </div>
+
+          <div
+            class="naomi-network-game__result"
+            data-network-result
+            aria-live="polite"
+            hidden
+          >
+            <span>PAINEL ENCERRADO</span>
+            <h3 data-network-result-title></h3>
+            <p data-network-result-copy></p>
+            <button type="button" data-network-replay>RECOMEÇAR</button>
+          </div>
+        </div>
+      </section>
+
       <section class="naomi-link" aria-labelledby="naomi-link-title">
         <div class="naomi-link__copy" data-reveal>
           <span class="naomi-kicker">OPERAÇÃO ESPELHO // LEITURA CRUZADA</span>
@@ -283,6 +359,7 @@
       <source src="audio/theme-naomi-presente.mp3" type="audio/mpeg" />
     </audio>
     <script src="js/personagem-theme.js?v=2" defer></script>
+    <script src="era-extincao-presente/naomi-network-game.js" defer></script>
     <script src="era-extincao-presente/naomi-presente.js"></script>
     <script src="era-extincao-presente/naomi-opening.js?v=3" defer></script>
     <script src="js/site-cursor.js" defer></script>

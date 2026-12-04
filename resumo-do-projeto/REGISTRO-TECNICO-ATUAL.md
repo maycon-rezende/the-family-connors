@@ -811,3 +811,11 @@ Antes de `git add -A`, conferir arquivos novos e garantir que nenhum vídeo/arqu
 - A pontuação é local ao exercício. Os dados são inventados e não acrescentam missão, evento ou estatística oficial.
 - Botões nativos, foco de teclado, feedback com anúncio acessível, layout responsivo e movimento reduzido.
 - Revisão visual no navegador ainda pendente.
+
+## Minijogo de rede de Naomi — 4 de dezembro de 2026
+
+- naomi-presente.html carrega naomi-network-game.css e naomi-network-game.js depois do terminal de sinais, sem substituir seus três canais.
+- Três circuitos direcionais inventados pedem que a pessoa percorra nós conectados até o destino; caminhos interrompidos podem ser reiniciados.
+- Nós, conexões e pontuação são fictícios e locais ao exercício. Não há frequência, coordenada, missão ou estatística real.
+- Controles nativos, navegação por teclado, feedback acessível, layout responsivo e movimento reduzido.
+- Revisão visual no navegador ainda pendente.

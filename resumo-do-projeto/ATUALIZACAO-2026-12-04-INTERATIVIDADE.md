@@ -49,8 +49,15 @@ Esta atualização registra as interações de Lana e Sally e o exercício hipot
 - Os nomes, locais e registros do exercício são fictícios; a pontuação é exclusiva do jogo. A atividade não altera o painel de identidades, os feitos do dossiê nem a lore, e não depende da proposta revisável da Operação Espelho.
 - Controles nativos, foco de teclado, feedback acessível, layout responsivo e movimento reduzido.
 
+## Naomi — reconstrução de rede
+
+- Página: naomi-presente.html
+- Arquivos: era-extincao-presente/naomi-network-game.css e naomi-network-game.js.
+- O jogador atravessa três topologias fictícias, escolhendo enlaces conectados para levar cada sinal ao destino.
+- Nós e conexões são abstratos; não representam coordenadas, frequências ou transmissões reais. A pontuação é exclusiva do jogo, que fica separado do terminal e não acrescenta fatos às missões.
+- Botões nativos, foco de teclado, feedback acessível, layout responsivo e movimento reduzido.
 ## Estado e continuidade
 
 - O checkpoint atualizado está em RETOMADA-2026-12-04.md.
-- A revisão visual das páginas de Lana, Sally, Alice, Jack, Mark, Ariani, Britney, Jully e Hellen ainda está pendente.
+- A revisão visual das páginas de Lana, Sally, Alice, Jack, Mark, Ariani, Britney, Jully, Hellen e Naomi ainda está pendente.
 - Nenhuma lore nova foi estabelecida. Esta atualização permanece independente de estatísticas oficiais.
