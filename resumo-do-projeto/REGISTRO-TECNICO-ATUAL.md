@@ -803,3 +803,11 @@ Antes de `git add -A`, conferir arquivos novos e garantir que nenhum vídeo/arqu
 - Todos os padrões são fictícios; não representam frequências, códigos ou transmissões reais. A atividade não altera os três canais narrativos nem recorre à proposta revisável sobre o noivo de Jully.
 - Controles nativos com suporte a teclado, foco visível, feedback acessível e layout responsivo; placar local limitado ao exercício.
 - Nenhuma lore nova foi criada; revisão visual ainda pendente.
+
+## Minijogo de revisão de arquivo de Hellen — 4 de dezembro de 2026
+
+- hellen-presente.html carrega hellen-archive-game.css e hellen-archive-game.js depois da seção de habilidades, mantendo separado o painel de identidades.
+- Três fichas fictícias pedem que o jogador escolha um trecho a ocultar: vínculo entre codinome e identidade, detalhe de deslocamento ou ligação a espaço privado.
+- A pontuação é local ao exercício. Os dados são inventados e não acrescentam missão, evento ou estatística oficial.
+- Botões nativos, foco de teclado, feedback com anúncio acessível, layout responsivo e movimento reduzido.
+- Revisão visual no navegador ainda pendente.

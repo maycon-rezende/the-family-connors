@@ -1,0 +1,232 @@
+body.hellen-wren .hellen-archive-game {
+  position: relative;
+  overflow: hidden;
+  padding: clamp(4.5rem, 8vw, 7.2rem) 7vw;
+  border-block: 1px solid var(--hellen-line);
+  background:
+    radial-gradient(circle at 82% 18%, rgba(209, 132, 80, 0.13), transparent 28%),
+    linear-gradient(135deg, #121117, #1a1418 54%, #0d0d12);
+}
+
+body.hellen-wren .hellen-archive-game::before {
+  position: absolute;
+  inset: 0;
+  content: '';
+  pointer-events: none;
+  opacity: 0.16;
+  background:
+    linear-gradient(rgba(209, 132, 80, 0.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(142, 167, 163, 0.06) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: linear-gradient(90deg, #000, transparent 92%);
+}
+
+body.hellen-wren .hellen-archive-game__heading,
+body.hellen-wren .hellen-archive-game__console {
+  position: relative;
+  z-index: 1;
+  width: min(1120px, 100%);
+  margin-inline: auto;
+}
+
+body.hellen-wren .hellen-archive-game__heading {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(250px, 0.72fr);
+  align-items: end;
+  gap: 1rem 3rem;
+  margin-bottom: 2.3rem;
+}
+
+body.hellen-wren .hellen-archive-game__heading > span {
+  grid-column: 1 / -1;
+}
+
+body.hellen-wren .hellen-archive-game__heading h2 {
+  margin: 0;
+  color: var(--hellen-paper);
+  font: 700 clamp(2.8rem, 7vw, 6rem)/0.82 'Barlow Condensed', sans-serif;
+}
+
+body.hellen-wren .hellen-archive-game__heading h2 em {
+  color: transparent;
+  font-style: normal;
+  -webkit-text-stroke: 1px var(--hellen-brass);
+  text-shadow: 0 0 22px rgba(209, 132, 80, 0.2);
+}
+
+body.hellen-wren .hellen-archive-game__heading p,
+body.hellen-wren .hellen-archive-game__intro p,
+body.hellen-wren .hellen-archive-game__feedback,
+body.hellen-wren .hellen-archive-game__result p {
+  max-width: 39rem;
+  margin: 0 0 0.3rem;
+  color: #c4bab0;
+  font: 500 0.94rem/1.75 'Manrope', Arial, sans-serif;
+}
+
+body.hellen-wren .hellen-archive-game__console {
+  min-height: 290px;
+  padding: clamp(1.2rem, 4vw, 3rem);
+  border: 1px solid rgba(209, 132, 80, 0.3);
+  background: linear-gradient(135deg, rgba(28, 22, 24, 0.97), rgba(12, 12, 16, 0.97));
+  box-shadow: 0 25px 70px rgba(0, 0, 0, 0.34), inset 0 0 44px rgba(209, 132, 80, 0.035);
+}
+
+body.hellen-wren .hellen-archive-game__intro,
+body.hellen-wren .hellen-archive-game__round,
+body.hellen-wren .hellen-archive-game__result {
+  max-width: 760px;
+  padding-block: 0.8rem;
+}
+
+body.hellen-wren .hellen-archive-game__intro > span,
+body.hellen-wren .hellen-archive-game__meta,
+body.hellen-wren .hellen-archive-game__result > span {
+  color: #e0ad7e;
+  font: 500 0.54rem/1.5 'DM Mono', monospace;
+  letter-spacing: 0.15em;
+}
+
+body.hellen-wren .hellen-archive-game__round h3,
+body.hellen-wren .hellen-archive-game__result h3 {
+  margin: 0.8rem 0 1.2rem;
+  color: var(--hellen-paper);
+  font: 600 clamp(1.7rem, 3.5vw, 2.5rem)/1.12 'Playfair Display', Georgia, serif;
+}
+
+body.hellen-wren .hellen-archive-game__meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+body.hellen-wren .hellen-archive-game__meta b {
+  color: var(--hellen-paper);
+  font-weight: 500;
+}
+
+body.hellen-wren .hellen-archive-game__options {
+  display: grid;
+  gap: 0.7rem;
+}
+
+body.hellen-wren .hellen-archive-game__option {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  width: 100%;
+  min-height: 60px;
+  padding: 0.95rem 1rem;
+  border: 1px solid rgba(209, 132, 80, 0.22);
+  color: var(--hellen-paper);
+  background: rgba(242, 230, 216, 0.035);
+  font: 500 0.86rem/1.55 'Manrope', Arial, sans-serif;
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 160ms ease, background-color 160ms ease, transform 160ms ease;
+}
+
+body.hellen-wren .hellen-archive-game__option small {
+  flex: 0 0 auto;
+  color: var(--hellen-brass);
+  font: 500 0.52rem/1 'DM Mono', monospace;
+  letter-spacing: 0.13em;
+}
+
+body.hellen-wren .hellen-archive-game__option:hover:not(:disabled) {
+  border-color: var(--hellen-brass);
+  background: rgba(209, 132, 80, 0.09);
+  transform: translateX(3px);
+}
+
+body.hellen-wren .hellen-archive-game__option:disabled {
+  cursor: default;
+  opacity: 0.7;
+}
+
+body.hellen-wren .hellen-archive-game__option.is-correct {
+  border-color: var(--hellen-smoke);
+  background: rgba(142, 167, 163, 0.12);
+  opacity: 1;
+}
+
+body.hellen-wren .hellen-archive-game__option.is-selected {
+  border-color: var(--hellen-ember);
+  background: rgba(166, 85, 77, 0.14);
+  opacity: 1;
+}
+
+body.hellen-wren .hellen-archive-game__feedback {
+  margin-top: 1.1rem;
+  padding-left: 0.9rem;
+  border-left: 2px solid var(--hellen-smoke);
+}
+
+body.hellen-wren .hellen-archive-game__feedback[data-state='incorrect'] {
+  border-color: var(--hellen-ember);
+}
+
+body.hellen-wren .hellen-archive-game__intro button,
+body.hellen-wren .hellen-archive-game__next,
+body.hellen-wren .hellen-archive-game__result button {
+  min-height: 48px;
+  margin-top: 1.1rem;
+  padding: 0.8rem 1.1rem;
+  border: 1px solid var(--hellen-brass);
+  color: var(--hellen-paper);
+  background: rgba(209, 132, 80, 0.1);
+  font: 500 0.56rem/1.4 'DM Mono', monospace;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background-color 160ms ease, border-color 160ms ease;
+}
+
+body.hellen-wren .hellen-archive-game__intro button:hover,
+body.hellen-wren .hellen-archive-game__next:hover,
+body.hellen-wren .hellen-archive-game__result button:hover {
+  border-color: #f0b47f;
+  background: rgba(209, 132, 80, 0.2);
+}
+
+body.hellen-wren .hellen-archive-game button:focus-visible {
+  outline: 2px solid #f0b47f;
+  outline-offset: 4px;
+}
+
+body.hellen-wren .hellen-archive-game [hidden] {
+  display: none !important;
+}
+
+@media (max-width: 720px) {
+  body.hellen-wren .hellen-archive-game {
+    padding-inline: 1.25rem;
+  }
+
+  body.hellen-wren .hellen-archive-game__heading {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  body.hellen-wren .hellen-archive-game__heading > span {
+    grid-column: auto;
+  }
+
+  body.hellen-wren .hellen-archive-game__meta {
+    flex-wrap: wrap;
+  }
+
+  body.hellen-wren .hellen-archive-game__option {
+    align-items: flex-start;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body.hellen-wren .hellen-archive-game *,
+  body.hellen-wren .hellen-archive-game *::before,
+  body.hellen-wren .hellen-archive-game *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}

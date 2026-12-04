@@ -12,6 +12,7 @@
     <link rel="stylesheet" href="css/character-distortion.css?v=2" />
     <link rel="stylesheet" href="era-extincao-presente/hellen-opening.css?v=2" />
     <link rel="stylesheet" href="era-extincao-presente/hellen-presente.css" />
+    <link rel="stylesheet" href="era-extincao-presente/hellen-archive-game.css" />
 <script src="era-extincao-presente/hellen-opening.js?v=2" defer></script>
     <noscript>
       <style>
@@ -227,6 +228,68 @@
         </div>
       </section>
 
+      <section
+        class="hellen-archive-game"
+        aria-labelledby="hellen-archive-game-title"
+        data-hellen-archive-game
+      >
+        <header class="hellen-archive-game__heading">
+          <span class="hellen-kicker">EXERCÍCIO DE ARQUIVO // FICÇÃO</span>
+          <h2 id="hellen-archive-game-title">O QUE PRECISA<br /><em>DESAPARECER?</em></h2>
+          <p>
+            Revise três fichas simuladas e escolha o fragmento que deve ser ocultado para proteger
+            uma identidade, um deslocamento ou um espaço privado.
+          </p>
+        </header>
+        <div class="hellen-archive-game__console">
+          <div class="hellen-archive-game__intro" data-archive-intro>
+            <span>SIMULAÇÃO // 3 FICHAS FICTÍCIAS</span>
+            <p>
+              Os nomes, registros e locais deste exercício foram inventados. A pontuação vale apenas
+              nesta atividade e não altera o dossiê de Hellen.
+            </p>
+            <button type="button" data-archive-start>INICIAR REVISÃO</button>
+          </div>
+          <div class="hellen-archive-game__round" data-archive-round hidden>
+            <div class="hellen-archive-game__meta">
+              <span data-archive-progress>FICHA 1 / 3</span>
+              <span>LEITURAS CORRETAS <b data-archive-score>0</b></span>
+            </div>
+            <h3 data-archive-question></h3>
+            <div
+              class="hellen-archive-game__options"
+              data-archive-options
+              role="group"
+              aria-label="Trechos fictícios para revisar"
+            ></div>
+            <p
+              class="hellen-archive-game__feedback"
+              data-archive-feedback
+              role="status"
+              aria-live="polite"
+              hidden
+            ></p>
+            <button
+              class="hellen-archive-game__next"
+              type="button"
+              data-archive-next
+              hidden
+            >PRÓXIMA FICHA</button>
+          </div>
+          <div
+            class="hellen-archive-game__result"
+            data-archive-result
+            aria-live="polite"
+            hidden
+          >
+            <span>REVISÃO CONCLUÍDA</span>
+            <h3 data-archive-result-title></h3>
+            <p data-archive-result-copy></p>
+            <button type="button" data-archive-replay>REVER AS FICHAS</button>
+          </div>
+        </div>
+      </section>
+
       <section class="hellen-feats" aria-labelledby="hellen-feats-title">
         <header data-reveal>
           <span class="hellen-kicker">FEITOS PRESERVADOS // REGISTROS PARCIAIS</span>
@@ -313,6 +376,7 @@
       <source src="audio/theme-hellen-presente.mp3" type="audio/mpeg" />
     </audio>
 
+    <script src="era-extincao-presente/hellen-archive-game.js" defer></script>
     <script src="era-extincao-presente/hellen-presente.js"></script>
     <script src="js/personagem-theme.js" defer></script>
     <script src="js/site-cursor.js" defer></script>

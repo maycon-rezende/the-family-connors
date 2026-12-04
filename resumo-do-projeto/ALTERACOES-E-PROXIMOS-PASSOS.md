@@ -818,3 +818,9 @@
 - Jully recebeu um exercício opcional de comparação de padrões visuais de sinal, separado do painel de três canais.
 - Os pulsos são fictícios, não correspondem a códigos ou frequências reais e não acrescentam fatos ao dossiê.
 - Próximo passo: revisão visual das oito páginas interativas em desktop e celular.
+
+## Atualização de 4 de dezembro de 2026 — Hellen
+
+- Hellen recebeu um exercício opcional de revisão de três fichas fictícias, para identificar vínculos de identidade, detalhes de deslocamento e associação a espaço privado que devem ser ocultados.
+- O jogo é separado do painel de identidades e não usa a proposta revisável da Operação Espelho nem altera a lore ou estatísticas oficiais.
+- Próximo passo: revisão visual das nove páginas interativas em desktop e celular.

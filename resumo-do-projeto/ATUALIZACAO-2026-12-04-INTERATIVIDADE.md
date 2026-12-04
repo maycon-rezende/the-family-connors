@@ -41,8 +41,16 @@ Esta atualização registra as interações de Lana e Sally e o exercício hipot
 - Os padrões são fictícios e não representam frequências, códigos ou transmissões reais. O exercício é separado do painel narrativo de canais e não usa a proposta revisável sobre o noivo de Jully.
 - Controles nativos, navegação por teclado, foco visível, feedback acessível e layout responsivo.
 
+## Hellen — revisão de arquivo
+
+- Página: hellen-presente.html
+- Arquivos: era-extincao-presente/hellen-archive-game.css e hellen-archive-game.js.
+- O jogador revisa três fichas simuladas e escolhe qual trecho ocultar para proteger uma identidade, um deslocamento ou um espaço privado.
+- Os nomes, locais e registros do exercício são fictícios; a pontuação é exclusiva do jogo. A atividade não altera o painel de identidades, os feitos do dossiê nem a lore, e não depende da proposta revisável da Operação Espelho.
+- Controles nativos, foco de teclado, feedback acessível, layout responsivo e movimento reduzido.
+
 ## Estado e continuidade
 
 - O checkpoint atualizado está em RETOMADA-2026-12-04.md.
-- A revisão visual das páginas de Lana, Sally, Alice, Jack, Mark, Ariani, Britney e Jully ainda está pendente.
+- A revisão visual das páginas de Lana, Sally, Alice, Jack, Mark, Ariani, Britney, Jully e Hellen ainda está pendente.
 - Nenhuma lore nova foi estabelecida. Esta atualização permanece independente de estatísticas oficiais.
