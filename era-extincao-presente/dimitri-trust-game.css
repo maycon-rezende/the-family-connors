@@ -1,0 +1,226 @@
+body.dimitri-file .dimitri-trust-game {
+  position: relative;
+  overflow: hidden;
+  padding: clamp(4.5rem, 8vw, 7.2rem) 7vw;
+  border-block: 1px solid var(--line);
+  background:
+    radial-gradient(circle at 84% 18%, rgba(155, 203, 217, 0.12), transparent 29%),
+    linear-gradient(135deg, #101720, #14202b 54%, #090d13);
+}
+
+body.dimitri-file .dimitri-trust-game::before {
+  position: absolute;
+  inset: 0;
+  content: '';
+  pointer-events: none;
+  opacity: 0.18;
+  background:
+    linear-gradient(rgba(155, 203, 217, 0.075) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(189, 90, 80, 0.055) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: linear-gradient(90deg, #000, transparent 92%);
+}
+
+body.dimitri-file .dimitri-trust-game__heading,
+body.dimitri-file .dimitri-trust-game__console {
+  position: relative;
+  z-index: 1;
+  width: min(1120px, 100%);
+  margin-inline: auto;
+}
+
+body.dimitri-file .dimitri-trust-game__heading {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(250px, 0.72fr);
+  align-items: end;
+  gap: 1rem 3rem;
+  margin-bottom: 2.3rem;
+}
+
+body.dimitri-file .dimitri-trust-game__heading > span {
+  grid-column: 1 / -1;
+}
+
+body.dimitri-file .dimitri-trust-game__heading h2 {
+  margin: 0;
+  color: var(--paper);
+  font: 700 clamp(2.8rem, 7vw, 6rem)/0.82 'Barlow Condensed', sans-serif;
+  letter-spacing: -0.04em;
+}
+
+body.dimitri-file .dimitri-trust-game__heading h2 em {
+  color: transparent;
+  font-style: normal;
+  -webkit-text-stroke: 1px var(--ice);
+  text-shadow: 0 0 22px rgba(155, 203, 217, 0.22);
+}
+
+body.dimitri-file .dimitri-trust-game__heading p,
+body.dimitri-file .dimitri-trust-game__intro p,
+body.dimitri-file .dimitri-trust-game__brief,
+body.dimitri-file .dimitri-trust-game__feedback,
+body.dimitri-file .dimitri-trust-game__result p {
+  max-width: 39rem;
+  margin: 0 0 0.3rem;
+  color: #c8d2d5;
+  font: 500 0.94rem/1.75 'Manrope', Arial, sans-serif;
+}
+
+body.dimitri-file .dimitri-trust-game__console {
+  min-height: 300px;
+  padding: clamp(1.2rem, 4vw, 3rem);
+  border: 1px solid rgba(155, 203, 217, 0.28);
+  background: linear-gradient(135deg, rgba(19, 31, 42, 0.97), rgba(8, 13, 19, 0.97));
+  box-shadow: 0 25px 70px rgba(0, 0, 0, 0.34), inset 0 0 44px rgba(155, 203, 217, 0.035);
+}
+
+body.dimitri-file .dimitri-trust-game__intro,
+body.dimitri-file .dimitri-trust-game__round,
+body.dimitri-file .dimitri-trust-game__result {
+  max-width: 760px;
+  padding-block: 0.8rem;
+}
+
+body.dimitri-file .dimitri-trust-game__intro > span,
+body.dimitri-file .dimitri-trust-game__meta,
+body.dimitri-file .dimitri-trust-game__result > span {
+  color: var(--ice);
+  font: 500 0.54rem/1.5 'DM Mono', monospace;
+  letter-spacing: 0.15em;
+}
+
+body.dimitri-file .dimitri-trust-game__meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+body.dimitri-file .dimitri-trust-game__meta b {
+  color: #f0dfcf;
+  font-weight: 500;
+}
+
+body.dimitri-file .dimitri-trust-game__brief {
+  margin-top: 1.45rem;
+  color: #e0e5dd;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(1.15rem, 2vw, 1.48rem);
+}
+
+body.dimitri-file .dimitri-trust-game__round h3,
+body.dimitri-file .dimitri-trust-game__result h3 {
+  margin: 0.8rem 0 1rem;
+  color: var(--paper);
+  font: 600 clamp(1.55rem, 3vw, 2.25rem)/1.15 'Playfair Display', Georgia, serif;
+}
+
+body.dimitri-file .dimitri-trust-game__options {
+  display: grid;
+  gap: 0.65rem;
+}
+
+body.dimitri-file .dimitri-trust-game__option {
+  width: 100%;
+  min-height: 54px;
+  padding: 0.85rem 1rem;
+  border: 1px solid rgba(155, 203, 217, 0.23);
+  color: var(--paper);
+  background: rgba(155, 203, 217, 0.045);
+  font: 500 0.84rem/1.55 'Manrope', Arial, sans-serif;
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 160ms ease, background-color 160ms ease, transform 160ms ease;
+}
+
+body.dimitri-file .dimitri-trust-game__option:hover:not(:disabled) {
+  border-color: var(--ice);
+  background: rgba(155, 203, 217, 0.11);
+  transform: translateX(3px);
+}
+
+body.dimitri-file .dimitri-trust-game__option:disabled {
+  cursor: default;
+  opacity: 0.72;
+}
+
+body.dimitri-file .dimitri-trust-game__option.is-correct {
+  border-color: #78b7aa;
+  background: rgba(120, 183, 170, 0.13);
+  opacity: 1;
+}
+
+body.dimitri-file .dimitri-trust-game__option.is-selected {
+  border-color: var(--red);
+  background: rgba(189, 90, 80, 0.12);
+  opacity: 1;
+}
+
+body.dimitri-file .dimitri-trust-game__feedback {
+  margin-top: 1rem;
+  padding-left: 0.9rem;
+  border-left: 2px solid #78b7aa;
+}
+
+body.dimitri-file .dimitri-trust-game__feedback[data-state='incorrect'] {
+  border-color: var(--red);
+}
+
+body.dimitri-file .dimitri-trust-game__intro button,
+body.dimitri-file .dimitri-trust-game__next,
+body.dimitri-file .dimitri-trust-game__result button {
+  min-height: 48px;
+  margin-top: 1.1rem;
+  padding: 0.8rem 1.1rem;
+  border: 1px solid var(--ice);
+  color: var(--paper);
+  background: rgba(155, 203, 217, 0.09);
+  font: 500 0.56rem/1.4 'DM Mono', monospace;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background-color 160ms ease, border-color 160ms ease;
+}
+
+body.dimitri-file .dimitri-trust-game__intro button:hover,
+body.dimitri-file .dimitri-trust-game__next:hover,
+body.dimitri-file .dimitri-trust-game__result button:hover {
+  border-color: #e2aaa3;
+  background: rgba(189, 90, 80, 0.17);
+}
+
+body.dimitri-file .dimitri-trust-game button:focus-visible {
+  outline: 2px solid #e2e8dc;
+  outline-offset: 4px;
+}
+
+body.dimitri-file .dimitri-trust-game [hidden] {
+  display: none !important;
+}
+
+@media (max-width: 720px) {
+  body.dimitri-file .dimitri-trust-game {
+    padding-inline: 1.25rem;
+  }
+
+  body.dimitri-file .dimitri-trust-game__heading {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  body.dimitri-file .dimitri-trust-game__heading > span {
+    grid-column: auto;
+  }
+
+  body.dimitri-file .dimitri-trust-game__meta {
+    flex-wrap: wrap;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body.dimitri-file .dimitri-trust-game *,
+  body.dimitri-file .dimitri-trust-game *::before,
+  body.dimitri-file .dimitri-trust-game *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}

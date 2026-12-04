@@ -836,3 +836,9 @@
 - Luke recebeu um exercício opcional de revisão de planos fictícios, encontrando uma verificação ausente entre saída alternativa, teste de ferramenta e reavaliação após mudança no cenário.
 - O jogo é independente do rádio e do mapa do perfil e não usa a proposta revisável da Operação Resgate como fato.
 - Próximo passo: revisão visual das onze páginas interativas em desktop e celular.
+
+## Atualização de 4 de dezembro de 2026 — Dimitri
+
+- Dimitri recebeu um exercício opcional de três escolhas hipotéticas sobre apoiar Anya sem assumir as decisões dela.
+- O jogo não acrescenta cenas, missões, informações sobre a antiga função de Dimitri na KGB nem estatísticas.
+- Próximo passo: revisão visual das doze páginas interativas em desktop e celular.

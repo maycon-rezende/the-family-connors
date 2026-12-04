@@ -827,3 +827,11 @@ Antes de `git add -A`, conferir arquivos novos e garantir que nenhum vídeo/arqu
 - O jogo não reconstrói a Operação Resgate nem qualquer outra missão; pontuação local, sem alteração de lore ou dados do perfil.
 - Controles nativos, foco de teclado, feedback acessível, layout responsivo e movimento reduzido.
 - Revisão visual no navegador ainda pendente.
+
+## Minijogo de confiança de Dimitri — 4 de dezembro de 2026
+
+- dimitri-arquivo.html carrega dimitri-trust-game.css e dimitri-trust-game.js após as competências, mantendo o painel de família, Anya e KGB intacto.
+- Três respostas em situações hipotéticas exploram escuta, apoio e respeito à autonomia adulta de Anya.
+- As cenas são inventadas, a pontuação é local e a atividade não cria acontecimento, missão, função na KGB ou estatística.
+- Controles nativos, foco de teclado, feedback acessível, layout responsivo e movimento reduzido.
+- Revisão visual no navegador ainda pendente.

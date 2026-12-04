@@ -1,6 +1,6 @@
 # Atualização de 4 de dezembro de 2026 — interações de personagens
 
-Esta atualização registra os minijogos de Lana, Sally, Ariani, Britney, Jully, Hellen, Naomi e Luke. A nota de 3 de dezembro registra as interações de Alice, Jack e Mark.
+Esta atualização registra os minijogos de Lana, Sally, Ariani, Britney, Jully, Hellen, Naomi, Luke e Dimitri. A nota de 3 de dezembro registra as interações de Alice, Jack e Mark.
 
 ## Lana — sintonia do sinal
 
@@ -65,8 +65,16 @@ Esta atualização registra os minijogos de Lana, Sally, Ariani, Britney, Jully,
 - O exercício é independente dos canais de rádio e mapa e não reconstrói a Operação Resgate nem cria missão, lore ou estatísticas.
 - Botões nativos, foco de teclado, feedback acessível, layout responsivo e movimento reduzido.
 
+## Dimitri — exercício de confiança
+
+- Página: dimitri-arquivo.html
+- Arquivos: era-extincao-presente/dimitri-trust-game.css e dimitri-trust-game.js.
+- Três situações inventadas exploram como Dimitri pode apoiar Anya, adulta, sem assumir as decisões dela.
+- O exercício é hipotético, não reconstrói cenas ou missões e não modifica o painel de fragmentos, a lore ou estatísticas.
+- Botões nativos, foco de teclado, feedback acessível, layout responsivo e movimento reduzido.
+
 ## Estado e continuidade
 
 - O checkpoint atualizado está em RETOMADA-2026-12-04.md.
-- A revisão visual das páginas de Lana, Sally, Alice, Jack, Mark, Ariani, Britney, Jully, Hellen, Naomi e Luke ainda está pendente.
+- A revisão visual das páginas de Lana, Sally, Alice, Jack, Mark, Ariani, Britney, Jully, Hellen, Naomi, Luke e Dimitri ainda está pendente.
 - Nenhuma lore nova foi estabelecida. Esta atualização permanece independente de estatísticas oficiais.

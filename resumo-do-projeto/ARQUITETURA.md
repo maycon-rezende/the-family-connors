@@ -81,6 +81,7 @@
 | `hellen-presente.html` | `hellen-registros.html` | `era-extincao-presente/hellen-presente.css/js`, `era-extincao-presente/hellen-archive-game.css/js` |
 | `naomi-presente.html` | `naomi-registros.html` | `era-extincao-presente/naomi-presente.css/js`, `era-extincao-presente/naomi-network-game.css/js` |
 | `luke-presente.html` | `luke-registros.html` | `era-extincao-presente/luke-presente.css/js`, `era-extincao-presente/luke-plan-game.css/js` |
+| `dimitri-arquivo.html` | `dimitri-registros.html` | `era-extincao-presente/dimitri-arquivo.css/js`, `era-extincao-presente/dimitri-trust-game.css/js` |
 | `bobby-presente.html` | `bobby-registros.html` | `era-extincao-presente/bobby-presente.css`, `css/bobby-registros.css`, `js/bobby-registros.js` |
 | `brian-presente.html` | Arquivo visual de quinze registros, trajetória FBI/Hellsings, ficha operacional coletiva e especialidades de Brian | `era-extincao-presente/brian-presente.css` |
 | `john-presente.html` | Dossiê de John Bertolai Winchester, trajetória FBI/Hellsings, ficha operacional coletiva, funções e frase final | `era-extincao-presente/john-presente.css` |

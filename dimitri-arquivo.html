@@ -7,6 +7,7 @@
     <meta name="description" content="Dossiê de Dimitri Volkov Belov: ex-agente russo da KGB, sobrevivente e pai de Anya Belova." />
     <link rel="stylesheet" href="css/site-cursor.css" />
     <link rel="stylesheet" href="era-extincao-presente/dimitri-arquivo.css?v=20261115-atmosphere" />
+    <link rel="stylesheet" href="era-extincao-presente/dimitri-trust-game.css" />
     <link rel="stylesheet" href="css/present-responsive.css" />
     <link rel="stylesheet" href="era-extincao-presente/dimitri-opening.css?v=1" />
     <script src="era-extincao-presente/dimitri-opening.js?v=1" defer></script>
@@ -107,6 +108,67 @@
         </div>
       </section>
 
+      <section
+        class="dimitri-trust-game"
+        aria-labelledby="dimitri-trust-game-title"
+        data-dimitri-trust-game
+      >
+        <header class="dimitri-trust-game__heading">
+          <span class="dimitri-kicker">EXERCÍCIO DE CONFIANÇA // FICÇÃO</span>
+          <h2 id="dimitri-trust-game-title">CAMINHAR<br /><em>AO LADO.</em></h2>
+          <p>
+            Em três situações imaginadas, escolha como Dimitri pode apoiar Anya sem tomar as
+            decisões dela.
+          </p>
+        </header>
+
+        <div class="dimitri-trust-game__console">
+          <div class="dimitri-trust-game__intro" data-trust-intro>
+            <span>SIMULAÇÃO // 3 CENÁRIOS HIPOTÉTICOS</span>
+            <p>
+              Anya tem 35 anos e autonomia própria. Estas situações foram inventadas para o jogo;
+              não representam cenas já vividas nem acrescentam eventos ao dossiê.
+            </p>
+            <button type="button" data-trust-start>INICIAR EXERCÍCIO</button>
+          </div>
+
+          <div class="dimitri-trust-game__round" data-trust-round hidden>
+            <div class="dimitri-trust-game__meta">
+              <span data-trust-progress>SITUAÇÃO 1 / 3</span>
+              <span>ESCOLHAS EM SINTONIA <b data-trust-score aria-live="polite">0</b></span>
+            </div>
+            <p class="dimitri-trust-game__brief" data-trust-brief aria-live="polite"></p>
+            <h3 data-trust-question tabindex="-1"></h3>
+            <div
+              class="dimitri-trust-game__options"
+              data-trust-options
+              role="group"
+              aria-label="Respostas possíveis para a situação hipotética"
+            ></div>
+            <p
+              class="dimitri-trust-game__feedback"
+              data-trust-feedback
+              role="status"
+              aria-live="polite"
+              hidden
+            ></p>
+            <button
+              class="dimitri-trust-game__next"
+              type="button"
+              data-trust-next
+              hidden
+            >PRÓXIMA SITUAÇÃO</button>
+          </div>
+
+          <div class="dimitri-trust-game__result" data-trust-result aria-live="polite" hidden>
+            <span>EXERCÍCIO ENCERRADO</span>
+            <h3 data-trust-result-title></h3>
+            <p data-trust-result-copy></p>
+            <button type="button" data-trust-replay>RECOMEÇAR</button>
+          </div>
+        </div>
+      </section>
+
       <section class="dimitri-command" aria-labelledby="dimitri-command-title">
         <figure class="dimitri-command__media" data-dimitri-reveal>
           <img src="img-hellsing/dimitri-jack.png" alt="Dimitri e Jack analisando uma rota no acampamento Hellsings" loading="lazy" />
@@ -138,6 +200,7 @@
       </section>
     </main>
     <footer class="dimitri-footer"><a href="clhoe-presente.html">← Chloe</a><a href="faccao-hellsings-presente.html">Base Hellsings</a><a href="john-presente.html">Memorial de John →</a></footer>
+    <script src="era-extincao-presente/dimitri-trust-game.js" defer></script>
     <script src="era-extincao-presente/dimitri-arquivo.js?v=20261115-atmosphere"></script>
     <script src="js/site-cursor.js" defer></script>
     <script src="js/page-navigation.js?v=1" defer></script>
