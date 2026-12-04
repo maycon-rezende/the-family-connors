@@ -830,3 +830,9 @@
 - Naomi recebeu um exercício opcional para reconectar três redes abstratas, escolhendo enlaces entre nós fictícios até cada destino.
 - A topologia, os nomes e a pontuação são inventados. O jogo não representa coordenadas ou frequências reais, não altera o terminal existente e não acrescenta fatos às missões de Naomi.
 - Próximo passo: revisão visual das dez páginas interativas em desktop e celular.
+
+## Atualização de 4 de dezembro de 2026 — Luke
+
+- Luke recebeu um exercício opcional de revisão de planos fictícios, encontrando uma verificação ausente entre saída alternativa, teste de ferramenta e reavaliação após mudança no cenário.
+- O jogo é independente do rádio e do mapa do perfil e não usa a proposta revisável da Operação Resgate como fato.
+- Próximo passo: revisão visual das onze páginas interativas em desktop e celular.

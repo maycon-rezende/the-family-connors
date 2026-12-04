@@ -1,6 +1,6 @@
 # Atualização de 4 de dezembro de 2026 — interações de personagens
 
-Esta atualização registra as interações de Lana e Sally e o exercício hipotético de Ariani. A nota de 3 de dezembro registra os jogos de Alice, Jack e Mark.
+Esta atualização registra os minijogos de Lana, Sally, Ariani, Britney, Jully, Hellen, Naomi e Luke. A nota de 3 de dezembro registra as interações de Alice, Jack e Mark.
 
 ## Lana — sintonia do sinal
 
@@ -56,8 +56,17 @@ Esta atualização registra as interações de Lana e Sally e o exercício hipot
 - O jogador atravessa três topologias fictícias, escolhendo enlaces conectados para levar cada sinal ao destino.
 - Nós e conexões são abstratos; não representam coordenadas, frequências ou transmissões reais. A pontuação é exclusiva do jogo, que fica separado do terminal e não acrescenta fatos às missões.
 - Botões nativos, foco de teclado, feedback acessível, layout responsivo e movimento reduzido.
+
+## Luke — revisão do plano
+
+- Página: luke-presente.html
+- Arquivos: era-extincao-presente/luke-plan-game.css e luke-plan-game.js.
+- Três quadros hipotéticos pedem que o jogador encontre a verificação ausente em um plano: alternativa de retorno, teste de ferramenta ou revisão diante de uma mudança.
+- O exercício é independente dos canais de rádio e mapa e não reconstrói a Operação Resgate nem cria missão, lore ou estatísticas.
+- Botões nativos, foco de teclado, feedback acessível, layout responsivo e movimento reduzido.
+
 ## Estado e continuidade
 
 - O checkpoint atualizado está em RETOMADA-2026-12-04.md.
-- A revisão visual das páginas de Lana, Sally, Alice, Jack, Mark, Ariani, Britney, Jully, Hellen e Naomi ainda está pendente.
+- A revisão visual das páginas de Lana, Sally, Alice, Jack, Mark, Ariani, Britney, Jully, Hellen, Naomi e Luke ainda está pendente.
 - Nenhuma lore nova foi estabelecida. Esta atualização permanece independente de estatísticas oficiais.

@@ -819,3 +819,11 @@ Antes de `git add -A`, conferir arquivos novos e garantir que nenhum vídeo/arqu
 - Nós, conexões e pontuação são fictícios e locais ao exercício. Não há frequência, coordenada, missão ou estatística real.
 - Controles nativos, navegação por teclado, feedback acessível, layout responsivo e movimento reduzido.
 - Revisão visual no navegador ainda pendente.
+
+## Minijogo de revisão do plano de Luke — 4 de dezembro de 2026
+
+- luke-presente.html carrega luke-plan-game.css e luke-plan-game.js depois das competências, sem alterar os canais de rádio e mapa.
+- Três checklists inventados pedem que a pessoa identifique uma alternativa de retorno pendente, um teste de ferramenta ausente ou uma revisão necessária após informação nova.
+- O jogo não reconstrói a Operação Resgate nem qualquer outra missão; pontuação local, sem alteração de lore ou dados do perfil.
+- Controles nativos, foco de teclado, feedback acessível, layout responsivo e movimento reduzido.
+- Revisão visual no navegador ainda pendente.

@@ -7,6 +7,7 @@
     <meta name="description" content="Dossiê de Luke Carver: inteligência, tecnologia, rotas e sobrevivência entre o FBI e os Hellsings." />
     <link rel="stylesheet" href="css/site-cursor.css" />
     <link rel="stylesheet" href="era-extincao-presente/luke-presente.css?v=20261113-luke-signal" />
+    <link rel="stylesheet" href="era-extincao-presente/luke-plan-game.css" />
     <link rel="stylesheet" href="era-extincao-presente/luke-opening.css" />
 <script src="era-extincao-presente/luke-opening.js?v=2" defer></script>
     <title>Luke Carver | Inteligência e Rotas</title>
@@ -126,6 +127,77 @@
         </div>
       </section>
 
+      <section
+        class="luke-plan-game"
+        aria-labelledby="luke-plan-game-title"
+        data-luke-plan-game
+      >
+        <header class="luke-plan-game__heading">
+          <span class="luke-kicker">BANCADA DE PLANEJAMENTO // FICÇÃO</span>
+          <h2 id="luke-plan-game-title">O PLANO<br /><em>AINDA RESISTE?</em></h2>
+          <p>
+            Revise três quadros simulados e encontre a verificação que falta antes que alguém
+            dependa de cada plano.
+          </p>
+        </header>
+
+        <div class="luke-plan-game__console">
+          <div class="luke-plan-game__intro" data-plan-intro>
+            <span>EXERCÍCIO // 3 REVISÕES</span>
+            <p>
+              Situações e checklists foram inventados para o jogo; não reconstituem a Operação
+              Resgate nem qualquer outra missão. A pontuação não altera os registros de Luke.
+            </p>
+            <button type="button" data-plan-start>ABRIR BANCADA</button>
+          </div>
+
+          <div class="luke-plan-game__round" data-plan-round hidden>
+            <div class="luke-plan-game__meta">
+              <span data-plan-progress>REVISÃO 1 / 3</span>
+              <span>VERIFICAÇÕES CORRETAS <b data-plan-score aria-live="polite">0</b></span>
+            </div>
+            <p class="luke-plan-game__brief" data-plan-brief aria-live="polite"></p>
+            <ul
+              class="luke-plan-game__checklist"
+              data-plan-checklist
+              aria-label="Estado dos itens do plano"
+            ></ul>
+            <h3 data-plan-question tabindex="-1"></h3>
+            <div
+              class="luke-plan-game__options"
+              data-plan-options
+              role="group"
+              aria-label="Verificações possíveis para o plano"
+            ></div>
+            <p
+              class="luke-plan-game__feedback"
+              data-plan-feedback
+              role="status"
+              aria-live="polite"
+              hidden
+            ></p>
+            <button
+              class="luke-plan-game__next"
+              type="button"
+              data-plan-next
+              hidden
+            >PRÓXIMA REVISÃO</button>
+          </div>
+
+          <div
+            class="luke-plan-game__result"
+            data-plan-result
+            aria-live="polite"
+            hidden
+          >
+            <span>BANCADA ENCERRADA</span>
+            <h3 data-plan-result-title></h3>
+            <p data-plan-result-copy></p>
+            <button type="button" data-plan-replay>RECOMEÇAR</button>
+          </div>
+        </div>
+      </section>
+
       <section class="luke-terminal" aria-labelledby="luke-terminal-title">
         <div class="luke-terminal__image" data-reveal><img src="img-hellsing/hellen-naomi-luke-presente.png" alt="Hellen Wren, Naomi e Luke analisando equipamento e rotas de campo" /></div>
         <div class="luke-terminal__copy" data-reveal>
@@ -158,6 +230,7 @@
       <source src="audio/theme2-luke-presente.mp3" type="audio/mpeg" />
     </audio>
     <script src="js/personagem-theme.js" defer></script>
+    <script src="era-extincao-presente/luke-plan-game.js" defer></script>
     <script src="era-extincao-presente/luke-presente.js?v=20261113-luke-signal"></script>
     <script src="js/site-cursor.js" defer></script>
   <script src="js/page-navigation.js?v=1" defer></script>

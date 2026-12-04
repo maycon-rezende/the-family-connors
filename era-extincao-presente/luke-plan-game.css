@@ -1,0 +1,268 @@
+body.luke-routes .luke-plan-game {
+  position: relative;
+  overflow: hidden;
+  padding: clamp(4.5rem, 8vw, 7.2rem) 7vw;
+  border-block: 1px solid var(--luke-line);
+  background:
+    radial-gradient(circle at 84% 18%, rgba(213, 168, 95, 0.12), transparent 29%),
+    linear-gradient(135deg, #142018, #1a281b 54%, #101912);
+}
+
+body.luke-routes .luke-plan-game::before {
+  position: absolute;
+  inset: 0;
+  content: '';
+  pointer-events: none;
+  opacity: 0.15;
+  background:
+    linear-gradient(rgba(154, 203, 129, 0.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(98, 169, 148, 0.06) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: linear-gradient(90deg, #000, transparent 92%);
+}
+
+body.luke-routes .luke-plan-game__heading,
+body.luke-routes .luke-plan-game__console {
+  position: relative;
+  z-index: 1;
+  width: min(1120px, 100%);
+  margin-inline: auto;
+}
+
+body.luke-routes .luke-plan-game__heading {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(250px, 0.72fr);
+  align-items: end;
+  gap: 1rem 3rem;
+  margin-bottom: 2.3rem;
+}
+
+body.luke-routes .luke-plan-game__heading > span {
+  grid-column: 1 / -1;
+}
+
+body.luke-routes .luke-plan-game__heading h2 {
+  margin: 0;
+  color: var(--luke-paper);
+  font: 700 clamp(2.8rem, 7vw, 6rem)/0.82 'Barlow Condensed', sans-serif;
+}
+
+body.luke-routes .luke-plan-game__heading h2 em {
+  color: transparent;
+  font-style: normal;
+  -webkit-text-stroke: 1px var(--luke-moss);
+  text-shadow: 0 0 22px rgba(154, 203, 129, 0.2);
+}
+
+body.luke-routes .luke-plan-game__heading p,
+body.luke-routes .luke-plan-game__intro p,
+body.luke-routes .luke-plan-game__brief,
+body.luke-routes .luke-plan-game__feedback,
+body.luke-routes .luke-plan-game__result p {
+  max-width: 39rem;
+  margin: 0 0 0.3rem;
+  color: #c6cdb9;
+  font: 500 0.94rem/1.75 'Manrope', Arial, sans-serif;
+}
+
+body.luke-routes .luke-plan-game__console {
+  min-height: 310px;
+  padding: clamp(1.2rem, 4vw, 3rem);
+  border: 1px solid rgba(154, 203, 129, 0.28);
+  background: linear-gradient(135deg, rgba(29, 42, 29, 0.97), rgba(13, 20, 15, 0.97));
+  box-shadow: 0 25px 70px rgba(0, 0, 0, 0.34), inset 0 0 44px rgba(154, 203, 129, 0.035);
+}
+
+body.luke-routes .luke-plan-game__intro,
+body.luke-routes .luke-plan-game__round,
+body.luke-routes .luke-plan-game__result {
+  max-width: 760px;
+  padding-block: 0.8rem;
+}
+
+body.luke-routes .luke-plan-game__intro > span,
+body.luke-routes .luke-plan-game__meta,
+body.luke-routes .luke-plan-game__result > span {
+  color: var(--luke-amber);
+  font: 500 0.54rem/1.5 'DM Mono', monospace;
+  letter-spacing: 0.15em;
+}
+
+body.luke-routes .luke-plan-game__meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+body.luke-routes .luke-plan-game__meta b {
+  color: var(--luke-paper);
+  font-weight: 500;
+}
+
+body.luke-routes .luke-plan-game__brief {
+  margin-top: 1.5rem;
+  color: #e3e8d7;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(1.15rem, 2vw, 1.5rem);
+}
+
+body.luke-routes .luke-plan-game__checklist {
+  display: grid;
+  gap: 0.55rem;
+  margin: 1.3rem 0 1.8rem;
+  padding: 0;
+  list-style: none;
+}
+
+body.luke-routes .luke-plan-game__checklist li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.75rem 0.9rem;
+  border: 1px solid rgba(154, 203, 129, 0.18);
+  background: rgba(154, 203, 129, 0.045);
+  color: #dbe2d0;
+  font: 500 0.76rem/1.55 'Manrope', Arial, sans-serif;
+}
+
+body.luke-routes .luke-plan-game__checklist b {
+  flex: 0 0 auto;
+  font: 500 0.5rem/1.3 'DM Mono', monospace;
+  letter-spacing: 0.1em;
+}
+
+body.luke-routes .luke-plan-game__checklist li.is-complete b {
+  color: var(--luke-route);
+}
+
+body.luke-routes .luke-plan-game__checklist li.is-pending {
+  border-color: rgba(213, 168, 95, 0.36);
+  background: rgba(213, 168, 95, 0.07);
+}
+
+body.luke-routes .luke-plan-game__checklist li.is-pending b {
+  color: var(--luke-amber);
+}
+
+body.luke-routes .luke-plan-game__round h3,
+body.luke-routes .luke-plan-game__result h3 {
+  margin: 0.8rem 0 1rem;
+  color: var(--luke-paper);
+  font: 600 clamp(1.55rem, 3vw, 2.25rem)/1.15 'Playfair Display', Georgia, serif;
+}
+
+body.luke-routes .luke-plan-game__options {
+  display: grid;
+  gap: 0.65rem;
+}
+
+body.luke-routes .luke-plan-game__option {
+  width: 100%;
+  min-height: 54px;
+  padding: 0.85rem 1rem;
+  border: 1px solid rgba(154, 203, 129, 0.23);
+  color: var(--luke-paper);
+  background: rgba(154, 203, 129, 0.045);
+  font: 500 0.84rem/1.55 'Manrope', Arial, sans-serif;
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 160ms ease, background-color 160ms ease, transform 160ms ease;
+}
+
+body.luke-routes .luke-plan-game__option:hover:not(:disabled) {
+  border-color: var(--luke-moss);
+  background: rgba(154, 203, 129, 0.12);
+  transform: translateX(3px);
+}
+
+body.luke-routes .luke-plan-game__option:disabled {
+  cursor: default;
+  opacity: 0.7;
+}
+
+body.luke-routes .luke-plan-game__option.is-correct {
+  border-color: var(--luke-route);
+  background: rgba(98, 169, 148, 0.14);
+  opacity: 1;
+}
+
+body.luke-routes .luke-plan-game__option.is-selected {
+  border-color: var(--luke-amber);
+  background: rgba(213, 168, 95, 0.1);
+  opacity: 1;
+}
+
+body.luke-routes .luke-plan-game__feedback {
+  margin-top: 1rem;
+  padding-left: 0.9rem;
+  border-left: 2px solid var(--luke-route);
+}
+
+body.luke-routes .luke-plan-game__feedback[data-state='incorrect'] {
+  border-color: var(--luke-amber);
+}
+
+body.luke-routes .luke-plan-game__intro button,
+body.luke-routes .luke-plan-game__next,
+body.luke-routes .luke-plan-game__result button {
+  min-height: 48px;
+  margin-top: 1.1rem;
+  padding: 0.8rem 1.1rem;
+  border: 1px solid var(--luke-moss);
+  color: var(--luke-paper);
+  background: rgba(154, 203, 129, 0.085);
+  font: 500 0.56rem/1.4 'DM Mono', monospace;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background-color 160ms ease, border-color 160ms ease;
+}
+
+body.luke-routes .luke-plan-game__intro button:hover,
+body.luke-routes .luke-plan-game__next:hover,
+body.luke-routes .luke-plan-game__result button:hover {
+  border-color: #d7efc6;
+  background: rgba(154, 203, 129, 0.17);
+}
+
+body.luke-routes .luke-plan-game button:focus-visible {
+  outline: 2px solid #d7efc6;
+  outline-offset: 4px;
+}
+
+body.luke-routes .luke-plan-game [hidden] {
+  display: none !important;
+}
+
+@media (max-width: 720px) {
+  body.luke-routes .luke-plan-game {
+    padding-inline: 1.25rem;
+  }
+
+  body.luke-routes .luke-plan-game__heading {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  body.luke-routes .luke-plan-game__heading > span {
+    grid-column: auto;
+  }
+
+  body.luke-routes .luke-plan-game__meta {
+    flex-wrap: wrap;
+  }
+
+  body.luke-routes .luke-plan-game__checklist li {
+    align-items: flex-start;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body.luke-routes .luke-plan-game *,
+  body.luke-routes .luke-plan-game *::before,
+  body.luke-routes .luke-plan-game *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
