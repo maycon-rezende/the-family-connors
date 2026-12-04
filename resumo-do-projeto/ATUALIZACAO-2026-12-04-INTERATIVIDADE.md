@@ -24,8 +24,16 @@ Esta atualização registra as interações de Lana e Sally e o exercício hipot
 - Três cenários fictícios exploram verificação de relatos, negociação sem dividir o grupo e pausa para esclarecer termos e preservar uma saída.
 - As escolhas usam capacidades e princípios já descritos no perfil. Não reutilizam a proposta revisável da missão Frequência Morta nem criam acontecimentos canônicos.
 - Controles nativos, navegação por teclado, foco visível, feedback e layout responsivo; pontuação limitada ao exercício.
+
+## Britney — revisão de legendas
+
+- Página: britney-presente.html
+- Arquivos: era-extincao-presente/britney-caption-game.css e britney-caption-game.js.
+- O jogador escolhe legendas sustentadas por três imagens e descrições que já estão no arquivo visual do casal.
+- O exercício é independente do caderno lacrado: não desbloqueia fragmentos, não altera enigmas e não cria fatos para a história.
+- Controles nativos, teclado, foco visível, feedback e layout responsivo.
 ## Estado e continuidade
 
 - O checkpoint atualizado está em RETOMADA-2026-12-04.md.
-- A revisão visual das páginas de Lana, Sally, Alice, Jack, Mark e Ariani ainda está pendente.
+- A revisão visual das páginas de Lana, Sally, Alice, Jack, Mark, Ariani e Britney ainda está pendente.
 - Nenhuma lore nova foi estabelecida. Esta atualização permanece independente de estatísticas oficiais.

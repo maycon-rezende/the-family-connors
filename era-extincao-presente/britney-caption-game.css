@@ -1,0 +1,262 @@
+body[data-character='britney'] .britney-caption-game {
+  --caption-line: rgba(223, 88, 112, 0.28);
+  position: relative;
+  overflow: hidden;
+  padding: clamp(4.5rem, 8vw, 7.5rem) 8vw;
+  border-block: 1px solid var(--caption-line);
+  background:
+    radial-gradient(circle at 84% 22%, rgba(223, 88, 112, 0.13), transparent 27%),
+    linear-gradient(135deg, #0d080b, #1b0c12 54%, #090709);
+}
+
+body[data-character='britney'] .britney-caption-game::before {
+  position: absolute;
+  inset: 0;
+  content: '';
+  pointer-events: none;
+  opacity: 0.13;
+  background:
+    linear-gradient(rgba(223, 88, 112, 0.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(223, 88, 112, 0.06) 1px, transparent 1px);
+  background-size: 50px 50px;
+  mask-image: linear-gradient(90deg, #000, transparent 92%);
+}
+
+body[data-character='britney'] .britney-caption-game__heading,
+body[data-character='britney'] .britney-caption-game__console {
+  position: relative;
+  z-index: 1;
+  width: min(1180px, 100%);
+  margin-inline: auto;
+}
+
+body[data-character='britney'] .britney-caption-game__heading {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(250px, 0.72fr);
+  align-items: end;
+  gap: 1rem 3rem;
+  margin-bottom: 2.4rem;
+}
+
+body[data-character='britney'] .britney-caption-game__heading > span {
+  grid-column: 1 / -1;
+  color: #df9aa8;
+  font: 700 0.56rem/1.5 Cinzel, Georgia, serif;
+  letter-spacing: 0.19em;
+}
+
+body[data-character='britney'] .britney-caption-game__heading h2 {
+  margin: 0;
+  color: #f0dfe1;
+  font: 800 clamp(2.7rem, 7vw, 6rem)/0.84 'Barlow Condensed', sans-serif;
+  text-transform: uppercase;
+}
+
+body[data-character='britney'] .britney-caption-game__heading h2 em {
+  color: transparent;
+  font-style: normal;
+  -webkit-text-stroke: 1px #df5870;
+  text-shadow: 0 0 22px #df587044;
+}
+
+body[data-character='britney'] .britney-caption-game__heading p,
+body[data-character='britney'] .britney-caption-game__briefing p,
+body[data-character='britney'] .britney-caption-game__result p {
+  max-width: 40rem;
+  margin: 0 0 0.35rem;
+  color: #c7b8bb;
+  font: 500 0.95rem/1.75 'DM Sans', Arial, sans-serif;
+}
+
+body[data-character='britney'] .britney-caption-game__console {
+  min-height: 300px;
+  padding: clamp(1.2rem, 4vw, 3rem);
+  border: 1px solid rgba(223, 88, 112, 0.34);
+  background: linear-gradient(135deg, rgba(25, 11, 17, 0.96), rgba(9, 7, 9, 0.96));
+  box-shadow: 0 26px 70px rgba(0, 0, 0, 0.34), inset 0 0 44px rgba(223, 88, 112, 0.035);
+}
+
+body[data-character='britney'] .britney-caption-game__console::before {
+  display: block;
+  width: 3.2rem;
+  height: 2px;
+  margin-bottom: 1.5rem;
+  background: linear-gradient(90deg, #df5870, #d8a06c);
+  content: '';
+}
+
+body[data-character='britney'] .britney-caption-game__briefing,
+body[data-character='britney'] .britney-caption-game__result {
+  max-width: 780px;
+  padding-block: 0.75rem;
+}
+
+body[data-character='britney'] .britney-caption-game__briefing > span,
+body[data-character='britney'] .britney-caption-game__result > span {
+  color: #df9aa8;
+  font: 700 0.5rem/1.5 Cinzel, Georgia, serif;
+  letter-spacing: 0.16em;
+}
+
+body[data-character='britney'] .britney-caption-game__briefing h3,
+body[data-character='britney'] .britney-caption-game__result h3 {
+  margin: 0.8rem 0;
+  color: #f0dfe1;
+  font: 700 clamp(1.8rem, 4vw, 2.7rem)/1 'Playfair Display', Georgia, serif;
+}
+
+body[data-character='britney'] .britney-caption-game__start,
+body[data-character='britney'] .britney-caption-game__next,
+body[data-character='britney'] .britney-caption-game__replay {
+  min-height: 48px;
+  margin-top: 0.7rem;
+  padding: 0.8rem 1.1rem;
+  border: 1px solid rgba(223, 88, 112, 0.64);
+  background: rgba(223, 88, 112, 0.12);
+  color: #f0dfe1;
+  font: 700 0.5rem/1.4 Cinzel, Georgia, serif;
+  letter-spacing: 0.14em;
+  cursor: pointer;
+  transition: transform 180ms ease, border-color 180ms ease, background 180ms ease;
+}
+
+body[data-character='britney'] .britney-caption-game__start:hover,
+body[data-character='britney'] .britney-caption-game__next:hover,
+body[data-character='britney'] .britney-caption-game__replay:hover {
+  transform: translateY(-2px);
+  border-color: #ef9baa;
+  background: rgba(223, 88, 112, 0.28);
+}
+
+body[data-character='britney'] .britney-caption-game__start:focus-visible,
+body[data-character='britney'] .britney-caption-game__next:focus-visible,
+body[data-character='britney'] .britney-caption-game__replay:focus-visible,
+body[data-character='britney'] .britney-caption-game__choice:focus-visible {
+  outline: 2px solid #e5a16b;
+  outline-offset: 4px;
+}
+
+body[data-character='britney'] .britney-caption-game__runbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.6rem 1rem;
+  padding-bottom: 0.9rem;
+  border-bottom: 1px solid rgba(223, 88, 112, 0.24);
+  color: #df9aa8;
+  font: 700 0.48rem/1.5 Cinzel, Georgia, serif;
+  letter-spacing: 0.14em;
+}
+
+body[data-character='britney'] .britney-caption-game__layout {
+  display: grid;
+  grid-template-columns: minmax(240px, 0.8fr) minmax(0, 1.2fr);
+  gap: clamp(1.5rem, 4vw, 3.5rem);
+  align-items: start;
+  margin-top: 1.7rem;
+}
+
+body[data-character='britney'] .britney-caption-game__frame {
+  margin: 0;
+  padding: 0.65rem;
+  border: 1px solid rgba(223, 88, 112, 0.32);
+  background: #0a0709;
+}
+
+body[data-character='britney'] .britney-caption-game__frame img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  background: #130b0f;
+}
+
+body[data-character='britney'] .britney-caption-game__frame figcaption {
+  padding: 0.8rem 0.25rem 0.15rem;
+  color: #df9aa8;
+  font: 700 0.43rem/1.6 Cinzel, Georgia, serif;
+  letter-spacing: 0.14em;
+}
+
+body[data-character='britney'] .britney-caption-game__question {
+  margin: 0 0 1rem;
+  color: #f0dfe1;
+  font: 700 clamp(1.45rem, 3vw, 2rem)/1.12 'Playfair Display', Georgia, serif;
+}
+
+body[data-character='britney'] .britney-caption-game__choices {
+  display: grid;
+  gap: 0.65rem;
+}
+
+body[data-character='britney'] .britney-caption-game__choice {
+  min-height: 64px;
+  padding: 0.9rem 1rem;
+  border: 1px solid rgba(223, 88, 112, 0.26);
+  background: rgba(10, 7, 9, 0.82);
+  color: #eadcdf;
+  font: 500 0.85rem/1.65 'DM Sans', Arial, sans-serif;
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 180ms ease, background 180ms ease, transform 180ms ease;
+}
+
+body[data-character='britney'] .britney-caption-game__choice:hover:not(:disabled) {
+  transform: translateX(3px);
+  border-color: rgba(239, 155, 170, 0.82);
+  background: rgba(62, 18, 31, 0.68);
+}
+
+body[data-character='britney'] .britney-caption-game__choice:disabled {
+  cursor: default;
+}
+
+body[data-character='britney'] .britney-caption-game__choice.is-correct {
+  border-color: rgba(216, 160, 108, 0.9);
+  background: rgba(114, 65, 38, 0.2);
+  box-shadow: inset 3px 0 #d8a06c;
+}
+
+body[data-character='britney'] .britney-caption-game__choice.is-incorrect {
+  border-color: rgba(223, 88, 112, 0.75);
+  background: rgba(91, 23, 43, 0.28);
+}
+
+body[data-character='britney'] .britney-caption-game__feedback {
+  min-height: 3em;
+  margin: 1rem 0 0;
+  color: #ead1d5;
+  font: 500 0.86rem/1.7 'DM Sans', Arial, sans-serif;
+}
+
+body[data-character='britney'] .britney-caption-game__result {
+  border-left: 2px solid rgba(216, 160, 108, 0.76);
+  padding-left: clamp(1rem, 3vw, 2rem);
+}
+
+@media (max-width: 760px) {
+  body[data-character='britney'] .britney-caption-game__heading {
+    display: block;
+  }
+
+  body[data-character='britney'] .britney-caption-game__heading h2 {
+    margin: 0.75rem 0 1rem;
+  }
+
+  body[data-character='britney'] .britney-caption-game__layout {
+    grid-template-columns: 1fr;
+  }
+
+  body[data-character='britney'] .britney-caption-game__frame img {
+    aspect-ratio: 16 / 10;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body[data-character='britney'] .britney-caption-game__start,
+  body[data-character='britney'] .britney-caption-game__next,
+  body[data-character='britney'] .britney-caption-game__replay,
+  body[data-character='britney'] .britney-caption-game__choice {
+    transition: none;
+  }
+}

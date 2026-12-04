@@ -806,3 +806,9 @@
 - Ariani recebeu Acordo sob pressão, um exercício opcional de mediação com três cenários hipotéticos e pontuação restrita à simulação.
 - As escolhas se apoiam nas capacidades de leitura de conflitos, negociação, análise de evidências e proteção civil já registradas no perfil.
 - Próximo passo: revisão visual das seis páginas interativas em desktop e celular; nenhuma missão ou lore nova foi estabelecida.
+
+## Atualização de 4 de dezembro de 2026 — Britney
+
+- Britney recebeu um exercício opcional para identificar legendas sustentadas por três imagens já presentes no dossiê.
+- O jogo fica separado do caderno lacrado e não libera fragmentos nem acrescenta acontecimentos.
+- Próximo passo: revisão visual das sete páginas interativas em desktop e celular.

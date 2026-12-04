@@ -7,6 +7,7 @@
     <meta name="description" content="Dossiê presente de Britney Connor: rastreadora, mãe, combatente e guardiã das memórias." />
     <link rel="stylesheet" href="era-extincao-presente/personagem-presente.css" />
     <link rel="stylesheet" href="era-extincao-presente/britney-presente.css?v=4" />
+    <link rel="stylesheet" href="era-extincao-presente/britney-caption-game.css?v=1" />
     <link rel="stylesheet" href="era-extincao-presente/britney-opening.css?v=2" />
     <link rel="stylesheet" href="css/present-responsive.css" />
     <link rel="stylesheet" href="css/site-cursor.css" />
@@ -101,6 +102,49 @@
           </figure>
         </div>
       </section>
+      <section class="britney-caption-game" data-britney-caption-game aria-labelledby="britney-caption-game-title">
+        <header class="britney-caption-game__heading">
+          <span>BC-05 // EXERCÍCIO DE ARQUIVO</span>
+          <h2 id="britney-caption-game-title">Uma legenda<br /><em>fiel ao registro.</em></h2>
+          <p>Leia cada imagem sem completar o que ela não revela. Esta atividade é separada do caderno de enigmas e não altera a história.</p>
+        </header>
+        <div class="britney-caption-game__console">
+          <div class="britney-caption-game__briefing" data-britney-caption-briefing>
+            <span>ARQUIVO DE IMAGEM // SIMULAÇÃO OPCIONAL</span>
+            <h3>A câmera guarda o que foi visto. A legenda não deve inventar o resto.</h3>
+            <p>Três registros já presentes no dossiê. Escolha, em cada um, a legenda sustentada pelo arquivo.</p>
+            <button class="britney-caption-game__start" type="button" data-britney-caption-start>REVISAR OS REGISTROS <span aria-hidden="true">→</span></button>
+          </div>
+          <div class="britney-caption-game__run" data-britney-caption-run hidden>
+            <div class="britney-caption-game__runbar">
+              <span data-britney-caption-stage>REGISTRO 01 // 03</span>
+              <span data-britney-caption-score>LEGENDAS FIÉIS 0 / 3</span>
+            </div>
+            <div class="britney-caption-game__layout">
+              <figure class="britney-caption-game__frame">
+                <img src="img-presente/personagens/britney-bobby-lee-mapa.png" alt="Britney e Bobby Lee estudam um mapa juntos no acampamento." data-britney-caption-image />
+                <figcaption data-britney-caption-frame-label>REGISTRO 01 // ROTA COMPARTILHADA</figcaption>
+              </figure>
+              <div>
+                <h3 class="britney-caption-game__question" data-britney-caption-question>Qual legenda fica sustentada pelo arquivo?</h3>
+                <div class="britney-caption-game__choices" role="group" aria-label="Legendas possíveis">
+                  <button class="britney-caption-game__choice" type="button" data-britney-caption-choice>Conferir o mapa juntos.</button>
+                  <button class="britney-caption-game__choice" type="button" data-britney-caption-choice>Identificar uma rota confirmada.</button>
+                  <button class="britney-caption-game__choice" type="button" data-britney-caption-choice>Determinar quando se conheceram.</button>
+                </div>
+                <p class="britney-caption-game__feedback" data-britney-caption-feedback role="status" aria-live="polite"></p>
+                <button class="britney-caption-game__next" type="button" data-britney-caption-next hidden>PRÓXIMO REGISTRO <span aria-hidden="true">→</span></button>
+              </div>
+            </div>
+          </div>
+          <div class="britney-caption-game__result" data-britney-caption-result hidden>
+            <span>REVISÃO CONCLUÍDA // BC-05</span>
+            <h3 data-britney-caption-result-title>O arquivo permaneceu fiel.</h3>
+            <p data-britney-caption-result-copy></p>
+            <button class="britney-caption-game__replay" type="button" data-britney-caption-replay>REFAZER A REVISÃO <span aria-hidden="true">↻</span></button>
+          </div>
+        </div>
+      </section>
       <section class="britney-archive-tools">
         <div class="archive-tools-heading"><span class="eyebrow">ARQUIVO ÍNTIMO // BC-05</span><h2>O que ela<br><em>não publicou.</em></h2><p>Nem toda memória foi feita para uma câmera. Alguns registros ficaram guardados entre páginas, silêncio e a necessidade de continuar.</p></div>
         <div class="archive-tool-grid"><button type="button" data-open-record="letter"><span class="archive-icon">✉</span><b>Uma carta</b><small>ABRIR CORRESPONDÊNCIA</small></button><button type="button" data-open-record="diary"><span class="archive-icon">▤</span><b>Diário de campo</b><small>ABRIR RELATOS</small></button></div>
@@ -161,6 +205,7 @@
     </footer>
     <script src="era-extincao-presente/personagem-presente.js"></script>
     <script src="era-extincao-presente/britney-presente.js?v=2" defer></script>
+    <script src="era-extincao-presente/britney-caption-game.js?v=1" defer></script>
     <script src="js/site-cursor.js" defer></script>
     <audio data-character-theme autoplay loop preload="auto" hidden aria-hidden="true">
       <source src="audio/theme-britney-presente.mp3" type="audio/mpeg" />

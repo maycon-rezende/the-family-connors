@@ -787,3 +787,11 @@ Antes de `git add -A`, conferir arquivos novos e garantir que nenhum vídeo/arqu
 - O conteúdo deriva das capacidades confirmadas de Ariani. A proposta narrativa Frequência Morta não é usada; a simulação não estabelece missão, cronologia nem resultado canônico.
 - Três decisões geram pontuação exclusiva do jogo. Os controles têm foco visível, navegação por teclado, feedback acessível e layout responsivo.
 - Revisão visual ainda pendente; não altera estatísticas oficiais.
+
+## Minijogo de leitura de imagens de Britney — 4 de dezembro de 2026
+
+- britney-presente.html carrega britney-caption-game.css e britney-caption-game.js após as memórias compartilhadas com Bobby.
+- Três registros existentes — mapa, retorno da patrulha e farmácia — oferecem alternativas para identificar a legenda sustentada por cada imagem.
+- A pontuação pertence somente ao exercício. O jogo não desbloqueia o diário fragmentado nem modifica os enigmas existentes.
+- Foco visível, navegação por teclado, feedback acessível, imagens com texto alternativo atualizado e layout responsivo.
+- Nenhuma lore nova foi criada; revisão visual ainda pendente.
