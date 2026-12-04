@@ -77,6 +77,7 @@
 | `mark-presente.html` | `mark-fotos.html` | `era-extincao-presente/mark-presente.css`, `css/mark-fotos-polish.css`, `js/mark-fotos.js`, `era-extincao-presente/mark-rollcall.css`, `era-extincao-presente/mark-rollcall.js` |
 | `ariani-presente.html` | `ariani-fotos.html` | `era-extincao-presente/ariani-presente.css`, `era-extincao-presente/ariani-mediation-game.css/js`, `css/ariani-fotos.css`, `js/ariani-fotos.js` |
 | `britney-presente.html` | `britney-fotos.html` | `era-extincao-presente/britney-presente.css`, `era-extincao-presente/britney-caption-game.css/js`, `css/britney-registros.css`, `js/britney-registros.js` |
+| `jully-presente.html` | `jully-registros.html` | `era-extincao-presente/jully-presente.css`, `era-extincao-presente/jully-pattern-game.css/js` |
 | `bobby-presente.html` | `bobby-registros.html` | `era-extincao-presente/bobby-presente.css`, `css/bobby-registros.css`, `js/bobby-registros.js` |
 | `brian-presente.html` | Arquivo visual de quinze registros, trajetória FBI/Hellsings, ficha operacional coletiva e especialidades de Brian | `era-extincao-presente/brian-presente.css` |
 | `john-presente.html` | Dossiê de John Bertolai Winchester, trajetória FBI/Hellsings, ficha operacional coletiva, funções e frase final | `era-extincao-presente/john-presente.css` |

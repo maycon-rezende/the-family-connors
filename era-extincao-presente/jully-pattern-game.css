@@ -1,0 +1,298 @@
+body.jully-present .jully-pattern-game {
+  --pattern-line: rgba(141, 228, 244, 0.2);
+  position: relative;
+  overflow: hidden;
+  padding: clamp(4.5rem, 8vw, 7.2rem) 7vw;
+  border-block: 1px solid var(--pattern-line);
+  background:
+    radial-gradient(circle at 82% 18%, rgba(183, 160, 255, 0.11), transparent 28%),
+    linear-gradient(135deg, #08131e, #0a1a27 52%, #060c14);
+}
+
+body.jully-present .jully-pattern-game::before {
+  position: absolute;
+  inset: 0;
+  content: '';
+  pointer-events: none;
+  opacity: 0.15;
+  background:
+    linear-gradient(rgba(141, 228, 244, 0.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(183, 160, 255, 0.06) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: linear-gradient(90deg, #000, transparent 92%);
+}
+
+body.jully-present .jully-pattern-game__heading,
+body.jully-present .jully-pattern-game__console {
+  position: relative;
+  z-index: 1;
+  width: min(1120px, 100%);
+  margin-inline: auto;
+}
+
+body.jully-present .jully-pattern-game__heading {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(250px, 0.72fr);
+  align-items: end;
+  gap: 1rem 3rem;
+  margin-bottom: 2.3rem;
+}
+
+body.jully-present .jully-pattern-game__heading > span {
+  grid-column: 1 / -1;
+}
+
+body.jully-present .jully-pattern-game__heading h2 {
+  margin: 0;
+  color: #edf3ee;
+  font: 700 clamp(2.8rem, 7vw, 6rem)/0.82 'Barlow Condensed', sans-serif;
+}
+
+body.jully-present .jully-pattern-game__heading h2 em {
+  color: transparent;
+  font-style: normal;
+  -webkit-text-stroke: 1px #8de4f4;
+  text-shadow: 0 0 22px rgba(141, 228, 244, 0.2);
+}
+
+body.jully-present .jully-pattern-game__heading p,
+body.jully-present .jully-pattern-game__briefing p,
+body.jully-present .jully-pattern-game__result p {
+  max-width: 39rem;
+  margin: 0 0 0.3rem;
+  color: #b4c4c8;
+  font: 500 0.94rem/1.75 'Manrope', Arial, sans-serif;
+}
+
+body.jully-present .jully-pattern-game__console {
+  min-height: 290px;
+  padding: clamp(1.2rem, 4vw, 3rem);
+  border: 1px solid rgba(141, 228, 244, 0.27);
+  background: linear-gradient(135deg, rgba(9, 23, 34, 0.97), rgba(4, 11, 18, 0.97));
+  box-shadow: 0 25px 70px rgba(0, 0, 0, 0.34), inset 0 0 44px rgba(141, 228, 244, 0.035);
+}
+
+body.jully-present .jully-pattern-game__console::before {
+  display: block;
+  width: 3.2rem;
+  height: 2px;
+  margin-bottom: 1.5rem;
+  background: linear-gradient(90deg, #8de4f4, #b7a0ff);
+  content: '';
+}
+
+body.jully-present .jully-pattern-game__briefing,
+body.jully-present .jully-pattern-game__result {
+  max-width: 760px;
+  padding-block: 0.8rem;
+}
+
+body.jully-present .jully-pattern-game__briefing > span,
+body.jully-present .jully-pattern-game__result > span,
+body.jully-present .jully-pattern-game__reference > span {
+  color: #d4a875;
+  font: 500 0.54rem/1.5 'DM Mono', monospace;
+  letter-spacing: 0.15em;
+}
+
+body.jully-present .jully-pattern-game__briefing h3,
+body.jully-present .jully-pattern-game__result h3 {
+  margin: 0.8rem 0;
+  color: #edf3ee;
+  font: 600 clamp(1.7rem, 3.5vw, 2.5rem)/1.12 'Playfair Display', Georgia, serif;
+}
+
+body.jully-present .jully-pattern-game__start,
+body.jully-present .jully-pattern-game__next,
+body.jully-present .jully-pattern-game__replay {
+  min-height: 48px;
+  margin-top: 0.7rem;
+  padding: 0.8rem 1.1rem;
+  border: 1px solid rgba(141, 228, 244, 0.52);
+  background: rgba(141, 228, 244, 0.08);
+  color: #edf3ee;
+  font: 500 0.56rem/1.4 'DM Mono', monospace;
+  letter-spacing: 0.13em;
+  cursor: pointer;
+  transition: transform 180ms ease, border-color 180ms ease, background 180ms ease;
+}
+
+body.jully-present .jully-pattern-game__start:hover,
+body.jully-present .jully-pattern-game__next:hover,
+body.jully-present .jully-pattern-game__replay:hover {
+  transform: translateY(-2px);
+  border-color: #b7a0ff;
+  background: rgba(141, 228, 244, 0.16);
+}
+
+body.jully-present .jully-pattern-game__start:focus-visible,
+body.jully-present .jully-pattern-game__next:focus-visible,
+body.jully-present .jully-pattern-game__replay:focus-visible,
+body.jully-present .jully-pattern-game__choice:focus-visible {
+  outline: 2px solid #d4a875;
+  outline-offset: 4px;
+}
+
+body.jully-present .jully-pattern-game__runbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.6rem 1rem;
+  padding-bottom: 0.9rem;
+  border-bottom: 1px solid rgba(141, 228, 244, 0.2);
+  color: #d4a875;
+  font: 500 0.53rem/1.5 'DM Mono', monospace;
+  letter-spacing: 0.14em;
+}
+
+body.jully-present .jully-pattern-game__reference {
+  margin: 1.7rem 0 1.2rem;
+  padding: 1.1rem 1.2rem;
+  border-left: 2px solid #8de4f4;
+  background: linear-gradient(90deg, rgba(141, 228, 244, 0.09), transparent);
+}
+
+body.jully-present .jully-pattern-game__trace {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-height: 2.4rem;
+  margin-top: 0.55rem;
+}
+
+body.jully-present .jully-pattern-game__pulse {
+  display: inline-block;
+  width: 13px;
+  height: 7px;
+  border-radius: 2px;
+  background: #8de4f4;
+  box-shadow: 0 0 12px rgba(141, 228, 244, 0.38);
+}
+
+body.jully-present .jully-pattern-game__pulse--long {
+  width: 31px;
+  background: #b7a0ff;
+  box-shadow: 0 0 12px rgba(183, 160, 255, 0.36);
+}
+
+body.jully-present .jully-pattern-game__pulse--pause {
+  width: 19px;
+  height: 15px;
+  border: 1px dashed rgba(212, 168, 117, 0.9);
+  background: transparent;
+  box-shadow: none;
+}
+
+body.jully-present .jully-pattern-game__key {
+  margin: 0.7rem 0 0;
+  color: #93a9af;
+  font: 500 0.47rem/1.5 'DM Mono', monospace;
+  letter-spacing: 0.12em;
+}
+
+body.jully-present .jully-pattern-game__instructions {
+  margin: 1.3rem 0 0.65rem;
+  color: #c6d4d4;
+  font: 500 0.87rem/1.65 'Manrope', Arial, sans-serif;
+}
+
+body.jully-present .jully-pattern-game__choices {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.7rem;
+}
+
+body.jully-present .jully-pattern-game__choice {
+  min-height: 88px;
+  padding: 0.8rem 1rem;
+  border: 1px solid rgba(141, 228, 244, 0.23);
+  background: rgba(5, 13, 20, 0.8);
+  color: #edf3ee;
+  cursor: pointer;
+  transition: border-color 180ms ease, background 180ms ease, transform 180ms ease;
+}
+
+body.jully-present .jully-pattern-game__choice:hover:not(:disabled) {
+  transform: translateY(-2px);
+  border-color: #8de4f4;
+  background: rgba(15, 40, 53, 0.88);
+}
+
+body.jully-present .jully-pattern-game__choice:disabled {
+  cursor: default;
+}
+
+body.jully-present .jully-pattern-game__choice.is-correct {
+  border-color: #d4a875;
+  box-shadow: inset 3px 0 #d4a875;
+  background: rgba(110, 76, 43, 0.17);
+}
+
+body.jully-present .jully-pattern-game__choice.is-incorrect {
+  border-color: rgba(237, 125, 146, 0.78);
+  background: rgba(95, 33, 50, 0.24);
+}
+
+body.jully-present .jully-pattern-game__choice-index {
+  display: block;
+  margin-bottom: 0.65rem;
+  color: #d4a875;
+  font: 500 0.46rem/1 'DM Mono', monospace;
+  letter-spacing: 0.12em;
+}
+
+body.jully-present .jully-pattern-game__choice .jully-pattern-game__trace {
+  min-height: 1.2rem;
+  margin: 0;
+}
+
+body.jully-present .jully-pattern-game__feedback {
+  min-height: 3em;
+  margin: 1rem 0 0;
+  color: #d9e5e2;
+  font: 500 0.86rem/1.7 'Manrope', Arial, sans-serif;
+}
+
+body.jully-present .jully-pattern-game__result {
+  border-left: 2px solid rgba(212, 168, 117, 0.75);
+  padding-left: clamp(1rem, 3vw, 2rem);
+}
+
+@media (max-width: 760px) {
+  body.jully-present .jully-pattern-game__heading {
+    display: block;
+  }
+
+  body.jully-present .jully-pattern-game__heading h2 {
+    margin: 0.75rem 0 1rem;
+  }
+
+  body.jully-present .jully-pattern-game__choices {
+    grid-template-columns: 1fr;
+  }
+
+  body.jully-present .jully-pattern-game__choice {
+    min-height: 72px;
+    display: grid;
+    grid-template-columns: minmax(5.5rem, auto) 1fr;
+    align-items: center;
+    gap: 0.7rem;
+  }
+
+  body.jully-present .jully-pattern-game__choice-index {
+    margin: 0;
+  }
+
+  body.jully-present .jully-pattern-game__choice .jully-pattern-game__trace {
+    margin: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body.jully-present .jully-pattern-game__start,
+  body.jully-present .jully-pattern-game__next,
+  body.jully-present .jully-pattern-game__replay,
+  body.jully-present .jully-pattern-game__choice {
+    transition: none;
+  }
+}

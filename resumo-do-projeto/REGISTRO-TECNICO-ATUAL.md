@@ -795,3 +795,11 @@ Antes de `git add -A`, conferir arquivos novos e garantir que nenhum vídeo/arqu
 - A pontuação pertence somente ao exercício. O jogo não desbloqueia o diário fragmentado nem modifica os enigmas existentes.
 - Foco visível, navegação por teclado, feedback acessível, imagens com texto alternativo atualizado e layout responsivo.
 - Nenhuma lore nova foi criada; revisão visual ainda pendente.
+
+## Exercício de padrões de Jully — 4 de dezembro de 2026
+
+- jully-presente.html carrega jully-pattern-game.css e jully-pattern-game.js antes das cenas preservadas.
+- Três rodadas pedem que a pessoa compare uma referência visual com padrões de pulsos curtos, longos e pausas.
+- Todos os padrões são fictícios; não representam frequências, códigos ou transmissões reais. A atividade não altera os três canais narrativos nem recorre à proposta revisável sobre o noivo de Jully.
+- Controles nativos com suporte a teclado, foco visível, feedback acessível e layout responsivo; placar local limitado ao exercício.
+- Nenhuma lore nova foi criada; revisão visual ainda pendente.

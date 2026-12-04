@@ -10,6 +10,7 @@
     />
     <link rel="stylesheet" href="css/site-cursor.css" />
     <link rel="stylesheet" href="era-extincao-presente/jully-presente.css?v=5" />
+    <link rel="stylesheet" href="era-extincao-presente/jully-pattern-game.css?v=1" />
     <link rel="stylesheet" href="era-extincao-presente/jully-opening.css?v=1" />
     <link rel="stylesheet" href="css/character-distortion.css?v=1" />
     <title>Jully Connor | Frequência Recuperada</title>
@@ -180,6 +181,55 @@
         </div>
       </section>
 
+      <section class="jully-pattern-game" data-jully-pattern-game aria-labelledby="jully-pattern-game-title">
+        <header class="jully-pattern-game__heading">
+          <span class="jully-kicker">JC-06 // LEITURA DE SINAL // EXERCÍCIO</span>
+          <h2 id="jully-pattern-game-title">Encontre o <em>retorno</em></h2>
+          <p>Compare cada sequência de pulsos com três leituras possíveis. Os padrões são fictícios e não correspondem a frequências ou códigos reais.</p>
+        </header>
+        <div class="jully-pattern-game__console">
+          <div class="jully-pattern-game__briefing" data-jully-pattern-briefing>
+            <span>SIMULAÇÃO OPCIONAL // SEM TRANSMISSÃO REAL</span>
+            <h3>Nem todo sinal que atravessa o ruído é o mesmo.</h3>
+            <p>Observe a referência e escolha a sequência que coincide exatamente. O exercício não muda os canais narrativos nem a história de Jully.</p>
+            <button class="jully-pattern-game__start" type="button" data-jully-pattern-start>INICIAR LEITURA <span aria-hidden="true">→</span></button>
+          </div>
+          <div class="jully-pattern-game__run" data-jully-pattern-run hidden>
+            <div class="jully-pattern-game__runbar">
+              <span data-jully-pattern-stage>ETAPA 01 // 03</span>
+              <span data-jully-pattern-score>PADRÕES RECONHECIDOS 0 / 3</span>
+            </div>
+            <div class="jully-pattern-game__reference">
+              <span>SEQUÊNCIA DE REFERÊNCIA // FICTÍCIA</span>
+              <div class="jully-pattern-game__trace" data-jully-pattern-reference role="img" aria-label="Padrão de referência"></div>
+              <p class="jully-pattern-game__key">CURTO = BARRA CURTA // LONGO = BARRA LONGA // PAUSA = CONTORNO</p>
+            </div>
+            <p class="jully-pattern-game__instructions">Escolha a leitura que repete a ordem exata dos pulsos.</p>
+            <div class="jully-pattern-game__choices" role="group" aria-label="Leituras possíveis do sinal">
+              <button class="jully-pattern-game__choice" type="button" data-jully-pattern-choice aria-label="Leitura A">
+                <span class="jully-pattern-game__choice-index" data-jully-pattern-index>LEITURA A</span>
+                <span class="jully-pattern-game__trace" data-jully-pattern-candidate aria-hidden="true"></span>
+              </button>
+              <button class="jully-pattern-game__choice" type="button" data-jully-pattern-choice aria-label="Leitura B">
+                <span class="jully-pattern-game__choice-index" data-jully-pattern-index>LEITURA B</span>
+                <span class="jully-pattern-game__trace" data-jully-pattern-candidate aria-hidden="true"></span>
+              </button>
+              <button class="jully-pattern-game__choice" type="button" data-jully-pattern-choice aria-label="Leitura C">
+                <span class="jully-pattern-game__choice-index" data-jully-pattern-index>LEITURA C</span>
+                <span class="jully-pattern-game__trace" data-jully-pattern-candidate aria-hidden="true"></span>
+              </button>
+            </div>
+            <p class="jully-pattern-game__feedback" data-jully-pattern-feedback role="status" aria-live="polite"></p>
+            <button class="jully-pattern-game__next" type="button" data-jully-pattern-next hidden>PRÓXIMA LEITURA <span aria-hidden="true">→</span></button>
+          </div>
+          <div class="jully-pattern-game__result" data-jully-pattern-result hidden>
+            <span>LEITURA ENCERRADA // JC-06</span>
+            <h3 data-jully-pattern-result-title>O padrão respondeu sem ruído.</h3>
+            <p data-jully-pattern-result-copy></p>
+            <button class="jully-pattern-game__replay" type="button" data-jully-pattern-replay>REFAZER EXERCÍCIO <span aria-hidden="true">↻</span></button>
+          </div>
+        </div>
+      </section>
       <section class="jully-motion" aria-labelledby="jully-motion-title">
         <header class="jully-motion__head" data-reveal>
           <div>
@@ -258,6 +308,7 @@
     <script src="js/personagem-theme.js" defer></script>
     <script src="era-extincao-presente/jully-opening.js?v=2" defer></script>
     <script src="era-extincao-presente/jully-presente.js?v=2"></script>
+    <script src="era-extincao-presente/jully-pattern-game.js?v=1" defer></script>
     <script src="js/site-cursor.js" defer></script>
     <script src="js/character-distortion.js?v=1" defer></script>
   <script src="js/page-navigation.js?v=1" defer></script>

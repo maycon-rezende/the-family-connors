@@ -812,3 +812,9 @@
 - Britney recebeu um exercício opcional para identificar legendas sustentadas por três imagens já presentes no dossiê.
 - O jogo fica separado do caderno lacrado e não libera fragmentos nem acrescenta acontecimentos.
 - Próximo passo: revisão visual das sete páginas interativas em desktop e celular.
+
+## Atualização de 4 de dezembro de 2026 — Jully
+
+- Jully recebeu um exercício opcional de comparação de padrões visuais de sinal, separado do painel de três canais.
+- Os pulsos são fictícios, não correspondem a códigos ou frequências reais e não acrescentam fatos ao dossiê.
+- Próximo passo: revisão visual das oito páginas interativas em desktop e celular.

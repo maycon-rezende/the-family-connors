@@ -1,4 +1,4 @@
-# Atualização de 4 de dezembro de 2026 — minijogos e mediação
+# Atualização de 4 de dezembro de 2026 — interações de personagens
 
 Esta atualização registra as interações de Lana e Sally e o exercício hipotético de Ariani. A nota de 3 de dezembro registra os jogos de Alice, Jack e Mark.
 
@@ -32,8 +32,17 @@ Esta atualização registra as interações de Lana e Sally e o exercício hipot
 - O jogador escolhe legendas sustentadas por três imagens e descrições que já estão no arquivo visual do casal.
 - O exercício é independente do caderno lacrado: não desbloqueia fragmentos, não altera enigmas e não cria fatos para a história.
 - Controles nativos, teclado, foco visível, feedback e layout responsivo.
+
+## Jully — leitura de padrões de sinal
+
+- Página: jully-presente.html
+- Arquivos: era-extincao-presente/jully-pattern-game.css e jully-pattern-game.js.
+- Três etapas de comparação de sequências visuais de pulsos curtos, longos e pausas.
+- Os padrões são fictícios e não representam frequências, códigos ou transmissões reais. O exercício é separado do painel narrativo de canais e não usa a proposta revisável sobre o noivo de Jully.
+- Controles nativos, navegação por teclado, foco visível, feedback acessível e layout responsivo.
+
 ## Estado e continuidade
 
 - O checkpoint atualizado está em RETOMADA-2026-12-04.md.
-- A revisão visual das páginas de Lana, Sally, Alice, Jack, Mark, Ariani e Britney ainda está pendente.
+- A revisão visual das páginas de Lana, Sally, Alice, Jack, Mark, Ariani, Britney e Jully ainda está pendente.
 - Nenhuma lore nova foi estabelecida. Esta atualização permanece independente de estatísticas oficiais.
