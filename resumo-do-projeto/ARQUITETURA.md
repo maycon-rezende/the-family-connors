@@ -10,6 +10,7 @@
 | `hellsing.html` | Arquivo do centro de comando Hellsings antes do Dia D |
 | `faccao-hellsings-presente.html` | Dossiê dos Hellsings no presente, com operações, integrantes ativos, chat Assemble Hellsings e acesso à página de posts |
 | `jack-presente.html` e `mark-presente.html` | Dossiês atuais com terminal de celular, mensagens arquivadas do crossover Doomsday e caderno de campo interativo |
+| `joey-presente.html` | Dossiê presente com painel de expedição, galeria e minijogo local de carga de retorno |
 | `posts-hellsings.html` | Posts dos Hellsings: feed separado com publicações que entram continuamente em ciclo aleatório, comentários em fio e reações locais |
 | `membros-hellsings.html` | Índice de personagens ligados aos Hellsings, com acesso aos arquivos individuais da Lana e da Sally |
 | `amelia-arquivo.html` | Dossiê de Amélia e arquivo da família Winchester, com retratos individuais reconstruídos de Henry, Samuel e Olivia |
@@ -193,3 +194,10 @@ Todos os dez integrantes possuem imagens oficiais nos cartões e dossiês da org
 - A barra de `index.html` mantém seis acessos diretos: Mundo, Hellsings, Sobreviventes, Facções, Regiões e Fórum.
 - Desaparecidos, Cronologia e O Passado foram agrupados sob o menu expansível **Arquivos**. As páginas e seções continuam acessíveis.
 - `era-extincao-presente/world-archive.css` estiliza o dropdown para desktop e celular; `world-menu.js` fecha o grupo quando o menu principal fecha ou um link é escolhido.
+
+## Minijogo de carga de retorno de Joey — 7 de dezembro de 2026
+
+- `joey-presente.html` carrega `era-extincao-presente/joey-recovery-game.css` e `joey-recovery-game.js`; a simulação fica entre o painel de expedição e a galeria.
+- Três cenários fictícios pedem a escolha de dois itens por estoque dentro de três espaços de carga.
+- O placar é local, não acrescenta lore ou dados oficiais e não confirma a função provisória de Joey.
+- Controles nativos, seleção por teclado, feedback acessível, layout responsivo e movimento reduzido.

@@ -10,6 +10,7 @@
     />
     <link rel="stylesheet" href="css/site-cursor.css" />
     <link rel="stylesheet" href="era-extincao-presente/joey-presente.css" />
+    <link rel="stylesheet" href="era-extincao-presente/joey-recovery-game.css" />
     <link rel="stylesheet" href="era-extincao-presente/joey-opening.css" />
     <script src="era-extincao-presente/joey-opening.js" defer></script>
     <noscript>
@@ -195,6 +196,63 @@
         </div>
       </section>
 
+      <section class="joey-recovery-game" data-recovery-game aria-labelledby="joey-recovery-title">
+        <header class="joey-recovery-game__heading">
+          <span class="joey-kicker">EXERCÍCIO DE CAMPO // SIMULAÇÃO FICTÍCIA</span>
+          <h2 id="joey-recovery-title">ESCOLHER. CARREGAR.<br /><em>VOLTAR.</em></h2>
+          <p>
+            Em três estoques simulados, selecione dois itens por etapa sem ultrapassar três espaços
+            de carga. A pontuação avalia somente as escolhas deste exercício.
+          </p>
+        </header>
+
+        <div class="joey-recovery-game__console">
+          <div class="joey-recovery-game__intro" data-recovery-intro>
+            <span class="joey-recovery-game__eyebrow">PROTOCOLO J-12 // PRÁTICA NÃO CANÔNICA</span>
+            <h3>O que merece voltar na mochila?</h3>
+            <p>
+              Cada cenário pede uma prioridade diferente. Confira a necessidade, compare o estado
+              dos itens e monte uma carga que caiba no limite.
+            </p>
+            <button class="joey-recovery-game__action" type="button" data-recovery-start>
+              INICIAR SIMULAÇÃO <span aria-hidden="true">→</span>
+            </button>
+          </div>
+
+          <div class="joey-recovery-game__round" data-recovery-round hidden>
+            <div class="joey-recovery-game__meta">
+              <span data-recovery-progress>ETAPA 01 / 03</span>
+              <span>CAPACIDADE // 3 ESPAÇOS</span>
+            </div>
+            <h3 data-recovery-title tabindex="-1"></h3>
+            <p class="joey-recovery-game__brief" data-recovery-brief aria-live="polite"></p>
+            <div class="joey-recovery-game__cards" data-recovery-options role="group" aria-label="Escolha dois recursos"></div>
+            <p class="joey-recovery-game__load" data-recovery-load aria-live="polite">
+              CARGA SELECIONADA // 0 DE 3 ESPAÇOS · 0 DE 2 ITENS
+            </p>
+            <p class="joey-recovery-game__feedback" data-recovery-feedback aria-live="polite"></p>
+            <div class="joey-recovery-game__controls">
+              <button class="joey-recovery-game__action" type="button" data-recovery-confirm disabled>
+                CONFIRMAR CARGA <span aria-hidden="true">→</span>
+              </button>
+              <button class="joey-recovery-game__action" type="button" data-recovery-next hidden>
+                PRÓXIMA ETAPA <span aria-hidden="true">→</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="joey-recovery-game__result" data-recovery-result aria-live="polite" hidden>
+            <span class="joey-recovery-game__eyebrow">SIMULAÇÃO ENCERRADA // RESULTADO LOCAL</span>
+            <h3 data-recovery-result-title></h3>
+            <p data-recovery-result-copy></p>
+            <strong class="joey-recovery-game__score" data-recovery-score></strong>
+            <button class="joey-recovery-game__action" type="button" data-recovery-restart>
+              REFAZER EXERCÍCIO <span aria-hidden="true">↻</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
       <section class="joey-records" aria-labelledby="joey-records-title">
         <div class="joey-records__head" data-joey-reveal>
           <div>
@@ -262,6 +320,7 @@
     </footer>
 
     <script src="era-extincao-presente/joey-presente.js"></script>
+    <script src="era-extincao-presente/joey-recovery-game.js"></script>
     <script src="js/site-cursor.js" defer></script>
   <script src="js/page-navigation.js?v=1" defer></script>
   </body>

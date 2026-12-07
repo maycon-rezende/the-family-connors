@@ -835,3 +835,11 @@ Antes de `git add -A`, conferir arquivos novos e garantir que nenhum vídeo/arqu
 - As cenas são inventadas, a pontuação é local e a atividade não cria acontecimento, missão, função na KGB ou estatística.
 - Controles nativos, foco de teclado, feedback acessível, layout responsivo e movimento reduzido.
 - Revisão visual no navegador ainda pendente.
+
+## Minijogo de carga de retorno de Joey — 7 de dezembro de 2026
+
+- `joey-presente.html` carrega `era-extincao-presente/joey-recovery-game.css` e `joey-recovery-game.js` depois dos painéis, antes do arquivo visual.
+- Três estoques simulados pedem dois itens por etapa, com limite de três espaços; as escolhas alteram somente a pontuação local.
+- Cenários, necessidades e placar são fictícios. O jogo não cria missão ou estatística, não altera o dossiê e não transforma a função provisória de Joey em fato confirmado.
+- Controles nativos, seleção por teclado, foco visível, feedback com anúncio acessível, layout responsivo e movimento reduzido.
+- Revisão visual no navegador ainda pendente.

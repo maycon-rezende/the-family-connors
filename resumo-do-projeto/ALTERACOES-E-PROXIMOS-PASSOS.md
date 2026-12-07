@@ -842,3 +842,10 @@
 - Dimitri recebeu um exercício opcional de três escolhas hipotéticas sobre apoiar Anya sem assumir as decisões dela.
 - O jogo não acrescenta cenas, missões, informações sobre a antiga função de Dimitri na KGB nem estatísticas.
 - Próximo passo: revisão visual das doze páginas interativas em desktop e celular.
+
+## Atualização de 7 de dezembro de 2026 — Joey
+
+- `joey-presente.html` recebeu um exercício opcional de recuperação de recursos com três estoques fictícios, escolha de dois itens por cenário e limite de três espaços de carga.
+- Os cenários, itens e a pontuação existem somente no jogo; nenhuma missão, estatística ou lore foi acrescentada, e a função de campo de Joey continua provisória.
+- `era-extincao-presente/joey-recovery-game.css` e `joey-recovery-game.js` concentram o visual e o comportamento, separados dos painéis e da galeria existentes.
+- Próximo passo: revisão visual das treze páginas interativas em desktop e celular.

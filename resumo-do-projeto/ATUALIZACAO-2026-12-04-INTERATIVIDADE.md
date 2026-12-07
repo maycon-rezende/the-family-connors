@@ -76,5 +76,13 @@ Esta atualização registra os minijogos de Lana, Sally, Ariani, Britney, Jully,
 ## Estado e continuidade
 
 - O checkpoint atualizado está em RETOMADA-2026-12-04.md.
-- A revisão visual das páginas de Lana, Sally, Alice, Jack, Mark, Ariani, Britney, Jully, Hellen, Naomi, Luke e Dimitri ainda está pendente.
+- A revisão visual das páginas de Lana, Sally, Alice, Jack, Mark, Ariani, Britney, Jully, Hellen, Naomi, Luke, Dimitri e Joey ainda está pendente.
 - Nenhuma lore nova foi estabelecida. Esta atualização permanece independente de estatísticas oficiais.
+
+## Joey — carga de retorno
+
+- Página: joey-presente.html
+- Arquivos: era-extincao-presente/joey-recovery-game.css e joey-recovery-game.js.
+- Três estoques fictícios pedem que o jogador escolha dois itens adequados a cada necessidade sem exceder três espaços de carga.
+- As opções, os cenários e a pontuação existem apenas no jogo. A atividade não acrescenta missão, evento, estatística nem confirmação da função provisória de Joey.
+- Botões nativos, seleção por teclado, feedback acessível, layout responsivo e movimento reduzido.
