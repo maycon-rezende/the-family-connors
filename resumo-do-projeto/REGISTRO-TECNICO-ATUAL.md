@@ -843,3 +843,11 @@ Antes de `git add -A`, conferir arquivos novos e garantir que nenhum vídeo/arqu
 - Cenários, necessidades e placar são fictícios. O jogo não cria missão ou estatística, não altera o dossiê e não transforma a função provisória de Joey em fato confirmado.
 - Controles nativos, seleção por teclado, foco visível, feedback com anúncio acessível, layout responsivo e movimento reduzido.
 - Revisão visual no navegador ainda pendente.
+
+## Minijogo de recuperação de perfis dos membros — 7 de dezembro de 2026
+
+- `membros-hellsings.html` carrega `era-extincao-presente/members-archive-game.css` e `js/members-archive-game.js`, em seção própria antes do diretório.
+- Três pistas reproduzem dados visíveis das fichas para identificar Kelly Sullivan, Leona e Lana Whitmore; cada rodada oferece o link para o dossiê.
+- O placar é local e não modifica a árvore de vínculos, a busca, os filtros ou os registros existentes. Nenhuma proposta de lore foi promovida a fato.
+- Controles nativos, seleção por teclado, foco visível, feedback acessível, layout responsivo e movimento reduzido.
+- Revisão visual no navegador ainda pendente.

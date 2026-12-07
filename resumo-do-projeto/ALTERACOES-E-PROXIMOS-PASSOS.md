@@ -849,3 +849,10 @@
 - Os cenários, itens e a pontuação existem somente no jogo; nenhuma missão, estatística ou lore foi acrescentada, e a função de campo de Joey continua provisória.
 - `era-extincao-presente/joey-recovery-game.css` e `joey-recovery-game.js` concentram o visual e o comportamento, separados dos painéis e da galeria existentes.
 - Próximo passo: revisão visual das treze páginas interativas em desktop e celular.
+
+## Atualização de 7 de dezembro de 2026 — índice de membros
+
+- `membros-hellsings.html` recebeu um minijogo opcional de recuperação de três perfis, com pistas copiadas das fichas de Kelly Sullivan, Leona e Lana Whitmore.
+- Cada resposta oferece acesso ao dossiê correspondente. O placar fica no exercício e a atividade não interfere na busca, nos filtros ou na árvore de vínculos.
+- Nenhuma relação nova ou proposta de lore foi estabelecida. `members-archive-game.css` e `js/members-archive-game.js` mantêm o componente separado.
+- Próximo passo: revisão visual das quatorze páginas interativas em desktop e celular.

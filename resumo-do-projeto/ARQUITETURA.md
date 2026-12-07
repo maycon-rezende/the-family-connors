@@ -12,7 +12,7 @@
 | `jack-presente.html` e `mark-presente.html` | Dossiês atuais com terminal de celular, mensagens arquivadas do crossover Doomsday e caderno de campo interativo |
 | `joey-presente.html` | Dossiê presente com painel de expedição, galeria e minijogo local de carga de retorno |
 | `posts-hellsings.html` | Posts dos Hellsings: feed separado com publicações que entram continuamente em ciclo aleatório, comentários em fio e reações locais |
-| `membros-hellsings.html` | Índice de personagens ligados aos Hellsings, com acesso aos arquivos individuais da Lana e da Sally |
+| `membros-hellsings.html` | Índice pesquisável de pessoas e vínculos, mapa de relações e exercício local para recuperar três perfis |
 | `amelia-arquivo.html` | Dossiê de Amélia e arquivo da família Winchester, com retratos individuais reconstruídos de Henry, Samuel e Olivia |
 | `memorial.html` | Abre com uma dedicatória solene e a chamada **A estrada até aqui...** antes das perdas; reúne o registro coletivo da equipe de Jack (100+ missões, êxito acima de 90%), o caderno de 24 homenagens de Brian, chat dos sobreviventes, vídeo de despedida e o relato da última fuga de John em um livro interativo de oito páginas, que termina com a imagem de John e Olivia. A dedicatória e as 34 homenagens de John ficam em `john-memorial.html`. |
 | `galeria.html` | Álbuns familiares e ambientes da mansão |
@@ -194,6 +194,13 @@ Todos os dez integrantes possuem imagens oficiais nos cartões e dossiês da org
 - A barra de `index.html` mantém seis acessos diretos: Mundo, Hellsings, Sobreviventes, Facções, Regiões e Fórum.
 - Desaparecidos, Cronologia e O Passado foram agrupados sob o menu expansível **Arquivos**. As páginas e seções continuam acessíveis.
 - `era-extincao-presente/world-archive.css` estiliza o dropdown para desktop e celular; `world-menu.js` fecha o grupo quando o menu principal fecha ou um link é escolhido.
+
+## Minijogo do índice de membros — 7 de dezembro de 2026
+
+- `membros-hellsings.html` carrega `era-extincao-presente/members-archive-game.css` e `js/members-archive-game.js` antes do diretório pesquisável.
+- Três pistas copiadas das fichas identificam Kelly Sullivan, Leona e Lana Whitmore e apontam para os dossiês.
+- O placar é local; busca, filtros e árvore de vínculos continuam independentes. O exercício não cria relações nem altera a lore.
+- Controles nativos, seleção por teclado, feedback acessível, layout responsivo e movimento reduzido.
 
 ## Minijogo de carga de retorno de Joey — 7 de dezembro de 2026
 

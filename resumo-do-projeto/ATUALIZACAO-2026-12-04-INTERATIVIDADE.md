@@ -76,7 +76,7 @@ Esta atualização registra os minijogos de Lana, Sally, Ariani, Britney, Jully,
 ## Estado e continuidade
 
 - O checkpoint atualizado está em RETOMADA-2026-12-04.md.
-- A revisão visual das páginas de Lana, Sally, Alice, Jack, Mark, Ariani, Britney, Jully, Hellen, Naomi, Luke, Dimitri e Joey ainda está pendente.
+- A revisão visual das páginas de Lana, Sally, Alice, Jack, Mark, Ariani, Britney, Jully, Hellen, Naomi, Luke, Dimitri, Joey e Membros ainda está pendente.
 - Nenhuma lore nova foi estabelecida. Esta atualização permanece independente de estatísticas oficiais.
 
 ## Joey — carga de retorno
@@ -85,4 +85,12 @@ Esta atualização registra os minijogos de Lana, Sally, Ariani, Britney, Jully,
 - Arquivos: era-extincao-presente/joey-recovery-game.css e joey-recovery-game.js.
 - Três estoques fictícios pedem que o jogador escolha dois itens adequados a cada necessidade sem exceder três espaços de carga.
 - As opções, os cenários e a pontuação existem apenas no jogo. A atividade não acrescenta missão, evento, estatística nem confirmação da função provisória de Joey.
+- Botões nativos, seleção por teclado, feedback acessível, layout responsivo e movimento reduzido.
+
+## Índice de membros — recuperação de perfis
+
+- Página: membros-hellsings.html
+- Arquivos: era-extincao-presente/members-archive-game.css e js/members-archive-game.js.
+- Três pistas retiradas das fichas pedem que o jogador identifique Kelly Sullivan, Leona e Lana Whitmore; os resultados levam aos dossiês correspondentes.
+- O placar é local. O jogo usa dados já escritos no índice, sem criar vínculos, confirmar propostas ou alterar o mapa, a busca e os filtros.
 - Botões nativos, seleção por teclado, feedback acessível, layout responsivo e movimento reduzido.

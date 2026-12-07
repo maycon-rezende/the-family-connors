@@ -7,6 +7,7 @@
     <meta name="description" content="Arquivos individuais de membros, familiares e pessoas ligadas aos Hellsings." />
     <title>Membros dos Hellsings — A Era da Extinção</title>
     <link rel="stylesheet" href="era-extincao-presente/membros-hellsings.css?v=16" />
+    <link rel="stylesheet" href="era-extincao-presente/members-archive-game.css?v=1" />
     <link rel="stylesheet" href="css/site-cursor.css" />
   </head>
   <body class="members-page">
@@ -29,6 +30,49 @@
           <small>PERFIS NO ARQUIVO</small>
         </aside>
       </header>
+
+      <section class="members-archive-game" data-members-game aria-labelledby="members-game-title">
+        <header class="members-archive-game__heading">
+          <div>
+            <p class="members-kicker">ARQUIVO H // EXERCÍCIO DE IDENTIFICAÇÃO</p>
+            <h2 id="members-game-title">RECUPERE<br /><em>TRÊS PERFIS.</em></h2>
+          </div>
+          <p>Leia cada fragmento do índice e associe-o ao perfil correspondente. As pistas usam apenas informações já escritas nas fichas.</p>
+        </header>
+
+        <div class="members-archive-game__console">
+          <div class="members-archive-game__intro" data-members-intro>
+            <span class="members-archive-game__eyebrow">SIMULAÇÃO LOCAL // SEM ALTERAR O ARQUIVO</span>
+            <h3>Um registro de cada vez.</h3>
+            <p>Escolha um nome para cada pista. Ao final, você poderá abrir os dossiês encontrados.</p>
+            <button class="members-archive-game__action" type="button" data-members-start>INICIAR EXERCÍCIO <span aria-hidden="true">→</span></button>
+          </div>
+
+          <div class="members-archive-game__round" data-members-round hidden>
+            <div class="members-archive-game__meta">
+              <span data-members-progress>FRAGMENTO 01 / 03</span>
+              <span>ARQUIVO DE MEMBROS // BUSCA ATIVA</span>
+            </div>
+            <h3 data-members-round-title tabindex="-1"></h3>
+            <p class="members-archive-game__clue" data-members-clue></p>
+            <div class="members-archive-game__options" data-members-options role="group" aria-label="Escolha o perfil correspondente"></div>
+            <p class="members-archive-game__feedback" data-members-feedback aria-live="polite"></p>
+            <div class="members-archive-game__controls">
+              <button class="members-archive-game__action" type="button" data-members-confirm disabled>CONFIRMAR PERFIL <span aria-hidden="true">→</span></button>
+              <button class="members-archive-game__action" type="button" data-members-next hidden>PRÓXIMO FRAGMENTO <span aria-hidden="true">→</span></button>
+            </div>
+          </div>
+
+          <div class="members-archive-game__result" data-members-result aria-live="polite" hidden>
+            <span class="members-archive-game__eyebrow">EXERCÍCIO CONCLUÍDO // PLACAR LOCAL</span>
+            <h3 data-members-result-title></h3>
+            <p>As respostas foram conferidas com as fichas visíveis no diretório. Nenhum vínculo ou proposta de lore foi alterado.</p>
+            <strong class="members-archive-game__score" data-members-score></strong>
+            <div class="members-archive-game__result-links" data-members-result-links></div>
+            <button class="members-archive-game__action" type="button" data-members-restart>REFAZER EXERCÍCIO <span aria-hidden="true">↻</span></button>
+          </div>
+        </div>
+      </section>
 
       <section class="members-roster" id="members-directory" aria-labelledby="members-roster-title">
         <header class="members-roster__heading">
@@ -293,6 +337,7 @@
     <script src="js/site-cursor.js" defer></script>
     <script src="js/members-sandstorm.js?v=1" defer></script>
     <script src="js/members-roster.js?v=3" defer></script>
+    <script src="js/members-archive-game.js?v=1" defer></script>
     <script src="js/page-navigation.js?v=1" defer></script>
 </body>
 </html>
