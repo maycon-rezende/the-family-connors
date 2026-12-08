@@ -202,6 +202,13 @@ Todos os dez integrantes possuem imagens oficiais nos cartões e dossiês da org
 - O placar é local; busca, filtros e árvore de vínculos continuam independentes. O exercício não cria relações nem altera a lore.
 - Controles nativos, seleção por teclado, feedback acessível, layout responsivo e movimento reduzido.
 
+## Minijogos individuais dos perfis de membros — 8 de dezembro de 2026
+
+- Lana e Sally usam jogos individuais próprios. Os outros 26 perfis do índice são atendidos por `js/member-profile-mini-games.js`, carregado condicionalmente por `js/page-navigation.js`.
+- `era-extincao-presente/member-profile-mini-games.css` estiliza o módulo; cada configuração escolhe título, cor e três desafios próprios.
+- O componente é opcional, acessível por teclado, responsivo e independente das galerias, painéis e mapas de relações.
+- MINIJOGOS-MEMBROS.md lista os 28 perfis e seus temas.
+
 ## Minijogo de carga de retorno de Joey — 7 de dezembro de 2026
 
 - `joey-presente.html` carrega `era-extincao-presente/joey-recovery-game.css` e `joey-recovery-game.js`; a simulação fica entre o painel de expedição e a galeria.

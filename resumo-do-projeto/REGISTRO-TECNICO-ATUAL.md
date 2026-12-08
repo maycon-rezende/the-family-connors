@@ -812,6 +812,14 @@ Antes de `git add -A`, conferir arquivos novos e garantir que nenhum vídeo/arqu
 - Botões nativos, foco de teclado, feedback com anúncio acessível, layout responsivo e movimento reduzido.
 - Revisão visual no navegador ainda pendente.
 
+## Minijogos individuais dos perfis de membros — 8 de dezembro de 2026
+
+- Os 26 perfis que ainda não tinham jogo receberam desafios de três etapas; Lana e Sally preservam seus minijogos próprios.
+- `js/member-profile-mini-games.js` guarda a configuração por página e monta o componente na área principal. `era-extincao-presente/member-profile-mini-games.css` fornece a apresentação responsiva e respeita movimento reduzido.
+- `js/page-navigation.js` carrega o módulo compartilhado somente para as 26 rotas pendentes, sem repetir marcação nos arquivos HTML.
+- Cenários e placares são locais. Conteúdos marcados como proposta continuam revisáveis e nenhum exercício adiciona lore ou aconselhamento técnico do mundo real.
+- MINIJOGOS-MEMBROS.md registra os 28 perfis e o tema de cada jogo. Revisão visual no navegador ainda pendente.
+
 ## Minijogo de rede de Naomi — 4 de dezembro de 2026
 
 - naomi-presente.html carrega naomi-network-game.css e naomi-network-game.js depois do terminal de sinais, sem substituir seus três canais.

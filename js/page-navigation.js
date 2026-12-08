@@ -3,6 +3,21 @@
 
   const homeHref = 'index.html';
   const filename = window.location.pathname.split('/').pop().toLowerCase();
+  const memberGameRoutes = new Set([
+    'hilary-caldwell-ashford.html', 'nathalia-presente.html', 'leona-presente.html',
+    'darius-bennett.html', 'micah-bennett.html', 'imani-carver.html', 'asha-carver.html',
+    'nyla-carver.html', 'amelia-arquivo.html', 'kelly-presente.html', 'sutura-presente.html',
+    'lacre-presente.html', 'afiador-presente.html', 'bastiao-presente.html', 'fio-presente.html',
+    'poco-presente.html', 'viga-presente.html', 'lastro-presente.html', 'norte-presente.html',
+    'corda-presente.html', 'cronista-presente.html', 'caldeira-presente.html', 'farol-presente.html',
+    'semente-presente.html', 'chave-presente.html', 'mastim-presente.html',
+  ]);
+  if (memberGameRoutes.has(filename)) {
+    const memberGameScript = document.createElement('script');
+    memberGameScript.src = 'js/member-profile-mini-games.js?v=1';
+    document.head.append(memberGameScript);
+  }
+
   const routeOrder = [
     ['jack-presente.html', 'JACK'],
     ['alice-presente.html', 'ALICE'],

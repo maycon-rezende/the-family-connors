@@ -848,11 +848,19 @@
 - `joey-presente.html` recebeu um exercício opcional de recuperação de recursos com três estoques fictícios, escolha de dois itens por cenário e limite de três espaços de carga.
 - Os cenários, itens e a pontuação existem somente no jogo; nenhuma missão, estatística ou lore foi acrescentada, e a função de campo de Joey continua provisória.
 - `era-extincao-presente/joey-recovery-game.css` e `joey-recovery-game.js` concentram o visual e o comportamento, separados dos painéis e da galeria existentes.
-- Próximo passo: revisão visual das treze páginas interativas em desktop e celular.
+- Próximo passo: revisão visual das quarenta páginas interativas em desktop e celular.
 
 ## Atualização de 7 de dezembro de 2026 — índice de membros
 
 - `membros-hellsings.html` recebeu um minijogo opcional de recuperação de três perfis, com pistas copiadas das fichas de Kelly Sullivan, Leona e Lana Whitmore.
 - Cada resposta oferece acesso ao dossiê correspondente. O placar fica no exercício e a atividade não interfere na busca, nos filtros ou na árvore de vínculos.
 - Nenhuma relação nova ou proposta de lore foi estabelecida. `members-archive-game.css` e `js/members-archive-game.js` mantêm o componente separado.
-- Próximo passo: revisão visual das quatorze páginas interativas em desktop e celular.
+- Próximo passo: revisão visual das quarenta páginas interativas em desktop e celular.
+
+## Atualização de 8 de dezembro de 2026 — jogos dos membros
+
+- Os 28 perfis do índice agora têm minijogo individual. Lana e Sally já tinham jogos; 26 novos desafios foram adicionados em lote.
+- Os jogos cobrem acolhimento, leitura de registros, rotas, comunicação, logística, memória, orientação e outras funções descritas nas fichas.
+- `js/member-profile-mini-games.js` e `era-extincao-presente/member-profile-mini-games.css` formam o módulo compartilhado. `js/page-navigation.js` o carrega apenas nas páginas dos 26 perfis pendentes.
+- Todas as fichas marcadas como proposta permanecem revisáveis. As atividades não alteram a lore, as relações, os painéis ou os registros existentes.
+- O inventário dos 28 jogos está em MINIJOGOS-MEMBROS.md. Próximo passo: revisão visual das quarenta páginas interativas em desktop e celular.

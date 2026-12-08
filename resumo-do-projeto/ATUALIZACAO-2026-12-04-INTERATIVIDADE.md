@@ -76,7 +76,7 @@ Esta atualização registra os minijogos de Lana, Sally, Ariani, Britney, Jully,
 ## Estado e continuidade
 
 - O checkpoint atualizado está em RETOMADA-2026-12-04.md.
-- A revisão visual das páginas de Lana, Sally, Alice, Jack, Mark, Ariani, Britney, Jully, Hellen, Naomi, Luke, Dimitri, Joey e Membros ainda está pendente.
+- A revisão visual das 40 páginas interativas ainda está pendente; os 28 jogos do índice de membros estão listados em MINIJOGOS-MEMBROS.md.
 - Nenhuma lore nova foi estabelecida. Esta atualização permanece independente de estatísticas oficiais.
 
 ## Joey — carga de retorno
@@ -94,3 +94,10 @@ Esta atualização registra os minijogos de Lana, Sally, Ariani, Britney, Jully,
 - Três pistas retiradas das fichas pedem que o jogador identifique Kelly Sullivan, Leona e Lana Whitmore; os resultados levam aos dossiês correspondentes.
 - O placar é local. O jogo usa dados já escritos no índice, sem criar vínculos, confirmar propostas ou alterar o mapa, a busca e os filtros.
 - Botões nativos, seleção por teclado, feedback acessível, layout responsivo e movimento reduzido.
+
+## Minijogos dos 28 perfis do índice
+
+- Lana e Sally já tinham minijogos individuais. Os outros 26 perfis receberam desafios temáticos próprios nesta rodada.
+- `js/member-profile-mini-games.js` contém os cenários, e `era-extincao-presente/member-profile-mini-games.css` define o componente responsivo compartilhado. `js/page-navigation.js` carrega o módulo apenas nas 26 rotas pendentes.
+- Cada jogo tem três desafios, seleção por teclado, feedback acessível e placar local. Perfis com conteúdo revisável mostram essa condição; nenhum jogo acrescenta missão, relação ou dado ao cânone.
+- A lista completa de perfis, páginas e temas está em MINIJOGOS-MEMBROS.md.
