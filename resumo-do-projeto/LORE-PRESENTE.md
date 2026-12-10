@@ -40,9 +40,9 @@ Os anos passaram e a natureza começou a tomar de volta aquilo que sempre lhe pe
 
 Facções surgiram em todas as regiões. Algumas protegiam pessoas. Outras descobriram que, em um mundo sem leis, o medo era uma forma de poder.
 
-O atlas geográfico e narrativo está em `mapa-regioes.html`. O mapa é esquemático, sem escala geográfica: a propriedade Connor e o bunker dos Hellsings são marcos confirmados, assim como a cidade sem nome atingida pelo míssil. A Bacia Branca está ligada ao grupo pelo corredor médico negociado por Alice; sua posição geográfica ainda não foi definida. O Cinturão Rubro contém a fronteira em tensão com a Facção do Fogo, ainda antes do primeiro disparo; Serpentário e Delta-09 mostram os territórios das Cobras e dos Nômades sem presumir que os Hellsings já passaram por todas as suas rotas. Jack e Mick tiveram contato por rádio e o sinal se perdeu antes do encontro; o local do futuro encontro presencial ainda não foi definido. A origem do caos, as missões Janela de Cinzas e Linha Vermelha, a infecção de Brian e a última fuga de John também seguem sem coordenadas recuperadas. As cenas de resgate na Bacia e o aviso **“NÃO SE DEVE PISAR AQUI”** são propostas narrativas marcadas como revisáveis; os fatos confirmados continuam separados no [escopo do Atlas](ESCOPO-ATLAS-REGIOES.md).
+O atlas geográfico e narrativo está em `mapa-regioes.html`. O mapa é esquemático, sem escala geográfica: a propriedade Connor e o bunker dos Hellsings são marcos confirmados, assim como a cidade sem nome atingida pelo míssil. A Bacia Branca está ligada ao grupo pelo corredor médico negociado por Alice; sua posição geográfica ainda não foi definida. O Cinturão Rubro contém a fronteira em tensão com a Facção do Fogo, ainda antes do primeiro disparo; Serpentário e Delta-09 mostram os territórios das Cobras e dos Nômades sem presumir que os Hellsings já passaram por todas as suas rotas. Jack e Mick tiveram contato por rádio; o sinal se perdeu antes de a equipe encontrá-los. O contato presencial com os Hellsings agora está confirmado, mas data, local e detalhes da cena não foram definidos. A origem do caos, as missões Janela de Cinzas e Linha Vermelha, a infecção de Brian e a última fuga de John também seguem sem coordenadas recuperadas. As cenas de resgate na Bacia e o aviso **“NÃO SE DEVE PISAR AQUI”** são propostas narrativas marcadas como revisáveis; os fatos confirmados continuam separados no [escopo do Atlas](ESCOPO-ATLAS-REGIOES.md).
 
-O encadeamento do futuro encontro presencial com Mick, de uma operação conjunta e das pistas para a terra livre está registrado como proposta separada em [ROTA-BRADDOCK-PROPOSTA.md](ROTA-BRADDOCK-PROPOSTA.md). A Estação da Agulha, o resgate no leito seco e a ordem Cobras → Cinturão Rubro são rascunhos revisáveis, não fatos da lore.
+As propostas de rota, operação conjunta e pistas para a terra livre estão registradas em [ROTA-BRADDOCK-PROPOSTA.md](ROTA-BRADDOCK-PROPOSTA.md). O contato presencial com os Hellsings está confirmado; a Estação da Agulha, o resgate no leito seco e a ordem Cobras → Cinturão Rubro continuam rascunhos revisáveis, não fatos da lore.
 
 Durante anos, procuramos os responsáveis pelo que aconteceu. Encontramos fragmentos, transmissões e arquivos corrompidos. Em todos eles, um mesmo nome aparecia como assinatura, organização ou ameaça.
 
@@ -180,30 +180,13 @@ Os nomes de Brian e John continuam registrados no bunker e no código da organiz
 
 Hoje, os Hellsings atravessam as ruínas em busca de uma terra que, segundo rumores, permanece livre das hordas e das grandes facções.
 
-Jack falou com Mick e o chamou para encontrar os Hellsings. No FBI, Jack havia preparado Mick para liderar os agentes especiais quando ele seguisse para a Interpol; a confiança entre os dois vem dessa passagem. O sinal se perdeu antes que o encontro acontecesse. Depois, os Hellsings procuraram o grupo de Doomsday. A reunião dos dois grupos ainda será mostrada na história; nenhuma mensagem confirma que ela já ocorreu nem esclarece o destino de Mick, Mei e seus filhos. A data desse contato não está definida.
+Jack falou com Mick e o chamou para encontrar os Hellsings. No FBI, Jack havia preparado Mick para liderar os agentes especiais quando seguiu para a Interpol; a confiança entre os dois vem dessa passagem. O sinal se perdeu e os Hellsings procuraram o grupo de Doomsday. O contato presencial entre os grupos está confirmado e aparece em `doomsday-presente.html`, marcado pela frase “Enfim, finalmente encontramos eles… os Hellsings.” A data, o local e os detalhes da cena permanecem sem definição.
 
 Mark também preserva registros de contato com o Major James Hanson e o Coronel Samuel Salazar, que o conheciam por sua vida militar. Mark já havia cumprido seu tempo na Marinha e deixado o serviço; as conversas com Hanson não são ordens de um superior a um subordinado. Os fragmentos podem aparecer no celular de Mark, mas não estabelecem o que aconteceu com os dois oficiais depois da queda das comunicações.
 
 O mundo mudou. A humanidade que existia antes do Dia D está extinta.
 
 Mas o código dos Hellsings ainda vive.
-
-## Direção planejada para o desfecho — spoiler
-
-Os Hellsings enfrentarão e destruirão Dominus. Depois da batalha, encontrarão uma estufa do governo dos Estados Unidos, com muitas variedades de plantas. Como as bombas nucleares mataram a vegetação em várias regiões, essa descoberta abrirá o caminho para replantar e iniciar a recuperação da terra diante dos patógenos zumbis. O local, as espécies preservadas e o método de recuperação ainda serão definidos.
-
-## Nota confidencial do autor — não revelar nos sites por enquanto
-
-- Alice tem 54 anos.
-- Jully tem 40 anos.
-- A grafia definitiva é Braddock, com dois “d”.
-- A página pública de Doomsday ainda usa “Bradock”, com um “d”; o autor confirmou **Braddock**, com dois, como a grafia oficial e corrigirá o outro site depois.
-- Para os personagens e visitantes dos sites, **Dominus** é apenas uma facção misteriosa surgida depois do colapso.
-- A verdade é que **Dominium** é uma organização muito antiga, responsável pelos acontecimentos que conduziram ao Dia D e à Era da Extinção.
-- O nome, a antiguidade, os objetivos e a responsabilidade da organização devem permanecer ocultos neste site.
-- O site Doomsday poderá apresentar pistas e arquivos fragmentados sobre a Dominium, sem revelar imediatamente que ela causou tudo.
-- John e Bobby Lee são personagens diferentes. O registro visual anteriormente atribuído a Bobby pertence somente a John. Os arquivos visuais atuais de Bobby ficam em `img-presente/personagens/` (`bobby-presente.png`, `bobby-lee-presente.png` e `quadro-bobby.png`).
-- O homem ao lado de Britney em `img-hellsing/britney-bobby.png` era Joey, não Bobby. Essa foto foi removida do projeto; outras imagens visualmente semelhantes não devem ser atribuídas a Bobby nem usadas para sugerir vínculo romântico entre Joey e Britney.
 
 ## Segunda geração — informação confirmada
 
