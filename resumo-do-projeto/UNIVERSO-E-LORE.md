@@ -83,7 +83,7 @@ Nos registros visuais, John é representado com pele em tom marrom, conforme a o
 ## Crossover autor-confirmado — Doomsday e Era da Extinção
 
 - **Doomsday e A Era da Extinção pertencem ao mesmo universo**, em etapas diferentes: o primeiro acompanha o Dia D; a segunda se passa depois, no mundo devastado.
-- Jack falou com Mick e o convidou a encontrar os Hellsings. A comunicação foi interrompida antes do encontro. Depois, os Hellsings procuraram o grupo de Doomsday; o encontro entre eles ainda acontecerá na história e não deve ser apresentado como passado concluído. A data do contato não foi definida.
+- Jack falou com Mick e o convidou a encontrar os Hellsings. A comunicação foi interrompida e os Hellsings procuraram o grupo de Doomsday. O contato presencial entre os grupos está confirmado; a página `doomsday-presente.html` o marca com a frase “Enfim, finalmente encontramos eles… os Hellsings.” Data, local e detalhes da cena não foram definidos.
 - Mark serviu na Marinha e deixou o serviço depois de cumprir seu tempo, antes do Dia D. O Major James Hanson e o Coronel Samuel Salazar o conhecem por sua vida militar; Mark não era subordinado de Hanson. Os arquivos públicos de Doomsday identificam Hanson ligado a uma instalação militar e Salazar no Pentágono durante os registros do Dia D. Os destinos posteriores dos dois não estão confirmados.
 - A grafia oficial do sobrenome de Mick é **Braddock**, com dois “d”. A página pública de Doomsday ainda mostra “Bradock”; o autor planeja corrigi-la. Os materiais locais usam a grafia oficial **Braddock**.
 
@@ -133,3 +133,4 @@ O sobrenome Bennett e os backgrounds pessoais do núcleo de Chloe permanecem rev
 Hellen atuava na inteligência da CIA antes do Dia D. No presente dos Hellsings, sua experiência em observação, cobertura e leitura de comportamento serve para proteger pessoas, rotas e identidades. Trabalha em parceria com Naomi na leitura de sinais e com Joey na exploração de campo; como mãe de Leona, ensinou a filha a observar e procurar uma saída antes de avançar.
 
 A **Operação Espelho** é uma proposta revisável criada para ampliar o dossiê: durante a infiltração em um posto da Dominus, Hellen confirma que um chamado de evacuação aponta para uma rota comprometida e avisa Naomi a tempo de redirecionar o comboio. A história não fixa números de missões, vítimas ou resgates; esses dados continuam sem registro confiável.
+- Chris Sato Braddock morreu salvando James Hanson, que então era Major e mais tarde se tornou General. A página `doomsday-presente.html` apresenta Chris em memorial e Hanson no presente como General.
