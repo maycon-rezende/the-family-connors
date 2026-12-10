@@ -1,11 +1,11 @@
 # A rota de Mick — proposta de encontro presencial revisável
 
-> **Status:** proposta para o autor revisar. Jack já falou com Mick e o convidou para encontrar os Hellsings; o sinal se perdeu e a equipe procurou o grupo. Esta sequência propõe o futuro encontro presencial e uma operação posterior. A Estação da Agulha, a operação conjunta e a ordem entre facções não são canon.
+> **Status — revisto em 10 de dezembro de 2026:** O contato presencial com os Hellsings está confirmado e foi registrado em `doomsday-presente.html`. Este documento permanece como rascunho para uma possível cena/local e para acontecimentos da estrada; a Estação da Agulha, a operação conjunta e a ordem entre facções não são canon. Não apresentar o contato como futuro nem preencher data ou lugar.
 
 ## O que já está confirmado
 
 - Jack falou com Mick e o convidou para encontrar os Hellsings. O sinal se perdeu antes do encontro presencial; depois disso, os Hellsings procuraram o grupo de Doomsday. A data e o local dessa troca de mensagens ainda não foram definidos.
-- O reencontro presencial entre os grupos acontecerá mais adiante na história, mas ainda não há data, local nem cena confirmados.
+- O contato presencial entre os grupos está confirmado. Data, local e detalhes da cena continuam sem definição.
 - O site de Doomsday identifica Mick como marido de Mei e pai de quatro filhos. A composição de quem chegará ao encontro ainda não precisa ser resumida como “os Braddocks”.
 - O sobrenome canônico de Mick é **Braddock**, com dois “d”; o site de Doomsday ainda aguarda a correção dessa grafia.
 - A rota para uma terra livre continua sem coordenadas confirmadas.
@@ -14,11 +14,11 @@
 
 ## Proposta de cronologia
 
-O futuro encontro presencial parte de um fato já estabelecido: Jack e Mick tiveram contato por rádio, o convite foi feito e a comunicação se perdeu antes que os Hellsings os encontrassem. A proposta deixa a data e a posição no mapa em aberto.
+O contato presencial está confirmado. O rascunho abaixo retoma a transmissão interrompida e propõe uma possível aproximação, mas não define como ou onde a cena canônica ocorreu. A Estação da Agulha e os demais detalhes continuam sem aprovação.
 
 Esta proposta usa **Mick Braddock** como identificação canônica. Ela não determina quantas pessoas estarão com ele no encontro, além de Mei e dos filhos que aparecem no arquivo de Doomsday.
 
-## 1. O encontro presencial — a Estação da Agulha
+## 1. Rascunho não canônico — a Estação da Agulha
 
 **Nome de trabalho:** Estação da Agulha, um posto de retransmissão abandonado numa estrada de serviço. É apenas uma possibilidade para o encontro presencial futuro, sem país ou coordenada. O nome não deve aparecer como lugar confirmado até aprovação.
 
