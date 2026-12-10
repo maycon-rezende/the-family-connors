@@ -13,6 +13,7 @@
 | `joey-presente.html` | Dossiê presente com painel de expedição, galeria e minijogo local de carga de retorno |
 | `posts-hellsings.html` | Posts dos Hellsings: feed separado com publicações que entram continuamente em ciclo aleatório, comentários em fio e reações locais |
 | `membros-hellsings.html` | Índice pesquisável de pessoas e vínculos, mapa de relações e exercício local para recuperar três perfis |
+| `doomsday-presente.html` | Dossiê especial dos personagens de DoomsDay no presente, com retratos envelhecidos, memorial de Chris e o contato com os Hellsings |
 | `amelia-arquivo.html` | Dossiê de Amélia e arquivo da família Winchester, com retratos individuais reconstruídos de Henry, Samuel e Olivia |
 | `memorial.html` | Abre com uma dedicatória solene e a chamada **A estrada até aqui...** antes das perdas; reúne o registro coletivo da equipe de Jack (100+ missões, êxito acima de 90%), o caderno de 24 homenagens de Brian, chat dos sobreviventes, vídeo de despedida e o relato da última fuga de John em um livro interativo de oito páginas, que termina com a imagem de John e Olivia. A dedicatória e as 34 homenagens de John ficam em `john-memorial.html`. |
 | `galeria.html` | Álbuns familiares e ambientes da mansão |
@@ -42,7 +43,7 @@
 - `membros-hellsings.html` reúne integrantes, familiares e vínculos em um índice separado, acessível pelo submenu **Arquivos** e pelo dossiê da facção. As páginas existentes de Lana e Sally agora distinguem **Antes do Dia D** e **Presente**; as imagens já disponíveis ficam no período presente. Os blocos visuais anteriores ao Dia D aguardam fotos desse período.
 - Os roteiros, posts, respostas e reações locais continuam revisáveis. Os onze canais podem pedir uma troca de duas falas à IA por clique quando o backend está configurado; a chave fica no servidor e o site não persiste as respostas. O mural de posts e o livro público de visitantes seguem separados dessa integração.
 - `js/dispositivo-recuperado.js` controla os celulares de Jack e Mark. `era-extincao-presente/dispositivo-recuperado.css` define a interface responsiva com paleta individual, seleção de contatos e aplicativos por teclado, foco restaurado ao fechar e leitura offline. Os registros são texto ficcional roteirizado; não consultam IA nem serviço externo.
-- O terminal de Jack conserva o convite de encontro enviado a Mick e a interrupção do sinal; uma mensagem registra que Jack o preparou no FBI para liderar os agentes especiais quando seguiu para a Interpol. O caderno mantém a busca aberta e o reencontro futuro. O terminal de Mark registra que ele cumpriu seu tempo na Marinha e deixou o serviço; as mensagens de Hanson e Salazar refletem conhecidos de sua vida militar, sem colocar Mark sob o comando de Hanson nem afirmar os destinos dos oficiais depois do Dia D.
+- O terminal de Jack conserva o convite de encontro enviado a Mick e a interrupção do sinal; uma mensagem registra que Jack o preparou no FBI para liderar os agentes especiais quando seguiu para a Interpol. O caderno preserva a busca e o convite anteriores; o contato presencial agora está registrado em `doomsday-presente.html`. O terminal de Mark registra que ele cumpriu seu tempo na Marinha e deixou o serviço; as mensagens de Hanson e Salazar refletem conhecidos de sua vida militar, sem colocar Mark sob o comando de Hanson nem afirmar os destinos dos oficiais depois do Dia D.
 - Os diálogos do chat inicial, Assemble Hellsings, memorial e cinco facções foram ampliados com conversas encadeadas e vozes específicas. Brian e John não publicam postumamente; no memorial de Brian, John pode falar porque ainda estava vivo quando Brian morreu. As linhas são recortes roteirizados que terminam após o conjunto preparado.
 
 ## Abertura cinematográfica do presente
@@ -215,3 +216,9 @@ Todos os dez integrantes possuem imagens oficiais nos cartões e dossiês da org
 - Três cenários fictícios pedem a escolha de dois itens por estoque dentro de três espaços de carga.
 - O placar é local, não acrescenta lore ou dados oficiais e não confirma a função provisória de Joey.
 - Controles nativos, seleção por teclado, feedback acessível, layout responsivo e movimento reduzido.
+
+## Dossiê DoomsDay no presente — 10 de dezembro de 2026
+
+- `doomsday-presente.html` apresenta os nove personagens vivos da lista oficial em retratos do presente e Chris em memorial. Hanna e Elisabeth “Elisa” aparecem no registro familiar, sem fichas individuais ou fatos inventados.
+- O link fica no submenu **Arquivos** de `index.html`; o bloco DoomsDay na linha temporal continua selado e separado.
+- As três folhas visuais estão incorporadas no HTML como dados de imagem. Quando o checkout local estiver disponível, exportá-las para arquivos otimizados em `img-doomsday-presente/` e atualizar a página sem alterar as fichas canônicas.
