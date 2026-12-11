@@ -220,5 +220,5 @@ Todos os dez integrantes possuem imagens oficiais nos cartões e dossiês da org
 ## Dossiê DoomsDay no presente — 10 de dezembro de 2026
 
 - `doomsday-presente.html` apresenta os nove personagens vivos da lista oficial em retratos do presente e Chris em memorial. Hanna e Elisabeth “Elisa” aparecem no registro familiar, sem fichas individuais ou fatos inventados.
-- O link fica no submenu **Arquivos** de `index.html`; o bloco DoomsDay na linha temporal continua selado e separado.
+- O bloco DoomsDay da linha temporal em `index.html` abre `doomsday-presente.html`; o submenu **Arquivos** mantém um acesso secundário à mesma página. O destino mostra os personagens no presente, não o arquivo do Dia D.
 - As três folhas visuais estão incorporadas no HTML como dados de imagem. Quando o checkout local estiver disponível, exportá-las para arquivos otimizados em `img-doomsday-presente/` e atualizar a página sem alterar as fichas canônicas.
