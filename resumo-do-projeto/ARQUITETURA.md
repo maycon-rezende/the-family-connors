@@ -221,4 +221,4 @@ Todos os dez integrantes possuem imagens oficiais nos cartões e dossiês da org
 
 - `doomsday-presente.html` apresenta os nove personagens vivos da lista oficial em retratos do presente e Chris em memorial. Hanna e Elisabeth “Elisa” aparecem no registro familiar, sem fichas individuais ou fatos inventados.
 - O bloco DoomsDay da linha temporal em `index.html` abre `doomsday-presente.html`; o submenu **Arquivos** mantém um acesso secundário à mesma página. O destino mostra os personagens no presente, não o arquivo do Dia D.
-- As três folhas visuais estão incorporadas no HTML como dados de imagem. Quando o checkout local estiver disponível, exportá-las para arquivos otimizados em `img-doomsday-presente/` e atualizar a página sem alterar as fichas canônicas.
+- As três folhas visuais ficam em `img-doomsday-presente/board-braddock.png`, `board-salazar.png` e `board-hanson.png`. A página usa elementos `<img>` recortados com posicionamento CSS e caminhos relativos; o HTML não carrega mais os PNGs como data URLs.
