@@ -19,6 +19,8 @@
       --amber: #e5ae58;
       --ember: #ef684f;
       --ice: #9ac5cb;
+      --steel: #8fb4bc;
+      --signal-red: #d6534d;
       --serif: Georgia, "Times New Roman", serif;
       --mono: "Courier New", monospace;
       --sans: "Arial Narrow", "Roboto Condensed", Arial, sans-serif;
@@ -29,9 +31,10 @@
       margin: 0;
       color: var(--paper);
       background:
-        radial-gradient(ellipse at 78% 9%, rgba(136,59,39,.17), transparent 29rem),
-        radial-gradient(ellipse at 12% 48%, rgba(58,91,91,.12), transparent 34rem),
-        linear-gradient(180deg, #101212, var(--ink) 55rem);
+        radial-gradient(ellipse at 8% 10%, rgba(95,145,154,.19), transparent 33rem),
+        radial-gradient(ellipse at 93% 18%, rgba(197,67,49,.18), transparent 34rem),
+        radial-gradient(ellipse at 73% 72%, rgba(229,174,88,.07), transparent 31rem),
+        linear-gradient(112deg, #0d1315 0%, #111313 47%, #17110f 100%);
       font-family: var(--sans);
       overflow-x: hidden;
     }
@@ -44,8 +47,9 @@
       opacity: .24;
       background:
         repeating-linear-gradient(0deg, transparent 0 5px, rgba(255,255,255,.018) 6px),
-        radial-gradient(circle at 1px 1px, rgba(229,174,88,.2) 1px, transparent 1.5px);
-      background-size: auto, 72px 72px;
+        repeating-linear-gradient(90deg, transparent 0 95px, rgba(143,180,188,.08) 96px),
+        radial-gradient(circle at 1px 1px, rgba(229,174,88,.18) 1px, transparent 1.5px);
+      background-size: auto, auto, 72px 72px;
       mask-image: linear-gradient(180deg, black, transparent 88%);
     }
     a { color: inherit; }
@@ -68,27 +72,37 @@
     }
     .brand-mark {
       display: grid; width: 30px; height: 30px; place-items: center;
-      border: 1px solid rgba(229,174,88,.5); color: var(--amber);
+      border: 1px solid rgba(143,180,188,.55); color: var(--amber);
+      box-shadow: inset 0 0 14px rgba(214,83,77,.12);
       font: 700 15px var(--serif);
     }
     .topbar__signal, .topbar__back {
       color: var(--muted); font: 10px var(--mono); letter-spacing: .12em;
       text-decoration: none; text-transform: uppercase;
     }
-    .topbar__signal { color: var(--ember); }
+    .topbar__signal { color: var(--signal-red); }
     .topbar__back:hover, .topbar__back:focus-visible { color: var(--amber); }
     .hero {
       position: relative;
+      isolation: isolate;
       display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(300px, .85fr);
       align-items: center; gap: clamp(2rem, 7vw, 7rem);
       width: min(1260px, calc(100% - 3rem)); min-height: 680px;
       margin: 0 auto; padding: 5rem 0 4rem;
     }
+    .hero::before {
+      position: absolute; z-index: -1; inset: 0 -12vw; content: "";
+      pointer-events: none;
+      background:
+        radial-gradient(ellipse at 76% 45%, rgba(198,68,48,.19), transparent 33rem),
+        radial-gradient(ellipse at 18% 35%, rgba(108,157,165,.12), transparent 31rem),
+        linear-gradient(90deg, transparent 49.9%, rgba(143,180,188,.08) 50%, transparent 50.1%);
+    }
     .hero::after {
       position: absolute; right: 3%; bottom: 1rem;
       width: 38%; height: 1px; content: "";
-      background: linear-gradient(90deg, transparent, var(--amber), transparent);
-      opacity: .5;
+      background: linear-gradient(90deg, transparent, var(--steel), var(--signal-red), var(--ember), transparent);
+      opacity: .72;
     }
     .eyebrow, .micro, .micro-label {
       margin: 0; color: var(--amber); font: 10px var(--mono);
@@ -128,9 +142,9 @@
     .hero-visual { position: relative; width: min(100%, 450px); justify-self: center; }
     .hero-portrait {
       position: relative; overflow: hidden; aspect-ratio: 1; margin: 0;
-      border: 1px solid rgba(229,174,88,.5);
+      border: 1px solid rgba(143,180,188,.58);
       background: #171615;
-      box-shadow: 20px 20px 0 rgba(239,104,79,.12), 0 30px 80px rgba(0,0,0,.45);
+      box-shadow: 14px 14px 0 rgba(214,83,77,.16), -8px -8px 0 rgba(143,180,188,.08), 0 30px 80px rgba(0,0,0,.45);
     }
     .hero-portrait::before {
       position: absolute; z-index: 1; inset: 0; content: "";
@@ -159,7 +173,7 @@
     }
     .hero-visual__serial {
       position: absolute; right: -1.8rem; top: 42%;
-      color: rgba(242,234,219,.26); writing-mode: vertical-rl;
+      color: rgba(143,180,188,.48); writing-mode: vertical-rl;
       font: 9px var(--mono); letter-spacing: .28em;
     }
     .stats {
@@ -174,6 +188,31 @@
     .stat + .stat { border-left: 1px solid var(--line); }
     .stat__number { color: var(--amber); font: 500 2rem var(--serif); }
     .stat__text { color: var(--muted); font: 9px/1.5 var(--mono); letter-spacing: .08em; text-transform: uppercase; }
+    .world-bridge {
+      position: relative; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
+      width: min(1260px, calc(100% - 3rem)); margin: 0 auto 2rem; padding: .95rem 0 .7rem;
+      border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
+    }
+    .world-bridge__line {
+      position: absolute; top: 1.22rem; right: 13%; left: 13%; height: 1px;
+      background: linear-gradient(90deg, var(--steel), var(--signal-red) 47%, var(--ember) 72%, var(--amber));
+      opacity: .72;
+    }
+    .world-bridge__stop {
+      --phase: var(--steel);
+      position: relative; display: grid; justify-items: center; gap: .48rem;
+      padding-top: .76rem; color: var(--phase); text-align: center;
+    }
+    .world-bridge__stop::before {
+      position: absolute; top: .08rem; left: calc(50% - .28rem);
+      width: .56rem; height: .56rem; content: ""; border: 1px solid var(--phase);
+      border-radius: 50%; background: var(--ink); box-shadow: 0 0 0 4px rgba(11,13,14,.86), 0 0 12px color-mix(in srgb, var(--phase), transparent 45%);
+    }
+    .world-bridge__stop span { font: 10px var(--mono); letter-spacing: .16em; text-transform: uppercase; }
+    .world-bridge__stop small { color: var(--dim); font: 9px var(--mono); letter-spacing: .12em; text-transform: uppercase; }
+    .world-bridge__stop[data-phase="origin"] { --phase: var(--steel); }
+    .world-bridge__stop[data-phase="road"] { --phase: var(--signal-red); }
+    .world-bridge__stop[data-phase="present"] { --phase: var(--amber); }
     .section {
       width: min(1260px, calc(100% - 3rem)); margin: 0 auto;
       padding: clamp(4rem, 8vw, 7rem) 0;
@@ -195,10 +234,18 @@
       --accent: var(--amber);
       position: relative; min-width: 0; overflow: hidden;
       border: 1px solid var(--line); border-top: 2px solid var(--accent);
-      background: linear-gradient(145deg, rgba(255,255,255,.035), transparent 42%), var(--panel);
+      background:
+        linear-gradient(145deg, rgba(143,180,188,.055), transparent 38%),
+        linear-gradient(315deg, rgba(214,83,77,.045), transparent 42%),
+        var(--panel);
       box-shadow: 0 18px 42px rgba(0,0,0,.17);
       transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease;
       animation: enter .6s both;
+    }
+    .record::before {
+      position: absolute; z-index: 3; top: 0; right: 1rem; width: 1px; height: 28px;
+      content: ""; background: linear-gradient(var(--accent), transparent); opacity: .75;
+      pointer-events: none;
     }
     .record:nth-child(2) { animation-delay: .04s; }
     .record:nth-child(3) { animation-delay: .08s; }
@@ -221,13 +268,15 @@
     }
     .portrait::before {
       position: absolute; z-index: 1; inset: 32% 0 0; content: "";
-      background: linear-gradient(180deg, transparent, rgba(7,8,8,.58));
+      background:
+        linear-gradient(180deg, transparent 4%, rgba(7,8,8,.72)),
+        linear-gradient(115deg, rgba(108,157,165,.18), transparent 44%, rgba(214,83,77,.19));
       pointer-events: none;
     }
     .portrait::after {
       position: absolute; z-index: 2; left: .8rem; bottom: .8rem;
       padding: .42rem .55rem; content: attr(data-tag);
-      border: 1px solid rgba(242,234,219,.28); color: var(--paper);
+      border: 1px solid rgba(143,180,188,.42); color: var(--paper);
       background: rgba(10,11,11,.62); font: 8px var(--mono); letter-spacing: .12em;
     }
     .portrait img { transition: filter .25s ease; }
@@ -261,8 +310,9 @@
       padding: clamp(1.3rem, 3vw, 2rem);
       border: 1px solid rgba(229,174,88,.27);
       background:
-        radial-gradient(circle at 95% 50%, rgba(229,174,88,.1), transparent 18rem),
-        linear-gradient(100deg, rgba(239,104,79,.09), transparent 50%), #111313;
+        radial-gradient(circle at 95% 50%, rgba(229,174,88,.13), transparent 18rem),
+        linear-gradient(100deg, rgba(108,157,165,.12), transparent 36%, rgba(214,83,77,.11) 78%, transparent),
+        #111313;
     }
     .family-file h3 { margin: .5rem 0 0; font: 500 clamp(1.4rem, 2.5vw, 2rem)/1.1 var(--serif); }
     .family-file p { margin: 0; color: var(--muted); font: 15px/1.6 var(--sans); }
@@ -272,8 +322,9 @@
       padding: clamp(2rem, 6vw, 5rem);
       border: 1px solid rgba(239,104,79,.4);
       background:
-        radial-gradient(ellipse at 91% 50%, rgba(239,104,79,.2), transparent 34rem),
-        linear-gradient(105deg, #181311, #101212 72%);
+        radial-gradient(ellipse at 89% 50%, rgba(239,104,79,.2), transparent 34rem),
+        radial-gradient(ellipse at 8% 0%, rgba(108,157,165,.15), transparent 30rem),
+        linear-gradient(105deg, #131718, #181311 62%, #101212);
     }
     .arrival::before {
       position: absolute; right: 2rem; top: -3.5rem; content: "“";
@@ -321,6 +372,10 @@
       .record-grid { grid-template-columns: 1fr; gap: .9rem; }
       .record h3 { font-size: 1.65rem; }
       .family-file { grid-template-columns: 1fr; gap: .8rem; }
+      .world-bridge { grid-template-columns: 1fr; gap: .7rem; width: calc(100% - 2rem); padding: 1rem 0 1rem 1.3rem; }
+      .world-bridge__line { top: 1.1rem; bottom: 1.1rem; left: .38rem; right: auto; width: 1px; height: auto; background: linear-gradient(180deg, var(--steel), var(--signal-red) 47%, var(--ember) 72%, var(--amber)); }
+      .world-bridge__stop { justify-items: start; gap: .18rem; padding: 0 0 0 .55rem; text-align: left; }
+      .world-bridge__stop::before { top: .18rem; left: -.99rem; }
       .arrival__foot { display: grid; }
       .arrival::before { right: -.5rem; font-size: 15rem; }
     }
@@ -334,14 +389,14 @@
   <a class="skip-link" href="#registros">Pular para os registros</a>
   <nav class="topbar" aria-label="Navegação da página">
     <a class="topbar__brand" href="index.html"><span class="brand-mark">Æ</span><span>A ERA DA EXTINÇÃO</span></a>
-    <span class="topbar__signal">REGISTRO DO PRESENTE · CONTATO CONFIRMADO</span>
+    <span class="topbar__signal">SINAL DOOMSDAY · CONTATO CONFIRMADO</span>
     <a class="topbar__back" href="index.html">← Voltar ao mundo</a>
   </nav>
 
   <main id="top">
     <header class="hero">
       <div class="hero-copy">
-        <p class="eyebrow">Encontro registrado · no presente</p>
+        <p class="eyebrow">DoomsDay × A Extinção · encontro no presente</p>
         <h1>“Enfim, finalmente encontramos eles… <span>os Hellsings.”</span></h1>
         <p class="hero__copy">Depois de tanto tempo na estrada, a busca virou presença. Eles chegaram mais velhos, com marcas e histórias que não cabem no primeiro retrato.</p>
         <p class="hero__note">Cada rosto guarda o tempo vivido. Este arquivo registra quem chegou até aqui — e quem permanece na memória.</p>
@@ -358,6 +413,13 @@
         <span class="hero-visual__serial">ARQUIVO · CONTATO · PRESENTE</span>
       </div>
     </header>
+
+    <div class="world-bridge" aria-label="Travessia de DoomsDay até o presente da Extinção">
+      <span class="world-bridge__line" aria-hidden="true"></span>
+      <div class="world-bridge__stop" data-phase="origin"><span>DoomsDay</span><small>o sinal de origem</small></div>
+      <div class="world-bridge__stop" data-phase="road"><span>A estrada</span><small>o tempo vivido</small></div>
+      <div class="world-bridge__stop" data-phase="present"><span>A Extinção</span><small>o encontro no presente</small></div>
+    </div>
 
     <div class="stats" aria-label="Resumo dos registros">
       <div class="stat"><span class="stat__number">09</span><span class="stat__text">pessoas com registro no presente</span></div>
