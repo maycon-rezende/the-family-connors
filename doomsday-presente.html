@@ -6,6 +6,13 @@
   <meta name="theme-color" content="#0b0d0e">
   <meta name="description" content="Um encontro enfim registrado. Retratos e fichas de quem chegou até os Hellsings.">
   <title>Enfim, encontramos os Hellsings</title>
+  <script>
+    try {
+      if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        document.documentElement.classList.add("opening-enabled");
+      }
+    } catch (_) {}
+  </script>
   <style>
     :root {
       color-scheme: dark;
@@ -379,6 +386,57 @@
       .arrival__foot { display: grid; }
       .arrival::before { right: -.5rem; font-size: 15rem; }
     }
+
+    .opening { position: fixed; z-index: 10000; inset: 0; display: none; place-items: center; overflow: hidden; color: var(--paper); background: #090b0c; }
+    .opening-enabled .opening { display: grid; }
+    .opening::before, .opening::after { position: absolute; z-index: 3; left: 0; right: 0; height: clamp(24px, 5vh, 54px); content: ""; background: rgba(4,5,6,.94); pointer-events: none; }
+    .opening::before { top: 0; border-bottom: 1px solid rgba(229,174,88,.16); }
+    .opening::after { bottom: 0; border-top: 1px solid rgba(229,174,88,.16); }
+    .opening__atmosphere { position: absolute; inset: -12%; background:
+      radial-gradient(ellipse at 18% 48%, rgba(108,157,165,.31), transparent 39%),
+      radial-gradient(ellipse at 82% 50%, rgba(214,83,77,.24), transparent 42%),
+      radial-gradient(ellipse at 52% 85%, rgba(229,174,88,.12), transparent 30%),
+      repeating-linear-gradient(0deg, rgba(255,255,255,.018) 0 1px, transparent 1px 4px),
+      linear-gradient(108deg, #10191b 0%, #111314 50%, #1a100e 100%);
+      animation: atmosphere-drift 8s ease-in-out infinite alternate;
+    }
+    .opening__atmosphere::after { position: absolute; inset: 0; content: ""; opacity: .34; background: repeating-linear-gradient(90deg, transparent 0 13.8%, rgba(229,174,88,.11) 13.85%, transparent 14% 28%); }
+    .opening__frame { position: relative; z-index: 2; display: flex; flex-direction: column; justify-content: space-between; width: min(1080px, calc(100% - 3rem)); height: min(650px, 78vh); min-height: 360px; padding: clamp(2.8rem, 7vh, 5rem) 0; }
+    .opening__top, .opening__bottom { display: flex; align-items: center; justify-content: space-between; gap: 1rem; color: var(--amber); font: 9px var(--mono); letter-spacing: .17em; text-transform: uppercase; }
+    .opening__top { color: var(--signal-red); }
+    .opening__signal { display: inline-flex; align-items: center; gap: .55rem; color: var(--steel); }
+    .opening__signal::before { width: 7px; height: 7px; border-radius: 50%; content: ""; background: var(--ember); box-shadow: 0 0 12px var(--ember); animation: signal-pulse 1.4s ease-in-out infinite; }
+    .opening__copy { position: relative; display: grid; align-items: center; min-height: 245px; padding: 1.5rem 0; }
+    .opening__line { grid-area: 1 / 1; max-width: 980px; margin: 0; font: 500 clamp(2.6rem, 8.3vw, 6.5rem)/.98 var(--serif); letter-spacing: -.055em; text-wrap: balance; transition: opacity .55s ease, transform .55s ease, filter .55s ease; }
+    .opening__line--first { opacity: 1; transform: translateY(0); }
+    .opening__line--second { color: var(--amber); font-style: italic; opacity: 0; transform: translateY(20px); }
+    .opening-second .opening__line--first { opacity: 0; transform: translateY(-18px); filter: blur(5px); }
+    .opening-second .opening__line--second { opacity: 1; transform: translateY(0); }
+    .opening__typed { display: inline-block; overflow: hidden; clip-path: inset(0 100% 0 0); white-space: nowrap; }
+    .opening-second .opening__typed { animation: reveal-name 1s steps(9, end) .16s forwards; }
+    .opening__rule { position: absolute; right: 0; bottom: 0; left: 0; height: 1px; transform: scaleX(0); transform-origin: left; background: linear-gradient(90deg, var(--steel), var(--signal-red) 54%, var(--amber)); box-shadow: 0 0 12px rgba(214,83,77,.5); animation: opening-progress 6.1s linear both; }
+    .opening__bottom { color: rgba(242,234,219,.58); }
+    .opening__skip { padding: .7rem .9rem; border: 1px solid rgba(242,234,219,.28); color: var(--paper); background: rgba(8,10,11,.46); cursor: pointer; font: 9px var(--mono); letter-spacing: .14em; text-transform: uppercase; transition: border-color .2s ease, color .2s ease, background .2s ease; }
+    .opening__skip:hover, .opening__skip:focus-visible { border-color: var(--amber); color: var(--amber); background: rgba(8,10,11,.8); }
+    .opening__skip:focus-visible { outline: 2px solid var(--amber); outline-offset: 4px; }
+    .opening-enabled .site-shell { visibility: hidden; }
+    .opening-enabled.opening-done .site-shell { visibility: visible; animation: site-arrive .9s ease both; }
+    .opening-done .opening { pointer-events: none; animation: opening-exit .85s ease forwards; }
+    @keyframes atmosphere-drift { from { transform: translate3d(-1%, 0, 0) scale(1); } to { transform: translate3d(1%, -1%, 0) scale(1.04); } }
+    @keyframes signal-pulse { 50% { opacity: .42; box-shadow: 0 0 3px var(--ember); } }
+    @keyframes reveal-name { to { clip-path: inset(0 0 0 0); } }
+    @keyframes opening-progress { to { transform: scaleX(1); } }
+    @keyframes opening-exit { to { opacity: 0; visibility: hidden; } }
+    @keyframes site-arrive { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+    @media (max-width: 640px) {
+      .opening__frame { width: calc(100% - 2.25rem); height: min(620px, 76vh); min-height: 320px; }
+      .opening__top, .opening__bottom { align-items: flex-start; font-size: 8px; letter-spacing: .1em; }
+      .opening__top { flex-direction: column; }
+      .opening__copy { min-height: 210px; }
+      .opening__line { font-size: clamp(2.55rem, 11vw, 4.5rem); }
+      .opening__bottom { flex-wrap: wrap; }
+      .opening__skip { margin-left: auto; }
+    }
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
       *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
@@ -386,7 +444,20 @@
   </style>
 </head>
 <body>
-  <a class="skip-link" href="#registros">Pular para os registros</a>
+  <div class="opening" id="opening" aria-label="Abertura do encontro">
+    <div class="opening__atmosphere" aria-hidden="true"></div>
+    <div class="opening__frame">
+      <div class="opening__top"><span>DOOMSDAY // SINAL DE ORIGEM</span><span class="opening__signal">CONTATO EM CURSO</span></div>
+      <div class="opening__copy" aria-hidden="true">
+        <p class="opening__line opening__line--first">Enfim... finalmente conseguimos encontrar eles...</p>
+        <p class="opening__line opening__line--second">... os <span class="opening__typed">Hellsings</span></p>
+        <span class="opening__rule"></span>
+      </div>
+      <div class="opening__bottom"><span>ARQUIVO DO PRESENTE · A ERA DA EXTINÇÃO</span><button class="opening__skip" id="openingSkip" type="button">Pular abertura ↗</button></div>
+    </div>
+  </div>
+  <div class="site-shell">
+    <a class="skip-link" href="#registros">Pular para os registros</a>
   <nav class="topbar" aria-label="Navegação da página">
     <a class="topbar__brand" href="index.html"><span class="brand-mark">Æ</span><span>A ERA DA EXTINÇÃO</span></a>
     <span class="topbar__signal">SINAL DOOMSDAY · CONTATO CONFIRMADO</span>
@@ -397,7 +468,7 @@
     <header class="hero">
       <div class="hero-copy">
         <p class="eyebrow">DoomsDay × A Extinção · encontro no presente</p>
-        <h1>“Enfim, finalmente encontramos eles… <span>os Hellsings.”</span></h1>
+        <h1 id="hero-title" tabindex="-1">“Enfim... finalmente conseguimos encontrar eles... <span>... os Hellsings</span>”</h1>
         <p class="hero__copy">Depois de tanto tempo na estrada, a busca virou presença. Eles chegaram mais velhos, com marcas e histórias que não cabem no primeiro retrato.</p>
         <p class="hero__note">Cada rosto guarda o tempo vivido. Este arquivo registra quem chegou até aqui — e quem permanece na memória.</p>
         <div class="hero__actions">
@@ -504,5 +575,36 @@
     </section>
   </main>
   <footer><span>ARQUIVO DO PRESENTE</span><span aria-hidden="true">·</span><a href="index.html">A ERA DA EXTINÇÃO</a></footer>
+  <script>
+    (() => {
+      const root = document.documentElement;
+      const opening = document.getElementById("opening");
+      const shell = document.querySelector(".site-shell");
+      const skip = document.getElementById("openingSkip");
+      if (!root.classList.contains("opening-enabled") || !opening || !shell) return;
+
+      shell.inert = true;
+      shell.setAttribute("aria-hidden", "true");
+      let finished = false;
+      let secondBeat;
+      let endBeat;
+      const finish = (moveFocus) => {
+        if (finished) return;
+        finished = true;
+        window.clearTimeout(secondBeat);
+        window.clearTimeout(endBeat);
+        opening.setAttribute("aria-hidden", "true");
+        opening.inert = true;
+        shell.inert = false;
+        shell.removeAttribute("aria-hidden");
+        root.classList.add("opening-done");
+        if (moveFocus) document.getElementById("hero-title")?.focus({ preventScroll: true });
+      };
+      secondBeat = window.setTimeout(() => root.classList.add("opening-second"), 2800);
+      endBeat = window.setTimeout(() => finish(false), 6100);
+      skip?.addEventListener("click", () => finish(true));
+    })();
+  </script>
+  </div>
 </body>
 </html>
