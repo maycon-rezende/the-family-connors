@@ -432,6 +432,10 @@
       .opening__copy { min-height: 210px; }
       .opening__line { font-size: clamp(2.55rem, 11vw, 4.5rem); }
     }
+    #hero-title { font-size: clamp(2.35rem, 4.5vw, 4.75rem); line-height: 1.06; letter-spacing: -.045em; }
+    @media (max-width: 640px) {
+      #hero-title { font-size: clamp(2.25rem, 8.8vw, 3.6rem); }
+    }
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
       *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
@@ -484,7 +488,7 @@
     <header class="hero">
       <div class="hero-copy">
         <p class="eyebrow">DoomsDay × A Extinção · encontro no presente</p>
-        <h1 id="hero-title" tabindex="-1">“A estrada deixou marcas. <span>O encontro mudou tudo.</span>”</h1>
+        <h1 id="hero-title" tabindex="-1">“Pensávamos que a esperança havia acabado junto com o mundo, <span>mas ela voltou quando menos esperávamos.</span>”</h1>
         <p class="hero__copy">Depois de tanto tempo na estrada, a busca virou presença. Eles chegaram mais velhos, com marcas e histórias que não cabem no primeiro retrato.</p>
         <p class="hero__note">Cada rosto guarda o tempo vivido. Este arquivo registra quem chegou até aqui — e quem permanece na memória.</p>
         <div class="hero__actions">
