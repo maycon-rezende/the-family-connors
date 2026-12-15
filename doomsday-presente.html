@@ -445,8 +445,9 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="era-extincao-presente/doomsday-opening.css">
+  <link rel="stylesheet" href="era-extincao-presente/doomsday-present.css">
 </head>
-<body>
+<body class="doomsday-present">
   <div class="opening" id="opening" aria-label="Abertura de DoomsDay">
     <div class="opening__cinema" aria-hidden="true">
       <div class="opening__titles">
@@ -476,6 +477,8 @@
       </div>
     </div>
   </div>
+  <div class="present-atmosphere" aria-hidden="true"></div>
+  <div class="present-progress" aria-hidden="true"><i></i></div>
   <div class="site-shell">
     <a class="skip-link" href="#registros">Pular para os registros</a>
   <nav class="topbar" aria-label="Navegação da página">
@@ -493,7 +496,8 @@
         <p class="hero__note">Cada rosto guarda o tempo vivido. Este arquivo registra quem chegou até aqui — e quem permanece na memória.</p>
         <div class="hero__actions">
           <a class="button button--primary" href="#registros">Conhecer os registros <span aria-hidden="true">↓</span></a>
-          <a class="button" href="index.html">Voltar à linha do tempo</a>
+          <a class="button" href="#trajetoria" data-cursor-label="Ler trajetória">Ler a trajetória <span aria-hidden="true">↓</span></a>
+          <a class="button" href="index.html" data-cursor-label="Voltar">Voltar à linha do tempo</a>
         </div>
       </div>
       <div class="hero-visual">
@@ -518,6 +522,49 @@
       <div class="stat"><span class="stat__number">∞</span><span class="stat__text">uma estrada inteira até aqui</span></div>
     </div>
 
+    <section class="section lore-archive" id="trajetoria" aria-labelledby="trajectory-title">
+      <div class="section-heading">
+        <div>
+          <p class="micro">Arquivo narrativo · DoomsDay</p>
+          <h2 id="trajectory-title">A estrada até o encontro.</h2>
+        </div>
+        <p class="section-heading__note">Vínculos anteriores ao Dia D, perdas e reencontros que atravessam os registros do presente.</p>
+      </div>
+      <div class="lore-archive__layout">
+        <aside class="lore-archive__note"><strong>Leitura do arquivo</strong>Os trechos reúnem os acontecimentos já registrados. A data, o lugar e os detalhes do encontro permanecem em aberto.</aside>
+        <div class="lore-archive__entries">
+          <details class="lore-entry" open>
+            <summary><span class="lore-entry__number">01</span><span class="lore-entry__title">O sinal de Jack e Mick</span><span class="lore-entry__toggle" aria-hidden="true"></span></summary>
+            <div class="lore-entry__body">
+              <p>Antes do Dia D, Jack Connor preparou Mick Braddock para liderar os agentes especiais do FBI quando seguiu para a Interpol. Anos depois, os dois voltaram a falar por rádio. Jack convidou Mick a encontrar os Hellsings, mas o sinal se perdeu antes do encontro.</p>
+              <a href="#mick-record" data-cursor-label="Ver registro">Ver registro de Mick</a>
+            </div>
+          </details>
+          <details class="lore-entry">
+            <summary><span class="lore-entry__number">02</span><span class="lore-entry__title">A família Braddock</span><span class="lore-entry__toggle" aria-hidden="true"></span></summary>
+            <div class="lore-entry__body">
+              <p>Mick e Mei formaram uma família. Arquiteta e fundadora do Braddock Atelier, Mei compartilha com ele uma história que atravessou a ruptura. Maya cresceu, levando consigo o interesse pela moda. Hanna e Elisabeth, a Elisa, também fazem parte do núcleo familiar.</p>
+              <a href="#mei-record" data-cursor-label="Ver registro">Ver registro de Mei</a>
+            </div>
+          </details>
+          <details class="lore-entry">
+            <summary><span class="lore-entry__number">03</span><span class="lore-entry__title">A ausência de Chris</span><span class="lore-entry__toggle" aria-hidden="true"></span></summary>
+            <div class="lore-entry__body">
+              <p>Chris Sato Braddock morreu salvando James Hanson, que ainda era Major. Hanson tornou-se General mais tarde. A perda permanece na história dos Braddock e na trajetória do homem que Chris salvou.</p>
+              <a href="#chris-record" data-cursor-label="Ver memorial">Ver memorial de Chris</a>
+            </div>
+          </details>
+          <details class="lore-entry">
+            <summary><span class="lore-entry__number">04</span><span class="lore-entry__title">O contato no presente</span><span class="lore-entry__toggle" aria-hidden="true"></span></summary>
+            <div class="lore-entry__body">
+              <p>Depois que o sinal se perdeu, os Hellsings procuraram o grupo de DoomsDay. O contato presencial aconteceu. A busca iniciada pelo rádio reuniu histórias que já se cruzavam antes da queda do mundo.</p>
+              <a href="#james-record" data-cursor-label="Ver registro">Ver registro de James</a>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
     <section class="section" id="registros" aria-labelledby="records-title">
       <div class="section-heading">
         <div>
@@ -530,22 +577,22 @@
       <div class="record-grid">
         <article class="record record--braddock">
           <figure class="portrait" role="img" aria-label="Retrato de Mick Braddock no presente" data-tag="FAMÍLIA BRADDOCK"><span class="portrait__serial">01 / 09</span><img class="sprite--a" src="img-doomsday-presente/board-braddock.png" width="1536" height="1024" alt="" loading="lazy" decoding="async" style="left:0;top:0"></figure>
-          <div class="record__body"><div class="record__topline"><span class="record__eyebrow">Braddock // 01</span><span class="record__state">No presente</span></div><h3>Mick Braddock</h3><p class="record__role">Agente especial // FBI</p><p>O agente treinado para avaliar uma situação antes que ela desabe. Agora, cada decisão atravessa a família que continua ao seu lado.</p></div>
+          <div class="record__body"><div class="record__topline"><span class="record__eyebrow">Braddock // 01</span><span class="record__state">No presente</span></div><h3 id="mick-record">Mick Braddock</h3><p class="record__role">Agente especial // FBI</p><p>Antes do Dia D, Jack Connor preparou Mick para liderar os agentes especiais do FBI ao seguir para a Interpol. Anos depois, os dois voltaram a falar por rádio.</p></div>
         </article>
 
         <article class="record record--braddock">
           <figure class="portrait" role="img" aria-label="Retrato de Mei Braddock no presente" data-tag="FAMÍLIA BRADDOCK"><span class="portrait__serial">02 / 09</span><img class="sprite--a" src="img-doomsday-presente/board-braddock.png" width="1536" height="1024" alt="" loading="lazy" decoding="async" style="left:-100%;top:0"></figure>
-          <div class="record__body"><div class="record__topline"><span class="record__eyebrow">Braddock // 02</span><span class="record__state">No presente</span></div><h3>Mei Braddock</h3><p class="record__role">Arquiteta // Braddock Atelier</p><p>Arquiteta e fundadora do Braddock Atelier. A vida foi maior que qualquer planta; a estrada desgastou as bordas, sem apagar o olhar que imagina estruturas.</p></div>
+          <div class="record__body"><div class="record__topline"><span class="record__eyebrow">Braddock // 02</span><span class="record__state">No presente</span></div><h3 id="mei-record">Mei Braddock</h3><p class="record__role">Arquiteta // Braddock Atelier</p><p>Arquiteta e fundadora do Braddock Atelier, Mei é casada com Mick. A história da família Braddock guarda também a perda de Chris.</p></div>
         </article>
 
         <article class="record record--braddock">
           <figure class="portrait" role="img" aria-label="Retrato atual de Maya Sato Braddock, já adulta" data-tag="FAMÍLIA BRADDOCK"><span class="portrait__serial">03 / 09</span><img class="sprite--c" src="img-doomsday-presente/board-hanson.png" width="1774" height="887" alt="" loading="lazy" decoding="async" style="left:0;top:0"></figure>
-          <div class="record__body"><div class="record__topline"><span class="record__eyebrow">Braddock // 03</span><span class="record__state">Cresceu na estrada</span></div><h3>Maya Sato Braddock</h3><p class="record__role">Moda e estilo // voz própria</p><p>A garota que se interessava por moda cresceu. O rosto mudou; a busca por identidade continuou. O presente não apaga quem ela foi — amplia quem ela se tornou.</p></div>
+          <div class="record__body"><div class="record__topline"><span class="record__eyebrow">Braddock // 03</span><span class="record__state">Cresceu na estrada</span></div><h3 id="maya-record">Maya Sato Braddock</h3><p class="record__role">Moda e estilo // voz própria</p><p>Maya cresceu entre o mundo que conheceu e os anos de estrada. Seu interesse por moda permanece como parte de sua identidade.</p></div>
         </article>
 
         <article class="record record--hanson">
           <figure class="portrait" role="img" aria-label="Retrato do General James Hanson no presente" data-tag="REGISTRO HANSON"><span class="portrait__serial">04 / 09</span><img class="sprite--c" src="img-doomsday-presente/board-hanson.png" width="1774" height="887" alt="" loading="lazy" decoding="async" style="left:-100%;top:0"></figure>
-          <div class="record__body"><div class="record__topline"><span class="record__eyebrow">Hanson // 01</span><span class="record__state">General</span></div><h3>James Hanson</h3><p class="record__role">Major, depois General // Exército</p><p>Chris morreu salvando sua vida, quando Hanson ainda era Major. O posto mudou; o nome de quem não voltou continua na responsabilidade que ele carrega.</p></div>
+          <div class="record__body"><div class="record__topline"><span class="record__eyebrow">Hanson // 01</span><span class="record__state">General</span></div><h3 id="james-record">James Hanson</h3><p class="record__role">Major, depois General // Exército</p><p>James era Major quando Chris Sato Braddock morreu salvando sua vida. Mais tarde, Hanson tornou-se General. A perda de Chris permanece ligada à sua história.</p></div>
         </article>
 
         <article class="record record--hanson">
@@ -555,7 +602,7 @@
 
         <article class="record record--salazar">
           <figure class="portrait" role="img" aria-label="Retrato do Coronel Samuel Jordan Salazar no presente" data-tag="REGISTRO SALAZAR"><span class="portrait__serial">06 / 09</span><img class="sprite--b" src="img-doomsday-presente/board-salazar.png" width="1216" height="1029" alt="" loading="lazy" decoding="async" style="left:0;top:0"></figure>
-          <div class="record__body"><div class="record__topline"><span class="record__eyebrow">Salazar // 01</span><span class="record__state">Coronel</span></div><h3>Samuel Jordan Salazar</h3><p class="record__role">Exército dos Estados Unidos</p><p>A patente nasceu num mundo que já não existe da mesma forma. A disciplina e a responsabilidade, porém, continuam inscritas em sua presença.</p></div>
+          <div class="record__body"><div class="record__topline"><span class="record__eyebrow">Salazar // 01</span><span class="record__state">Coronel</span></div><h3>Samuel Jordan Salazar</h3><p class="record__role">Exército dos Estados Unidos</p><p>Coronel do Exército dos Estados Unidos, Samuel aparece nos registros do Dia D ligados ao Pentágono. Mark Connor o conhece de sua vida militar.</p></div>
         </article>
 
         <article class="record record--salazar">
@@ -575,7 +622,7 @@
 
         <article class="record record--memorial">
           <figure class="portrait portrait--chris" role="img" aria-label="Retrato de arquivo de Chris Sato Braddock, preservado em memorial" data-tag="MEMORIAL · PRESENÇA AUSENTE"><span class="portrait__serial">MEMORIAL</span><img src="https://maycon-rezende.github.io/apocalipse/img-chris/chris.png" alt="" loading="lazy" decoding="async"></figure>
-          <div class="record__body"><div class="record__topline"><span class="record__eyebrow">Braddock // Memorial</span><span class="record__state">Ausência preservada</span></div><h3>Chris Sato Braddock</h3><p class="record__role">Músico // memória da família</p><p>Chris morreu salvando James Hanson. O homem que ele salvou tornou-se General. O elo entre os dois não cabe numa patente nem se apaga com o tempo.</p></div>
+          <div class="record__body"><div class="record__topline"><span class="record__eyebrow">Braddock // Memorial</span><span class="record__state">Ausência preservada</span></div><h3 id="chris-record">Chris Sato Braddock</h3><p class="record__role">Músico // memória da família</p><p>Chris morreu salvando James Hanson. O homem que ele salvou tornou-se General. O elo entre os dois não cabe numa patente nem se apaga com o tempo.</p></div>
         </article>
       </div>
 
@@ -597,5 +644,6 @@
   <footer><span>ARQUIVO DO PRESENTE</span><span aria-hidden="true">·</span><a href="index.html">A ERA DA EXTINÇÃO</a></footer>
   <script src="js/doomsday-opening.js" onerror="document.documentElement.classList.remove('opening-enabled')"></script>
   </div>
+  <script src="js/doomsday-present.js" defer></script>
 </body>
 </html>

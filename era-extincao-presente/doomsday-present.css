@@ -1,0 +1,142 @@
+/* Atmosfera de DoomsDay e da Era da Extinção */
+.doomsday-present .site-shell { position: relative; z-index: 1; }
+.present-atmosphere, .present-atmosphere::before, .present-atmosphere::after {
+  position: fixed; inset: 0; pointer-events: none;
+}
+.present-atmosphere {
+  z-index: 0; overflow: hidden;
+  background: linear-gradient(116deg, rgba(101,158,174,.07), transparent 42%, rgba(213,117,51,.08));
+}
+.present-atmosphere::before {
+  content: ""; opacity: .35;
+  background-image:
+    radial-gradient(circle at 12% 18%, #bd955d 0 1px, transparent 1.8px),
+    radial-gradient(circle at 74% 36%, #dd9e58 0 1px, transparent 1.7px),
+    radial-gradient(circle at 42% 81%, #829ea7 0 1px, transparent 1.7px);
+  background-size: 193px 217px, 281px 249px, 331px 293px;
+  animation: present-dust-drift 32s linear infinite;
+}
+.present-atmosphere::after {
+  content: ""; inset: -12%; opacity: .26;
+  background: radial-gradient(ellipse at 76% 28%, rgba(183,102,48,.28), transparent 27%),
+    radial-gradient(ellipse at 24% 70%, rgba(126,79,44,.2), transparent 28%);
+  filter: blur(22px); animation: present-haze 19s ease-in-out infinite alternate;
+}
+.present-progress { position: fixed; z-index: 30; top: 0; left: 0; width: 100%; height: 2px; pointer-events: none; }
+.present-progress i {
+  display: block; width: 100%; height: 100%; transform: scaleX(var(--reading-progress,0)); transform-origin: left;
+  background: linear-gradient(90deg,#8ebbc4,#ca4942 44%,#db9f51 78%,#f3c178);
+  box-shadow: 0 0 12px rgba(231,158,79,.55);
+}
+.opening-enabled:not(.opening-done) .present-progress { visibility: hidden; }
+.doomsday-present .topbar::after {
+  position: absolute; right: 0; bottom: -1px; left: 0; height: 1px; content: ""; pointer-events: none;
+  background: linear-gradient(90deg,transparent,rgba(143,180,188,.5) 20%,rgba(214,83,77,.6) 50%,rgba(229,174,88,.65) 78%,transparent);
+}
+.doomsday-present .hero::before {
+  background: radial-gradient(ellipse at 76% 45%,rgba(198,68,48,.2),transparent 33rem),
+    radial-gradient(ellipse at 18% 35%,rgba(108,157,165,.16),transparent 31rem),
+    radial-gradient(ellipse at 90% 92%,rgba(184,117,53,.18),transparent 29rem),
+    linear-gradient(90deg,transparent 49.9%,rgba(143,180,188,.08) 50%,transparent 50.1%);
+}
+.doomsday-present .hero-visual::before {
+  position: absolute; z-index: 4; inset: 0; content: ""; pointer-events: none; opacity: 0;
+  background: linear-gradient(180deg,transparent 0 45%,rgba(154,197,203,.2) 49%,rgba(229,174,88,.26) 50%,transparent 53% 100%);
+  background-size: 100% 220%;
+}
+.doomsday-present .hero-visual:hover::before, .doomsday-present .hero-visual:focus-within::before { animation: present-scan 1.15s ease both; }
+.doomsday-present .hero-visual::after {
+  position: absolute; z-index: 4; inset: .5rem; content: ""; pointer-events: none; opacity: .55;
+  background: linear-gradient(var(--steel),var(--steel)) left top / 20px 1px,
+    linear-gradient(var(--steel),var(--steel)) left top / 1px 20px,
+    linear-gradient(var(--amber),var(--amber)) right bottom / 20px 1px,
+    linear-gradient(var(--amber),var(--amber)) right bottom / 1px 20px;
+  background-repeat: no-repeat;
+}
+.doomsday-present .world-bridge__line { background-size: 200% 100%; animation: present-line 12s ease-in-out infinite alternate; }
+.doomsday-present .record::after {
+  position: absolute; z-index: 4; inset: 0; content: ""; pointer-events: none; opacity: 0;
+  background: radial-gradient(circle at var(--light-x,50%) var(--light-y,25%),rgba(229,174,88,.13),transparent 48%);
+  mix-blend-mode: screen; transition: opacity .25s ease;
+}
+.doomsday-present .record:hover::after, .doomsday-present .record:focus-within::after { opacity: 1; }
+.doomsday-present .record .portrait img { transition: filter .35s ease; }
+.doomsday-present .record:hover .portrait img { filter: saturate(1.06) contrast(1.04); }
+.doomsday-present .record--memorial:hover .portrait img { filter: grayscale(1) sepia(.3) brightness(.84); }
+.lore-archive { position: relative; border-bottom: 1px solid var(--line); }
+.lore-archive__layout { display: grid; grid-template-columns: minmax(180px,.65fr) minmax(0,2fr); gap: clamp(1.5rem,5vw,5rem); align-items: start; }
+.lore-archive__note { padding: 1.15rem 0 1.15rem 1rem; border-left: 1px solid rgba(143,180,188,.55); color: var(--muted); font: 15px/1.65 var(--sans); }
+.lore-archive__note strong { display: block; margin-bottom: .6rem; color: var(--steel); font: 10px var(--mono); letter-spacing: .14em; text-transform: uppercase; }
+.lore-archive__entries { border-top: 1px solid var(--line); }
+.lore-entry { --entry-accent: var(--steel); border-bottom: 1px solid var(--line); background: linear-gradient(105deg,rgba(143,180,188,.025),transparent 65%); }
+.lore-entry:nth-child(2) { --entry-accent: #c79465; }
+.lore-entry:nth-child(3) { --entry-accent: var(--signal-red); }
+.lore-entry:nth-child(4) { --entry-accent: var(--amber); }
+.lore-entry summary {
+  display: grid; grid-template-columns: 2.6rem minmax(0,1fr) 1.5rem; align-items: center; gap: .75rem;
+  padding: 1.2rem .5rem; cursor: pointer; list-style: none;
+}
+.lore-entry summary::-webkit-details-marker { display: none; }
+.lore-entry summary:focus-visible, .doomsday-present a:focus-visible, .doomsday-present button:focus-visible { outline: 2px solid var(--amber); outline-offset: 4px; }
+.lore-entry__number { color: var(--entry-accent); font: 10px var(--mono); letter-spacing: .14em; }
+.lore-entry__title { color: var(--paper); font: 500 clamp(1.25rem,2.2vw,1.85rem)/1.15 var(--serif); }
+.lore-entry__toggle { position: relative; width: 22px; height: 22px; border: 1px solid var(--entry-accent); color: var(--entry-accent); }
+.lore-entry__toggle::before, .lore-entry__toggle::after {
+  position: absolute; top: 50%; left: 50%; width: 9px; height: 1px; content: ""; background: currentColor; transform: translate(-50%,-50%);
+}
+.lore-entry__toggle::after { transform: translate(-50%,-50%) rotate(90deg); transition: transform .2s ease; }
+.lore-entry[open] .lore-entry__toggle::after { transform: translate(-50%,-50%) rotate(0); }
+.lore-entry__body { padding: 0 1.8rem 1.45rem 3.85rem; color: #c9c2b7; font: clamp(1rem,1.5vw,1.15rem)/1.7 var(--serif); }
+.lore-entry__body p { max-width: 68ch; margin: 0 0 .85rem; }
+.lore-entry__body a { color: var(--entry-accent); font: 10px var(--mono); letter-spacing: .1em; text-transform: uppercase; text-underline-offset: .25em; }
+.lore-entry[open] .lore-entry__body { animation: present-lore-in .3s ease both; }
+.doomsday-present [id$="-record"] { scroll-margin-top: 6rem; }
+.doomsday-present .will-reveal {
+  opacity: 0; translate: 0 16px;
+  transition: opacity .6s ease, translate .6s ease, transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+}
+.doomsday-present .will-reveal.is-visible { opacity: 1; translate: 0 0; }
+.doomsday-present .record.will-reveal { animation: none; }
+.present-cursor, .present-grain { position: fixed; top: 0; left: 0; pointer-events: none; }
+.present-cursor { z-index: 10020; width: 40px; height: 42px; opacity: 0; color: #e7a252; transition: opacity .15s ease; will-change: transform; }
+.present-cursor.is-visible { opacity: 1; }
+.present-cursor svg { display: block; width: 40px; height: 40px; overflow: visible; }
+.present-cursor__arrow { transform-origin: 3px 3px; }
+.present-cursor__corners { opacity: 0; transition: opacity .16s ease; }
+.present-cursor.is-action .present-cursor__corners { opacity: 1; }
+.present-cursor.is-clicking .present-cursor__arrow { animation: present-cursor-press .3s ease; }
+.present-cursor__label {
+  position: absolute; top: 7px; left: 42px; width: max-content; padding: .3rem .4rem;
+  border-left: 1px solid #d6534d; background: rgba(12,13,13,.86); color: #e5ae58;
+  font: 9px/1 var(--mono); letter-spacing: .1em; text-transform: uppercase; opacity: 0; transition: opacity .15s ease;
+}
+.present-cursor.is-action .present-cursor__label { opacity: 1; }
+.present-cursor.is-edge .present-cursor__label { right: 40px; left: auto; }
+.present-grain { z-index: 10018; width: 3px; height: 3px; background: var(--grain-color,#e5ae58); box-shadow: 0 0 5px var(--grain-color,#e5ae58); animation: present-grain-fly .55s ease-out forwards; }
+@media (hover:hover) and (pointer:fine) {
+  .doomsday-present.present-cursor-ready, .doomsday-present.present-cursor-ready * { cursor: none !important; }
+  .doomsday-present.present-cursor-ready input, .doomsday-present.present-cursor-ready textarea, .doomsday-present.present-cursor-ready [contenteditable=true] { cursor: text !important; }
+}
+@keyframes present-dust-drift { to { background-position: 193px 217px, -281px 249px, 331px -293px; } }
+@keyframes present-haze { from { transform: translate3d(-2%,1%,0); } to { transform: translate3d(3%,-2%,0); } }
+@keyframes present-line { from { background-position: 0 50%; } to { background-position: 100% 50%; } }
+@keyframes present-scan { 0% { opacity: 0; background-position: 0 100%; } 20% { opacity: .75; } 100% { opacity: 0; background-position: 0 0; } }
+@keyframes present-lore-in { from { opacity: 0; transform: translateY(-5px); } to { opacity: 1; transform: none; } }
+@keyframes present-cursor-press { 45% { transform: scale(.76); } }
+@keyframes present-grain-fly { from { opacity: .85; transform: translate(0,0) rotate(45deg); } to { opacity: 0; transform: translate(var(--grain-x),var(--grain-y)) rotate(150deg) scale(.25); } }
+@media (max-width: 760px) {
+  .lore-archive__layout { grid-template-columns: 1fr; gap: 1.2rem; }
+  .lore-archive__note { padding: .5rem 0 .5rem .85rem; }
+  .lore-entry__body { padding-left: 1rem; padding-right: 1rem; }
+}
+@media (prefers-reduced-motion:reduce) {
+  .present-atmosphere::before, .present-atmosphere::after, .doomsday-present .world-bridge__line,
+  .doomsday-present .hero-visual:hover::before, .doomsday-present .hero-visual:focus-within::before,
+  .lore-entry[open] .lore-entry__body, .present-cursor.is-clicking .present-cursor__arrow { animation: none; }
+  .doomsday-present .will-reveal { opacity: 1; translate: none; transition: none; }
+  .present-grain { display: none; }
+}
+@media print {
+  .present-atmosphere, .present-progress, .present-cursor, .present-grain { display: none; }
+  .doomsday-present .will-reveal { opacity: 1; translate: none; }
+}

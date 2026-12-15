@@ -224,3 +224,8 @@ Todos os dez integrantes possuem imagens oficiais nos cartões e dossiês da org
 - As três folhas visuais ficam em `img-doomsday-presente/board-braddock.png`, `board-salazar.png` e `board-hanson.png`. A página usa elementos `<img>` recortados com posicionamento CSS e caminhos relativos; o HTML não carrega mais os PNGs como data URLs.
 - A camada visual de 14 de dezembro combina a atmosfera fria de aço e sinais vermelhos de DoomsDay com poeira e brasa da Extinção. A faixa visual DoomsDay → estrada → presente conecta os ambientes sem acrescentar data ou local ao encontro; os retratos seguem provisórios enquanto a direção estética é ajustada.
 - `doomsday-presente.html` executa uma abertura local em `era-extincao-presente/doomsday-opening.css` e `js/doomsday-opening.js`. Age of DoomsDay muda para A Era do Apocalipse Z; as letras congeladas ganham cor de areia e se desfazem em poeira até revelar A Era da Extinção. A frase do encontro aparece antes da página. Há controles de som e de salto, e movimento reduzido abre o dossiê diretamente.
+
+## Atmosfera e trajetória de DoomsDay
+
+- `era-extincao-presente/doomsday-present.css` e `js/doomsday-present.js` cuidam da atmosfera, da leitura progressiva, dos efeitos dos retratos e do cursor angular com poeira. O cursor personalizado é usado apenas com mouse e ponteiro preciso. Movimento reduzido desativa os rastros e as animações.
+- A seção **A estrada até o encontro** reúne trechos expansíveis com links para os registros. A continuidade confirmada e os pontos em aberto estão em `DOOMSDAY-PRESENTE-LORE.md`.
