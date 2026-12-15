@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0b0d0e">
   <meta name="description" content="Um encontro enfim registrado. Retratos e fichas de quem chegou até os Hellsings.">
-  <title>Enfim, encontramos os Hellsings</title>
+  <title>DoomsDay no presente · A Era da Extinção</title>
   <script>
     try {
       if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
@@ -389,7 +389,7 @@
 
     .opening { position: fixed; z-index: 10000; inset: 0; display: none; overflow: hidden; color: var(--paper); background: #050607; }
     .opening-enabled .opening { display: block; }
-    .opening__source { position: absolute; z-index: 0; inset: 0; width: 100%; height: 100%; border: 0; background: #000; }
+
     .opening__atmosphere { position: absolute; z-index: 1; inset: -12%; opacity: 0; pointer-events: none; background:
       radial-gradient(ellipse at 18% 48%, rgba(108,157,165,.31), transparent 39%),
       radial-gradient(ellipse at 82% 50%, rgba(214,83,77,.24), transparent 42%),
@@ -437,12 +437,32 @@
       *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
     }
   </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="era-extincao-presente/doomsday-opening.css">
 </head>
 <body>
   <div class="opening" id="opening" aria-label="Abertura de DoomsDay">
-    <iframe class="opening__source" id="doomsdayIntroFrame" title="Intro original do Age of DoomsDay" data-src="https://maycon-rezende.github.io/apocalipse/" allow="autoplay"></iframe>
+    <div class="opening__cinema" aria-hidden="true">
+      <div class="opening__titles">
+        <div class="opening__title" data-prefix="AGE|OF" data-word="DOOMSDAY" data-ice="4" data-accent="5">
+          <div class="opening__prefix"></div><div class="opening__word"></div>
+        </div>
+        <div class="opening__title" data-prefix="A ERA DO" data-word="APOCALIPSE Z" data-ice="10" data-accent="11">
+          <div class="opening__prefix"></div><div class="opening__word"></div>
+        </div>
+        <div class="opening__title opening__title--sand" data-prefix="A ERA DA" data-word="EXTINÇÃO">
+          <div class="opening__prefix"></div><div class="opening__word"></div>
+        </div>
+      </div>
+    </div>
+    <canvas class="opening__dust" id="openingDust" aria-hidden="true"></canvas>
+    <span class="opening__announcement" id="openingAnnouncement" aria-live="polite"></span>
+    <audio id="openingAudio" preload="none" loop src="https://maycon-rezende.github.io/apocalipse/audio/themeintro.mp3"></audio>
+    <button class="opening__sound" id="openingSound" type="button" aria-pressed="false">Ativar som</button>
     <div class="opening__atmosphere" aria-hidden="true"></div>
-    <p class="opening__status" id="openingStatus" aria-live="polite">DOOMSDAY // INTRO ORIGINAL</p>
+    <p class="opening__status" id="openingStatus" aria-live="polite">DOOMSDAY // ABERTURA</p>
     <button class="opening__skip" id="openingSkip" type="button">Pular abertura ↗</button>
     <div class="opening__frame" id="openingCopy" aria-hidden="true">
       <div class="opening__copy">
@@ -464,7 +484,7 @@
     <header class="hero">
       <div class="hero-copy">
         <p class="eyebrow">DoomsDay × A Extinção · encontro no presente</p>
-        <h1 id="hero-title" tabindex="-1">“Enfim... finalmente conseguimos encontrar eles... <span>os Hellsings</span>”</h1>
+        <h1 id="hero-title" tabindex="-1">“A estrada deixou marcas. <span>O encontro mudou tudo.</span>”</h1>
         <p class="hero__copy">Depois de tanto tempo na estrada, a busca virou presença. Eles chegaram mais velhos, com marcas e histórias que não cabem no primeiro retrato.</p>
         <p class="hero__note">Cada rosto guarda o tempo vivido. Este arquivo registra quem chegou até aqui — e quem permanece na memória.</p>
         <div class="hero__actions">
@@ -564,66 +584,14 @@
     <section class="section" aria-labelledby="arrival-title">
       <div class="arrival">
         <p class="micro">O encontro · presença real</p>
-        <h2 id="arrival-title">“Enfim... finalmente conseguimos encontrar eles... <span>os Hellsings</span>”</h2>
-        <p>Não foi apenas chegar a um destino. Foi transformar uma busca longa em presença: reconhecer, diante de todos, que a estrada finalmente aproximou duas histórias.</p>
+        <h2 id="arrival-title">“Duas histórias diante do mesmo <span>horizonte.</span>”</h2>
+        <p>A busca aproximou duas histórias. Agora, cada escolha acontece sob o mesmo horizonte.</p>
         <div class="arrival__foot"><span>LOCAL NÃO REGISTRADO</span><span>UMA ESTRADA INTEIRA ATÉ AQUI</span><span>ARQUIVO DO PRESENTE</span></div>
       </div>
     </section>
   </main>
   <footer><span>ARQUIVO DO PRESENTE</span><span aria-hidden="true">·</span><a href="index.html">A ERA DA EXTINÇÃO</a></footer>
-  <script>
-    (() => {
-      const root = document.documentElement;
-      const opening = document.getElementById("opening");
-      const shell = document.querySelector(".site-shell");
-      const frame = document.getElementById("doomsdayIntroFrame");
-      const copy = document.getElementById("openingCopy");
-      const status = document.getElementById("openingStatus");
-      const skip = document.getElementById("openingSkip");
-      if (!root.classList.contains("opening-enabled") || !opening || !shell || !frame) return;
-
-      shell.inert = true;
-      shell.setAttribute("aria-hidden", "true");
-      let introLoads = 0;
-      let quoteStarted = false;
-      let finished = false;
-      let secondBeat;
-      let endBeat;
-
-      const finish = (moveFocus) => {
-        if (finished) return;
-        finished = true;
-        window.clearTimeout(secondBeat);
-        window.clearTimeout(endBeat);
-        opening.setAttribute("aria-hidden", "true");
-        opening.inert = true;
-        shell.inert = false;
-        shell.removeAttribute("aria-hidden");
-        root.classList.add("opening-done");
-        if (moveFocus) document.getElementById("hero-title")?.focus({ preventScroll: true });
-      };
-
-      const beginQuote = (moveFocus = false) => {
-        if (quoteStarted || finished) return;
-        quoteStarted = true;
-        frame.remove();
-        status.textContent = "DOOMSDAY // CONTATO CONFIRMADO";
-        copy.setAttribute("aria-hidden", "false");
-        root.classList.add("opening-quote");
-        secondBeat = window.setTimeout(() => root.classList.add("opening-second"), 3000);
-        endBeat = window.setTimeout(() => finish(moveFocus), 6500);
-      };
-
-      frame.addEventListener("load", () => {
-        introLoads += 1;
-        if (introLoads === 1) status.textContent = "DOOMSDAY // INTRO ORIGINAL EM CURSO";
-        else beginQuote(false);
-      });
-
-      skip.addEventListener("click", () => beginQuote(true));
-      frame.src = frame.dataset.src;
-    })();
-  </script>
+  <script src="js/doomsday-opening.js" onerror="document.documentElement.classList.remove('opening-enabled')"></script>
   </div>
 </body>
 </html>
